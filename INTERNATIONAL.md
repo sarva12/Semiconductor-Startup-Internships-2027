@@ -4,6 +4,8 @@ Location keyword grouping only. Multi-country roles may appear in US results; re
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| PQShield | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | RTL / verification, Embedded / boards, AI / software |
+| PQShield | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | Embedded / boards, AI / software |
 | Syenta | [Metrology Technician (Part Time - Internship)](https://jobs.ashbyhq.com/syenta/70407901-b4e8-4da2-a762-24763280d299) | Sydney | Not specified | 2026-11-24 | 2026-11-24 | RTL / verification, Interconnect / networking, AI / software |
 | Arago | [Software Engineer Intern](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) | Paris Office | Not specified | 2026-11-20 | 2026-11-20 | Interconnect / networking, Embedded / boards, AI / software |
 | Quobly | [Generative AI Internship](https://careers.quobly.io/o/generative-ai-internship) | Grenoble, Auvergne-Rhône-Alpes, France | Not specified | 2026-10-27 | 2026-11-17 | AI / software |
