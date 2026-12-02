@@ -4,6 +4,9 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-02T03:07:16+00:00 | new | Tenstorrent | [IT Systems Administrator Co-Op](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) |
+| 2026-12-02T03:07:16+00:00 | new | planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) |
+| 2026-12-02T03:07:16+00:00 | reopened | Atom Computing | [Research Intern](https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc) |
 | 2026-11-30T08:46:07+00:00 | new | PQShield | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) |
 | 2026-11-30T08:46:07+00:00 | new | PQShield | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
 | 2026-11-26T08:40:06+00:00 | closed | PsiQuantum | [Intern - Site Operations, Australia](https://www.psiquantum.com/apply?gh_jid=8198317003) |

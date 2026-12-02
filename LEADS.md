@@ -9,8 +9,6 @@ These are not counted as open jobs.
 | HyperAccel | [Talent Pool 등록(Internship)인재풀R&DHW외HW Engineer외인턴](https://hyperaccel.career.greetinghr.com/ko/o/220411) | Unverified link; may be an old posting or general program |
 | Ludwig Computing | [ML Research Intern - Model EfficiencyInternship · SF Bay Area · On-site / RemoteApply→](https://ludwigcomputing.com/careers/ml-research-intern-model-efficiency) | Unverified link; may be an old posting or general program |
 | NcodiN | [← Spontaneous application – Internship](https://ncodin.com/job/internship/) | Unverified link; may be an old posting or general program |
-| Paragraf | [Internships](https://www.paragraf.com/careers/internships/) | Unverified link; may be an old posting or general program |
-| Paragraf | [2027 12 Month Internships](https://apply.workable.com/paragraf-1/j/4B57634530) | Unverified link; may be an old posting or general program |
 | PragmatiC | [Internships](https://talent.pragmaticsemi.com/departments/internships) | Unverified link; may be an old posting or general program |
 | Rebellions | [Talent Pool (Internship)](https://rebellions.career.greetinghr.com/o/152709) | Unverified link; may be an old posting or general program |
 | Rebellions | [Talent Pool (Internship)Talent PoolRebellions \\| Korea](https://rebellions.career.greetinghr.com/en/o/152709) | Unverified link; may be an old posting or general program |
@@ -19,4 +17,5 @@ These are not counted as open jobs.
 | Silimate | [Applied AI Intern](https://www.ycombinator.com/companies/silimate/jobs/xt2UihN-applied-ai-intern) | Unverified link; may be an old posting or general program |
 | Silimate | [Internships](https://www.workatastartup.com/internships) | Unverified link; may be an old posting or general program |
 | Syntiant | [Internship - DevOps Machine Learning Infrastructure Engineer](https://apply.workable.com/j/468B53B345) | Unverified link; may be an old posting or general program |
+| Xconntech | [SEARCH INTERNSHIPS](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/2/refreshFacet/318c8bb6f553100021d223d9780d30be?_gl=1*1wugutp*_ga*MjA1MjM1NDg0MS4xNzgyMTUzMjky*_ga_TB06EFZKBK*czE3ODg1NTI5NTMkbzIwOCRnMSR0MTc4ODU1NTY5OCRqMjckbDAkaDA.) | Unverified link; may be an old posting or general program |
 | Zendar | [PhD Research Intern — Learned End-to-End Driving and ActuationBerkeley, CA%LABEL_POSITION_TYPE_TEMPORARY%$55 / %LABEL_SALARY_PER_HOUR%%BUTTON_APPLY%](https://zendar.breezy.hr/p/16cbc991ca25-phd-research-intern-learned-end-to-end-driving-and-actuation) | Unverified link; may be an old posting or general program |

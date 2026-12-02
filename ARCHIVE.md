@@ -4,7 +4,6 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 
 | Company | Role | Status | First found | Last seen | Closed at |
 | --- | --- | --- | --- | --- | --- |
-| Atom Computing | [Research Intern](https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc) | closed | 2026-11-04T06:44:34+00:00 | 2026-11-06T19:34:42+00:00 | 2026-11-07T13:20:09+00:00 |
 | Axelera | [Career Day Start Up - Politecnico Milano](https://jobs.ashbyhq.com/axelera/1ccc621f-953a-42e4-abde-8e0b0dba1fd3) | closed | 2026-10-21T17:25:07+00:00 | 2026-11-03T07:01:32+00:00 | 2026-11-04T06:44:34+00:00 |
 | Axelera | [Intern - ML Inference Performance Engineer](https://jobs.ashbyhq.com/axelera/5d48cd6c-5c5b-45e2-973e-1017a70a5485) | closed | 2026-09-27T07:15:21+00:00 | 2026-10-20T11:53:44+00:00 | 2026-10-21T05:03:17+00:00 |
 | Axelera | [UK Electronics Skills Foundation (UKESF)](https://jobs.ashbyhq.com/axelera/7f6172b1-76d9-4289-9e79-b935ef753d33) | closed | 2026-09-27T07:15:21+00:00 | 2026-09-28T14:13:14+00:00 | 2026-09-29T05:55:12+00:00 |
@@ -15,8 +14,11 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Ayar Labs | [Intern, Hardware Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1caf9d72300f4) | closed | 2026-11-11T19:46:42+00:00 | 2026-11-12T07:27:54+00:00 | 2026-11-13T19:55:27+00:00 |
 | Ayar Labs | [Intern, Laser Source Reliability](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19dfb6b7c7b97) | closed | 2026-11-03T19:40:40+00:00 | 2026-11-05T20:09:03+00:00 | 2026-11-06T19:34:42+00:00 |
 | Ayar Labs | [Intern, Link Modeling/Architecture - Mixed Signal Modeling and Analysis](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b18b825027ef) | closed | 2026-11-06T19:34:42+00:00 | 2026-11-23T07:56:19+00:00 | 2026-11-24T10:08:52+00:00 |
+| Ayar Labs | [Intern, Optical Packaging - Optical Characterization & Automation](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5eb2e3f33bd) | unconfirmed | 2026-11-13T19:55:27+00:00 | 2026-12-01T02:39:53+00:00 | — |
 | Ayar Labs | [Intern, Photonics Test Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1a37b339f065e) | closed | 2026-11-04T06:44:34+00:00 | 2026-11-16T06:51:29+00:00 | 2026-11-17T08:11:19+00:00 |
 | Ayar Labs | [Intern, Program Management Office (PMO)](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb04b3660421) | closed | 2026-11-11T19:46:42+00:00 | 2026-11-23T07:56:19+00:00 | 2026-11-24T10:08:52+00:00 |
+| Ayar Labs | [Intern, Si Photonics Validation Engineer](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5fc24373a2f) | unconfirmed | 2026-11-13T19:55:27+00:00 | 2026-12-01T02:39:53+00:00 | — |
+| Ayar Labs | [Intern, System Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb21713b0deb) | unconfirmed | 2026-11-11T19:46:42+00:00 | 2026-12-01T02:39:53+00:00 | — |
 | Black Semiconductor | [ALD Lab - Working Student](https://jobs.ashbyhq.com/blacksemiconductor/666cb4f0-9c87-4c6a-977a-d175fd29bc47) | closed | 2026-10-22T12:08:32+00:00 | 2026-11-17T08:11:19+00:00 | 2026-11-18T07:45:48+00:00 |
 | Black Semiconductor | [Working Student – Data & AI  (f/m/d)](https://jobs.ashbyhq.com/blacksemiconductor/50026967-6217-4f32-a07b-887f8d8aa5eb) | closed | 2026-11-13T19:55:27+00:00 | 2026-11-16T06:51:29+00:00 | 2026-11-17T08:11:19+00:00 |
 | Diode Computers | [Software Engineering Intern](https://www.ycombinator.com/companies/aviator/jobs/aaMaqQu-software-engineering-intern) | excluded | 2026-09-27T07:15:21+00:00 | 2026-09-27T07:19:40+00:00 | — |
