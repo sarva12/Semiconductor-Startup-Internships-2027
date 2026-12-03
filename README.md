@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-02T03:07:16+00:00** · **422 companies registered** · **73 with successful complete board API checks** · **129 open technical internships found**.
+Latest scan: **2026-12-03T07:53:11+00:00** · **422 companies registered** · **73 with successful complete board API checks** · **130 open technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -116,8 +116,8 @@ _No verified matching openings found in successfully checked sources. See covera
 | Syenta | [Metrology Technician (Part Time - Internship)](https://jobs.ashbyhq.com/syenta/70407901-b4e8-4da2-a762-24763280d299) | Sydney | Not specified | 2026-11-24 | 2026-11-24 | RTL / verification, Interconnect / networking, AI / software |
 | Fab2 | [Automation Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | AI / software |
 | Fab2 | [Automation Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | AI / software |
-| Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
-| Fab2 | [Electrical Engineering Intern, High Frequency Power Electronics - Summer](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) | Austin | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
+| Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) | San Francisco Office; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
+| Fab2 | [Electrical Engineering Intern, High Frequency Power Electronics - Summer](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) | San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
 | Fab2 | [Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Server / validation, Embedded / boards, AI / software |
 | Fab2 | [Fab Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | AI / software |
 | Fab2 | [Fab Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | AI / software |
@@ -193,6 +193,7 @@ _No verified matching openings found in successfully checked sources. See covera
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Sygaldry | [Quantum Hardware Summer 2027 Internship Program](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) | Ann Arbor | Summer 2027 | 2026-12-02 | 2026-12-03 | Interconnect / networking, AI / software |
 | planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) | Garching b. München (DE) | Not specified | Unknown | 2026-12-02 | AI / software |
 | PQShield | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | RTL / verification, Embedded / boards, AI / software |
 | PQShield | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | Embedded / boards, AI / software |

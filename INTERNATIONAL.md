@@ -4,6 +4,7 @@ Location keyword grouping only. Multi-country roles may appear in US results; re
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Sygaldry | [Quantum Hardware Summer 2027 Internship Program](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) | Ann Arbor | Summer 2027 | 2026-12-02 | 2026-12-03 | Interconnect / networking, AI / software |
 | planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) | Garching b. München (DE) | Not specified | Unknown | 2026-12-02 | AI / software |
 | Tenstorrent | [IT Systems Administrator Co-Op](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) | Toronto, Ontario, Canada | Not specified | 2026-12-01 | 2026-12-02 | Server / validation, Interconnect / networking, AI / software |
 | PQShield | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | RTL / verification, Embedded / boards, AI / software |

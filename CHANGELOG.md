@@ -4,6 +4,12 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-03T07:53:11+00:00 | closed | Ayar Labs | [Intern, System Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb21713b0deb) |
+| 2026-12-03T07:53:11+00:00 | closed | Ayar Labs | [Intern, Si Photonics Validation Engineer](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5fc24373a2f) |
+| 2026-12-03T07:53:11+00:00 | closed | Ayar Labs | [Intern, Optical Packaging - Optical Characterization & Automation](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5eb2e3f33bd) |
+| 2026-12-03T07:53:11+00:00 | new | Sygaldry | [Quantum Hardware Summer 2027 Internship Program](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) |
+| 2026-12-03T07:53:11+00:00 | updated | Fab2 | [Electrical Engineering Intern, High Frequency Power Electronics - Summer](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) |
+| 2026-12-03T07:53:11+00:00 | updated | Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) |
 | 2026-12-02T03:07:16+00:00 | new | Tenstorrent | [IT Systems Administrator Co-Op](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) |
 | 2026-12-02T03:07:16+00:00 | new | planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) |
 | 2026-12-02T03:07:16+00:00 | reopened | Atom Computing | [Research Intern](https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc) |

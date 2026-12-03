@@ -2398,5 +2398,53 @@
     "company": "Tenstorrent",
     "title": "IT Systems Administrator Co-Op",
     "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007"
+  },
+  {
+    "at": "2026-12-03T07:53:11+00:00",
+    "event": "updated",
+    "job_id": "deeac4666a20897577f7",
+    "company": "Fab2",
+    "title": "Electrical Engineering Intern - Summer",
+    "url": "https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae"
+  },
+  {
+    "at": "2026-12-03T07:53:11+00:00",
+    "event": "updated",
+    "job_id": "29c2d2d7ef5cd9837820",
+    "company": "Fab2",
+    "title": "Electrical Engineering Intern, High Frequency Power Electronics - Summer",
+    "url": "https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5"
+  },
+  {
+    "at": "2026-12-03T07:53:11+00:00",
+    "event": "new",
+    "job_id": "ed1adb1172f3cc8ef789",
+    "company": "Sygaldry",
+    "title": "Quantum Hardware Summer 2027 Internship Program",
+    "url": "https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7"
+  },
+  {
+    "at": "2026-12-03T07:53:11+00:00",
+    "event": "closed",
+    "job_id": "96215848384cdc1750da",
+    "company": "Ayar Labs",
+    "title": "Intern, Optical Packaging - Optical Characterization & Automation",
+    "url": "https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5eb2e3f33bd"
+  },
+  {
+    "at": "2026-12-03T07:53:11+00:00",
+    "event": "closed",
+    "job_id": "1c7776fb85031db8e3e7",
+    "company": "Ayar Labs",
+    "title": "Intern, Si Photonics Validation Engineer",
+    "url": "https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5fc24373a2f"
+  },
+  {
+    "at": "2026-12-03T07:53:11+00:00",
+    "event": "closed",
+    "job_id": "1ea18f52ee414962471b",
+    "company": "Ayar Labs",
+    "title": "Intern, System Validation",
+    "url": "https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb21713b0deb"
   }
 ]
