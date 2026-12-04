@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-04T08:06:38+00:00** · **423 companies registered** · **73 with successful complete board API checks** · **125 open technical internships found**.
+Latest scan: **2026-12-04T21:02:51+00:00** · **423 companies registered** · **73 with successful complete board API checks** · **125 open technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -33,7 +33,7 @@ _No verified matching openings found in successfully checked sources. See covera
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tenstorrent | [IT Systems Administrator Co-Op](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) | Toronto, Ontario, Canada | Not specified | 2026-12-01 | 2026-12-02 | Server / validation, Interconnect / networking, AI / software |
+| SambaNova | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India | Not specified | 2026-12-04 | 2026-12-04 | Server / validation, Interconnect / networking, AI / software |
 | SambaNova | [AI Performance Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | Austin, Texas, United States; San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, AI / software |
 | SambaNova | [Cloud Platform Engineer Intern (San Jose)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) | San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, Interconnect / networking, AI / software |
 | SambaNova | [Compiler Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) | Austin, Texas, United States; San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, AI / software |

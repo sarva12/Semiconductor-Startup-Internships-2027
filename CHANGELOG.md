@@ -4,6 +4,11 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-04T21:02:51+00:00 | closed | Quobly | [Generative AI Internship](https://careers.quobly.io/o/generative-ai-internship) |
+| 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Silicon Validation & Test Automation, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008) |
+| 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Quality & Reliability, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474812008?gh_jid=5474812008) |
+| 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Firmware Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) |
+| 2026-12-04T21:02:51+00:00 | new | SambaNova | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) |
 | 2026-12-03T07:53:11+00:00 | closed | Ayar Labs | [Intern, System Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb21713b0deb) |
 | 2026-12-03T07:53:11+00:00 | closed | Ayar Labs | [Intern, Si Photonics Validation Engineer](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5fc24373a2f) |
 | 2026-12-03T07:53:11+00:00 | closed | Ayar Labs | [Intern, Optical Packaging - Optical Characterization & Automation](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5eb2e3f33bd) |

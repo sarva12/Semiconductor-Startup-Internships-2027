@@ -2446,5 +2446,45 @@
     "company": "Ayar Labs",
     "title": "Intern, System Validation",
     "url": "https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb21713b0deb"
+  },
+  {
+    "at": "2026-12-04T21:02:51+00:00",
+    "event": "new",
+    "job_id": "91961276a08c184e8b7c",
+    "company": "SambaNova",
+    "title": "Cloud Platform Engineer Intern (India)",
+    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
+  },
+  {
+    "at": "2026-12-04T21:02:51+00:00",
+    "event": "closed",
+    "job_id": "6c86a47a9b156ee9ff00",
+    "company": "Lightmatter",
+    "title": "Firmware Intern – Summer 2027",
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008"
+  },
+  {
+    "at": "2026-12-04T21:02:51+00:00",
+    "event": "closed",
+    "job_id": "2ec8b6509f5fce4df1ee",
+    "company": "Lightmatter",
+    "title": "Quality & Reliability, Intern Summer 2027",
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5474812008?gh_jid=5474812008"
+  },
+  {
+    "at": "2026-12-04T21:02:51+00:00",
+    "event": "closed",
+    "job_id": "3795daeb8b24949048e1",
+    "company": "Lightmatter",
+    "title": "Silicon Validation & Test Automation, Intern Summer 2027",
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008"
+  },
+  {
+    "at": "2026-12-04T21:02:51+00:00",
+    "event": "closed",
+    "job_id": "d7f1fed14c0c79fb53b9",
+    "company": "Quobly",
+    "title": "Generative AI Internship",
+    "url": "https://careers.quobly.io/o/generative-ai-internship"
   }
 ]
