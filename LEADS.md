@@ -5,9 +5,11 @@ These are not counted as open jobs.
 | Company | Link | Status |
 | --- | --- | --- |
 | Chipmind | [Internship](https://www.chipmind.ai/careers/internship) | Unverified link; may be an old posting or general program |
+| DeepX | [\[Management\] Entry-Level Recruiter (6-Month Conversion Internship)ManagementHRRecruiter신입계약직㈜딥엑스](https://deepx.career.greetinghr.com/ko/o/160226) | Unverified link; may be an old posting or general program |
+| Discovered Materials | [Vouch (S19)•Insurance and risk management tools for startups and growth-stage…(about 13 hours ago)](https://www.ycombinator.com/companies/vouch) | Unverified link; may be an old posting or general program |
 | Discovered Materials | [Internships](https://www.workatastartup.com/internships) | Unverified link; may be an old posting or general program |
 | HyperAccel | [Talent Pool 등록(Internship)인재풀R&DHW외HW Engineer외인턴](https://hyperaccel.career.greetinghr.com/ko/o/220411) | Unverified link; may be an old posting or general program |
-| Ludwig Computing | [ML Research Intern - Model EfficiencyInternship · SF Bay Area · On-site / RemoteApply→](https://ludwigcomputing.com/careers/ml-research-intern-model-efficiency) | Unverified link; may be an old posting or general program |
+| Ludwig Computing | [ML Research Intern (Model Efficiency)AlgorithmsInternshipSF Bay Area, on-site or hybridView role](https://ludwigcomputing.com/careers/ml-research-intern-model-efficiency) | Unverified link; may be an old posting or general program |
 | NcodiN | [← Spontaneous application – Internship](https://ncodin.com/job/internship/) | Unverified link; may be an old posting or general program |
 | PragmatiC | [Internships](https://talent.pragmaticsemi.com/departments/internships) | Unverified link; may be an old posting or general program |
 | Rebellions | [Talent Pool (Internship)](https://rebellions.career.greetinghr.com/o/152709) | Unverified link; may be an old posting or general program |

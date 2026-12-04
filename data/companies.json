@@ -696,6 +696,14 @@
     "in_requested_categories": true
   },
   {
+    "id": "corelab",
+    "name": "CoreLab",
+    "website": "https://corelabtech.com",
+    "category": "RISC-V",
+    "country": "SG",
+    "in_requested_categories": true
+  },
+  {
     "id": "cornami",
     "name": "Cornami",
     "website": "https://cornami.com",
