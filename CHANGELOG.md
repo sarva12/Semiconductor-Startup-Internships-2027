@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-05T08:06:16+00:00 | closed | Tenstorrent | [IT Systems Administrator Co-Op](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) |
 | 2026-12-04T21:02:51+00:00 | closed | Quobly | [Generative AI Internship](https://careers.quobly.io/o/generative-ai-internship) |
 | 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Silicon Validation & Test Automation, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008) |
 | 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Quality & Reliability, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474812008?gh_jid=5474812008) |
