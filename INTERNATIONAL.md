@@ -6,7 +6,6 @@ Location keyword grouping only. Multi-country roles may appear in US results; re
 | --- | --- | --- | --- | --- | --- | --- |
 | SambaNova | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India | Not specified | 2026-12-04 | 2026-12-04 | Server / validation, Interconnect / networking, AI / software |
 | Sygaldry | [Quantum Hardware Summer 2027 Internship Program](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) | Ann Arbor | Summer 2027 | 2026-12-02 | 2026-12-03 | Interconnect / networking, AI / software |
-| planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) | Garching b. München (DE) | Not specified | Unknown | 2026-12-02 | AI / software |
 | PQShield | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | RTL / verification, Embedded / boards, AI / software |
 | PQShield | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | Embedded / boards, AI / software |
 | Syenta | [Metrology Technician (Part Time - Internship)](https://jobs.ashbyhq.com/syenta/70407901-b4e8-4da2-a762-24763280d299) | Sydney | Not specified | 2026-11-24 | 2026-11-24 | RTL / verification, Interconnect / networking, AI / software |
