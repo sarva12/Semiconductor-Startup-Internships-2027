@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'data/source_overrides.json', '.github/workflows/**']
+    paths: ['scripts/**', 'tests/**', 'data/source_overrides.json', 'data/extra_companies.csv', '.github/workflows/**']
 permissions:
   contents: write
 concurrency:

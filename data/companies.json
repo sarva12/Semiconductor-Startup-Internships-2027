@@ -3382,5 +3382,32 @@
     "category": "QUANTUM",
     "country": "CH",
     "in_requested_categories": true
+  },
+  {
+    "id": "astera-labs",
+    "name": "Astera Labs",
+    "website": "https://www.asteralabs.com",
+    "category": "NETWORKING",
+    "country": "US",
+    "in_requested_categories": true,
+    "curated": true
+  },
+  {
+    "id": "cerebras-systems",
+    "name": "Cerebras Systems",
+    "website": "https://www.cerebras.ai",
+    "category": "AI",
+    "country": "US",
+    "in_requested_categories": true,
+    "curated": true
+  },
+  {
+    "id": "sk-hynix-america",
+    "name": "SK hynix America",
+    "website": "https://www.skhynix.com",
+    "category": "MEMORY",
+    "country": "US",
+    "in_requested_categories": true,
+    "curated": true
   }
 ]

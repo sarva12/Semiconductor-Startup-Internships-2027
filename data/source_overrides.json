@@ -113,5 +113,50 @@
       }
     ],
     "evidence": "https://job-boards.greenhouse.io/groq/jobs/6486304003"
+  },
+  "astera-labs": {
+    "sources": [
+      {
+        "type": "greenhouse",
+        "token": "asteraearlycareer2027",
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027"
+      },
+      {
+        "type": "greenhouse",
+        "token": "asteralabs",
+        "url": "https://job-boards.greenhouse.io/asteralabs"
+      }
+    ],
+    "evidence": "Verified 2026-12-07 from the employer's public job board (Greenhouse/Ashby/Lever API returned this company's postings). Early-career 2027 board holds the US summer 2027 interns."
+  },
+  "cerebras-systems": {
+    "sources": [
+      {
+        "type": "ashby",
+        "token": "cerebras",
+        "url": "https://jobs.ashbyhq.com/cerebras"
+      }
+    ],
+    "evidence": "Verified 2026-12-07 from the employer's public job board (Greenhouse/Ashby/Lever API returned this company's postings)."
+  },
+  "sk-hynix-america": {
+    "sources": [
+      {
+        "type": "greenhouse",
+        "token": "skhynixamerica",
+        "url": "https://job-boards.greenhouse.io/skhynixamerica"
+      }
+    ],
+    "evidence": "Verified 2026-12-07 from the employer's public job board (Greenhouse/Ashby/Lever API returned this company's postings)."
+  },
+  "upscale-ai": {
+    "sources": [
+      {
+        "type": "lever",
+        "token": "upscale-ai",
+        "url": "https://jobs.lever.co/upscale-ai"
+      }
+    ],
+    "evidence": "Verified 2026-12-07 from the employer's public job board (Greenhouse/Ashby/Lever API returned this company's postings)."
   }
 }
