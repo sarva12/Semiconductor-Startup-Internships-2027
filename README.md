@@ -1,14 +1,14 @@
 # Semiconductor Startup Internships
 
-**2027 watchlist + all other terms · US + international · technical roles**
+**2027 watchlist + all other terms · US locations only · technical roles · signal integrity / high-speed focus**
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-08T02:22:22+00:00** · **423 companies registered** · **73 with successful complete board API checks** · **123 open technical internships found**.
+Latest scan: **2026-12-08T06:25:19+00:00** · **426 companies registered** · **73 with successful complete board API checks** · **94 open US technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
-[US locations](US.md) · [International / other locations](INTERNATIONAL.md) · [All companies / coverage](COVERAGE.md) · [Change log](CHANGELOG.md) · [Closed / unconfirmed](ARCHIVE.md) · [Setup](SETUP.md)
+[US locations](US.md) · [Big-company SI watchlist](WATCHLIST.md) · [All companies / coverage](COVERAGE.md) · [Change log](CHANGELOG.md) · [Closed / unconfirmed](ARCHIVE.md) · [Setup](SETUP.md)
 
 ## Dates and status
 
@@ -23,6 +23,19 @@ Latest scan: **2026-12-08T02:22:22+00:00** · **423 companies registered** · **
 
 **Polling:** GitHub Actions checks every six hours. [View runs](https://github.com/sarva12/Semiconductor-Startup-Internships-2027/actions/workflows/update.yml). [Export CSV](data/internships.csv).
 
+## ⚡ Signal integrity / high-speed picks
+
+Roles whose title or description mentions SI/PI, high-speed channels, SerDes or analog/mixed-signal work. Also listed in their category below.
+
+| Company | Role / apply | Location | Term | Posted | First found | Relevance |
+| --- | --- | --- | --- | --- | --- | --- |
+| Etched | [SI/PI Intern](https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d) | San Jose | Not specified | 2026-11-21 | 2026-11-21 | Signal / power integrity, Server / validation, RTL / verification, Embedded / boards, AI / software |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, Interconnect / networking, AI / software |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) | Boston, MA; Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, RTL / verification, Physical design, Interconnect / networking, AI / software |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, RTL / verification, Physical design, Interconnect / networking, AI / software |
+
+## By category
+
 **Jump to:** [ASIC](#asic) · [AI](#ai) · [CHIPLETS](#chiplets) · [EDA](#eda) · [FPGA](#fpga) · [HPC](#hpc) · [MEMORY](#memory) · [MEMS](#mems) · [MFG](#mfg) · [NETWORKING](#networking) · [PHOTONICS](#photonics) · [QUANTUM](#quantum) · [RISC-V](#risc-v) · [SECURITY](#security) · [SENSORS](#sensors)
 
 ### ASIC
@@ -33,7 +46,6 @@ _No verified matching openings found in successfully checked sources. See covera
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
-| SambaNova | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India | Not specified | 2026-12-04 | 2026-12-04 | Server / validation, Interconnect / networking, AI / software |
 | SambaNova | [AI Performance Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | Austin, Texas, United States; San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, AI / software |
 | SambaNova | [Cloud Platform Engineer Intern (San Jose)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) | San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, Interconnect / networking, AI / software |
 | SambaNova | [Compiler Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) | Austin, Texas, United States; San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, AI / software |
@@ -45,23 +57,19 @@ _No verified matching openings found in successfully checked sources. See covera
 | SambaNova | [Post-Silicon Validation Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) | Austin, Texas, United States; San Jose, California, United States | Summer 2027 | 2026-11-25 | 2026-11-25 | Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
 | SambaNova | [RTL Design Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004) | Austin, Texas, United States; San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, RTL / verification, Physical design, Interconnect / networking, AI / software |
 | SambaNova | [Runtime Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) | Austin, Texas, United States; San Jose, California, United States | Summer 2027 | 2026-11-24 | 2026-11-25 | Server / validation, Interconnect / networking, AI / software |
-| Etched | [SI/PI Intern](https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d) | San Jose | Not specified | 2026-11-21 | 2026-11-21 | Server / validation, RTL / verification, Embedded / boards, AI / software |
+| Etched | [SI/PI Intern](https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d) | San Jose | Not specified | 2026-11-21 | 2026-11-21 | Signal / power integrity, Server / validation, RTL / verification, Embedded / boards, AI / software |
 | Etched | [Production Intern](https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9) | San Jose | Not specified | 2026-11-19 | 2026-11-19 | AI / software |
 | Etched | [Infrastructure Engineering & Projects Intern](https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b) | San Jose | Not specified | 2026-11-06 | 2026-11-06 | AI / software |
 | Etched | [IA Research Engineer Intern](https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440) | San Jose | Not specified | 2026-11-04 | 2026-11-04 | AI / software |
 | Tenstorrent | [GTM (FAE & Customer Success) and Product Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007) | Santa Clara, California, United States; Toronto, Ontario, Canada | Not specified | 2026-10-28 | 2026-10-28 | Server / validation, Interconnect / networking, AI / software |
 | Tenstorrent | [Business Operations & Program Management Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007) | Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | Not specified | 2026-10-26 | 2026-10-26 | Server / validation, Interconnect / networking, AI / software |
-| Tenstorrent | [Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007) | Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | Not specified | 2026-10-14 | 2026-10-14 | Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
 | Tenstorrent | [Systems Intern - Validation, Software, Design, Architecture & Packaging (USA)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264424007) | Austin, Texas, United States; Santa Clara, California, United States | Not specified | 2026-10-14 | 2026-10-14 | Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
-| Tenstorrent | [AI Software Intern (Canada)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) | Toronto, Ontario, Canada | Not specified | 2026-10-08 | 2026-10-08 | Server / validation, RTL / verification, Interconnect / networking, AI / software |
 | Matx | [MatX Internships 2027](https://jobs.ashbyhq.com/matx/cfa41603-e9dd-4bb5-a45e-969e62b14e3b) | Mountain View | Not specified | 2026-10-07 | 2026-10-07 | AI / software |
 | Tenstorrent | [AI Software Intern (USA)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007) | Austin, Texas, United States; Santa Clara, California, United States | Not specified | 2026-10-07 | 2026-10-07 | Server / validation, RTL / verification, Interconnect / networking, AI / software |
 | Tenstorrent | [AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007) | Austin, Texas, United States; Santa Clara, California, United States | Not specified | 2026-10-07 | 2026-10-07 | Server / validation, Interconnect / networking, AI / software |
 | Tenstorrent | [Hardware Intern - Architecture, AI HW & SoC (USA)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007) | Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States | Not specified | 2026-10-07 | 2026-10-07 | Server / validation, RTL / verification, Physical design, Interconnect / networking, AI / software |
 | Tenstorrent | [Intern, RISC-V CPU (USA)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256699007) | Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States | Not specified | 2026-10-07 | 2026-10-07 | Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
 | Tenstorrent | [Silicon Intern - Physical Design & DFT (USA)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256706007) | Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States | Not specified | 2026-10-07 | 2026-10-07 | Server / validation, RTL / verification, Physical design, Interconnect / networking, AI / software |
-| Tenstorrent | [AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007) | Toronto, Ontario, Canada | Not specified | 2026-10-06 | 2026-10-06 | Server / validation, Interconnect / networking, AI / software |
-| Tenstorrent | [Hardware Intern - AI HW & SoC (Canada)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) | Ottawa, Ontario, Canada; Toronto, Ontario, Canada | Not specified | 2026-10-06 | 2026-10-06 | Server / validation, RTL / verification, Physical design, Interconnect / networking, AI / software |
 | Etched | [Chip Simulation Software Intern](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8) | San Jose | Not specified | 2026-11-10 | 2026-09-27 | Server / validation, Embedded / boards, AI / software |
 | Etched | [Core Engineering Intern](https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8) | San Jose | Not specified | 2026-10-29 | 2026-09-27 | Server / validation, AI / software |
 | Etched | [DFT Intern](https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d) | San Jose | Not specified | 2026-04-13 | 2026-09-27 | RTL / verification, Physical design, AI / software |
@@ -72,8 +80,6 @@ _No verified matching openings found in successfully checked sources. See covera
 | Etched | [Lab Operations Intern](https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf) | San Jose | Not specified | 2026-09-15 | 2026-09-27 | AI / software |
 | Etched | [Mechanical / Thermal Intern](https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229) | San Jose | Not specified | 2026-02-07 | 2026-09-27 | Server / validation, RTL / verification, Embedded / boards, AI / software |
 | Etched | [Performance Tools Intern](https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8) | San Jose | Not specified | 2026-08-03 | 2026-09-27 | Interconnect / networking, Embedded / boards, AI / software |
-| Axelera | [Hardware Lab Engineer - Internship](https://jobs.ashbyhq.com/axelera/cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16) | Florence (on-site) | Not specified | 2026-11-02 | 2026-09-27 | Server / validation, Physical design, Embedded / boards, AI / software |
-| Furiosa | [Algorithm - AI Research Engineer Intern](https://furiosa.ai/careers?gh_jid=4005768201) | Seoul, South Korea | Not specified | 2026-08-19 | 2026-09-27 | Server / validation, AI / software |
 
 ### CHIPLETS
 
@@ -93,12 +99,7 @@ _No verified matching openings found in successfully checked sources. See covera
 
 ### HPC
 
-| Company | Role / apply | Location | Term | Posted | First found | Relevance |
-| --- | --- | --- | --- | --- | --- | --- |
-| SiPearl | [\[INTERNSHIP\] Study, integration and deployment of a power estimation tool on hardware emulator](https://careers.sipearl.com/jobs/8679005-internship-study-integration-and-deployment-of-a-power-estimation-tool-on-hardware-emulator) | 4 Pl. Robert Schuman, Grenoble, 38000, FR, Auvergne Rhones Alpes | Not specified | 2026-11-06 | 2026-11-12 | Server / validation, RTL / verification, Embedded / boards, AI / software |
-| SiPearl | [\[INTERNSHIP\] AI Performance Engineering Internship — CPU Benchmarking and Optimization](https://careers.sipearl.com/jobs/8667833-internship-ai-performance-engineering-internship-cpu-benchmarking-and-optimization) | Rue Jean Mermoz, Maisons-Laffitte, 78600, FR, Ile-de-France | Not specified | 2026-11-04 | 2026-11-04 | AI / software |
-| SiPearl | [\[INTERNSHIP\] Compilers, libs and Tools Internship](https://careers.sipearl.com/jobs/8667917-internship-compilers-libs-and-tools-internship) | Rue Jean Mermoz, Maisons-Laffitte, 78600, FR, Ile-de-France | Not specified | 2026-11-04 | 2026-11-04 | AI / software |
-| SiPearl | [\[Stage\] Génération de patterns en vue du test sur ATE](https://careers.sipearl.com/fr/jobs/8668086-stage-generation-de-patterns-en-vue-du-test-sur-ate) | 4 Pl. Robert Schuman, Grenoble, 38000, FR, Auvergne Rhones Alpes | Not specified | 2026-11-04 | 2026-11-04 | Explore |
+_No verified matching openings found in successfully checked sources. See coverage before interpreting this._
 
 ### MEMORY
 
@@ -112,7 +113,6 @@ _No verified matching openings found in successfully checked sources. See covera
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
-| Syenta | [Metrology Technician (Part Time - Internship)](https://jobs.ashbyhq.com/syenta/70407901-b4e8-4da2-a762-24763280d299) | Sydney | Not specified | 2026-11-24 | 2026-11-24 | RTL / verification, Interconnect / networking, AI / software |
 | Fab2 | [Automation Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | AI / software |
 | Fab2 | [Automation Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | AI / software |
 | Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) | San Francisco Office; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
@@ -132,14 +132,7 @@ _No verified matching openings found in successfully checked sources. See covera
 
 ### NETWORKING
 
-| Company | Role / apply | Location | Term | Posted | First found | Relevance |
-| --- | --- | --- | --- | --- | --- | --- |
-| Kandou | [Advanced R&D - Internship - Analog Design](https://jobs.ashbyhq.com/kandou-ai/f5e36d84-8555-4c94-b2f1-da0905a08f7b) | Saint-Sulpice | Not specified | 2026-08-19 | 2026-09-27 | Interconnect / networking, AI / software |
-| Kandou | [Advanced R&D - Internship - Communication System Modelling](https://jobs.ashbyhq.com/kandou-ai/eadb7910-6e02-45af-b78f-600363f3e8cf) | Saint-Sulpice | Not specified | 2026-08-19 | 2026-09-27 | Interconnect / networking, AI / software |
-| Kandou | [Advanced R&D - Internship - Digital Design](https://jobs.ashbyhq.com/kandou-ai/bf59e82a-9c64-4e6b-aab9-d3ed6b0e904c) | Saint-Sulpice | Not specified | 2026-09-08 | 2026-09-27 | RTL / verification, Physical design, Interconnect / networking, AI / software |
-| Kandou | [Advanced R&D - Internship - Signal Processing](https://jobs.ashbyhq.com/kandou-ai/b9422f2c-1244-4451-9cae-13bf9111c7d8) | Saint-Sulpice | Not specified | 2026-09-08 | 2026-09-27 | Interconnect / networking, AI / software |
-| Kandou | [Internship - AI Engineer](https://jobs.ashbyhq.com/kandou-ai/19c7570c-8941-4777-9e61-dbacd81b94e8) | Saint-Sulpice | Not specified | 2026-09-09 | 2026-09-27 | RTL / verification, Interconnect / networking, AI / software |
-| Kandou | [Internship - Semiconductor Engineering](https://jobs.ashbyhq.com/kandou-ai/0e0b89a5-9e6e-455b-a0ba-3cd8d028f168) | Dortmund | Not specified | 2026-09-01 | 2026-09-27 | RTL / verification, Physical design, Interconnect / networking, AI / software |
+_No verified matching openings found in successfully checked sources. See coverage before interpreting this._
 
 ### PHOTONICS
 
@@ -147,10 +140,9 @@ _No verified matching openings found in successfully checked sources. See covera
 | --- | --- | --- | --- | --- | --- | --- |
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) | Boston, MA | Summer 2027 | 2026-11-24 | 2026-11-25 | Server / validation, RTL / verification, Interconnect / networking, AI / software |
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) | Mountain View, CA | Summer 2027 | 2026-11-24 | 2026-11-25 | Server / validation, RTL / verification, Interconnect / networking, AI / software |
-| Arago | [Software Engineer Intern](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) | Paris Office | Not specified | 2026-11-20 | 2026-11-20 | Interconnect / networking, Embedded / boards, AI / software |
-| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Interconnect / networking, AI / software |
-| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) | Boston, MA; Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | RTL / verification, Physical design, Interconnect / networking, AI / software |
-| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | RTL / verification, Physical design, Interconnect / networking, AI / software |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, Interconnect / networking, AI / software |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) | Boston, MA; Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, RTL / verification, Physical design, Interconnect / networking, AI / software |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, RTL / verification, Physical design, Interconnect / networking, AI / software |
 | Lightmatter | [Chip Architecture Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) | Boston, MA; Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Server / validation, Interconnect / networking, Embedded / boards, AI / software |
 | Lightmatter | [Electrical Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) | Boston, MA | Summer 2027 | 2026-11-12 | 2026-11-19 | Server / validation, Interconnect / networking, Embedded / boards, AI / software |
 | Lightmatter | [Electrical Engineering Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) | Mountain View, CA | Summer 2027 | 2026-11-12 | 2026-11-19 | Server / validation, Interconnect / networking, Embedded / boards, AI / software |
@@ -171,7 +163,6 @@ _No verified matching openings found in successfully checked sources. See covera
 | Metalenz | [Camera Software Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/979c12dd-e71a-41b5-9c5f-a0d7204a22f6) | Boston, MA | Summer 2027 | 2026-10-21 | 2026-11-11 | Embedded / boards, AI / software |
 | Metalenz | [Meta-Optics Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/c8150d66-9f72-4508-ac94-8a7efa54e206) | Boston, MA | Summer 2027 | 2026-11-02 | 2026-11-11 | Interconnect / networking, AI / software |
 | Metalenz | [Optical Metrology Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4) | Boston, MA | Summer 2027 | 2026-11-05 | 2026-11-11 | Interconnect / networking, AI / software |
-| Ayar Labs | [Intern, Laser Module Test Engineer](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb2a439c1151) | Hsinchu, Taiwan | Not specified | 2026-11-11 | 2026-11-11 | Server / validation, Interconnect / networking, AI / software |
 | Ayar Labs | [Intern, Experimentalist, Lasers and Opto-electronic System](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b16d4967169e) | San Jose, CA, United States | Not specified | 2026-11-06 | 2026-11-06 | Server / validation, Interconnect / networking, AI / software |
 | Ayar Labs | [Intern, Photonic Device Design](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b17fd72122cb) | San Jose, CA, United States | Not specified | 2026-11-06 | 2026-11-06 | Server / validation, Interconnect / networking, AI / software |
 | Ayar Labs | [Intern, Photonics Design - Advanced Filter Design](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b174c1a41e2a) | San Jose, CA, United States | Not specified | 2026-11-06 | 2026-11-06 | Interconnect / networking, AI / software |
@@ -189,18 +180,9 @@ _No verified matching openings found in successfully checked sources. See covera
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sygaldry | [Quantum Hardware Summer 2027 Internship Program](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) | Ann Arbor | Summer 2027 | 2026-12-02 | 2026-12-03 | Interconnect / networking, AI / software |
-| PQShield | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | RTL / verification, Embedded / boards, AI / software |
-| PQShield | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred | Not specified | 2026-11-26 | 2026-11-30 | Embedded / boards, AI / software |
-| Quantum Motion | [PhD Programme - 2027/2028 Academic Year](https://quantummotion.jobs.personio.com/job/2890172?language=en) | London, UK | Not specified | Unknown | 2026-11-16 | Server / validation, Physical design, AI / software |
 | Sygaldry | [Internship/Research Engineer](https://jobs.ashbyhq.com/sygaldry-technologies/97918981-2ef3-4f17-96e1-1ad379f7dab1) | Ann Arbor | Not specified | 2026-10-21 | 2026-11-05 | Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Atom Computing | [Research Intern](https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc) | Berkeley, CA | Not specified | 2026-10-14 | 2026-11-04 | AI / software |
-| Quantum Motion | [Quantum Theory Internship Programme 2027](https://quantummotion.jobs.personio.com/job/2853487?language=en) | London, UK | Summer 2027 | Unknown | 2026-10-21 | Physical design, Embedded / boards, AI / software |
 | PsiQuantum | [Intern, Optical Packaging and Characterization Engineer](https://www.psiquantum.com/apply?gh_jid=7761881003) | Milpitas, California | Not specified | 2026-06-02 | 2026-09-27 | Interconnect / networking, AI / software |
-| PsiQuantum | [Intern, Quantum Algorithms and Compilation](https://www.psiquantum.com/apply?gh_jid=7695559003) | Remote | Not specified | 2026-04-15 | 2026-09-27 | Interconnect / networking, AI / software |
-| PsiQuantum | [Intern, Quantum Applications](https://www.psiquantum.com/apply?gh_jid=7821980003) | Australia | Not specified | 2026-08-12 | 2026-09-27 | Interconnect / networking, AI / software |
-| PsiQuantum | [Intern, Quantum Architecture](https://www.psiquantum.com/apply?gh_jid=6536805003) | Remote | Not specified | 2025-04-24 | 2026-09-27 | RTL / verification, Interconnect / networking, AI / software |
-| PsiQuantum | [Intern, System Architecture](https://www.psiquantum.com/apply?gh_jid=7695577003) | Brisbane, Queensland, Australia; Daresbury, England | Not specified | 2026-06-23 | 2026-09-27 | Interconnect / networking, AI / software |
-| PsiQuantum | [Internship Resume Submission – Australia only](https://www.psiquantum.com/apply?gh_jid=7519464003) | Australia | Not specified | 2025-11-05 | 2026-09-27 | Server / validation, RTL / verification, Interconnect / networking, AI / software |
 
 ### RISC-V
 

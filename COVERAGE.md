@@ -427,3 +427,6 @@ Every upstream startup is listed. Company country is headquarters, not job locat
 | [Zettascale Computing](https://zscc.ai) | AI | US | Partial / needs review | [Source](https://zscc.ai/careers); [Source](https://zscc.ai/); [Source](https://zscc.ai/careers?job_id=109821); [Source](https://zscc.ai/careers?job_id=126056); [Source](https://zscc.ai/careers?job_id=127262) | 2026-12-08T02:21:21+00:00 | — |
 | [Zoo](https://zoo.dev) | EDA | US | API checked | [Source](https://job-boards.greenhouse.io/zoo); [Source](https://zoo.dev/careers); [Source](https://zoo.dev/jobs/4656033005?gh_src&gh_jid=4656033005); [Source](https://zoo.dev/jobs/4690540005?gh_src&gh_jid=4690540005); [Source](https://zoo.dev/jobs/4715373005?gh_src&gh_jid=4715373005); [Source](https://zoo.dev/jobs/4690541005?gh_src&gh_jid=4690541005) | 2026-12-08T02:21:19+00:00 | — |
 | [ZuriQ](https://zuriq.com) | QUANTUM | CH | Discovery blocked / needs review | — | 2026-12-08T02:21:20+00:00 | — |
+| [Astera Labs](https://www.asteralabs.com) | NETWORKING | US | Not checked | — | — | — |
+| [Cerebras Systems](https://www.cerebras.ai) | AI | US | Not checked | — | — | — |
+| [SK hynix America](https://www.skhynix.com) | MEMORY | US | Not checked | — | — | — |

@@ -17,13 +17,27 @@ NONTECH = re.compile(r'\b(marketing|human resources|recruit(?:ing|ment)|finance|
 CAREER = re.compile(r'career|\bjobs?\b|join.{0,15}(team|us)|open positions|vacancies|opportunities|work with us', re.I)
 ATS = re.compile(r'https?://(?:[\w.-]*greenhouse\.io|(?:jobs|jobs\.eu)\.lever\.co|jobs\.ashbyhq\.com|apply\.workable\.com|[\w-]+\.recruitee\.com)/[^\s<>"\']*', re.I)
 FIT = {
+ 'Signal / power integrity':r'\b(signal integrity|power integrity|si/pi|sipi|si-pi|high.speed (?:digital|design|interface|channel|signal)|s.parameters?|hfss|sigrity|siwave|keysight ads|tdr|vna|eye diagram|crosstalk|transmission line|impedance|channel (?:modeling|simulation)|de.embedding|ibis|electrical validation)\b',
+ 'Analog / SerDes':r'\b(serdes|analog|mixed.signal|ams|pam4|transceiver|phy|retimer|equali[sz]ation|ctle|dfe)\b',
  'Server / validation':r'\b(server|validation|bring.up|debug|platform|post.silicon|ras)\b',
  'RTL / verification':r'\b(rtl|asic|fpga|verilog|verification|digital design|soc)\b',
  'Physical design':r'\b(physical design|sta|timing|place.and.route|cadence|innovus)\b',
- 'Interconnect / networking':r'\b(pcie|cxl|network|networking|interconnect|ethernet|photonics|optical)\b',
+ 'Interconnect / networking':r'\b(pcie|cxl|ualink|nvlink|network|networking|interconnect|ethernet|photonics|optical|packaging|package design|chiplet)\b',
  'Embedded / boards':r'\b(embedded|firmware|pcb|board|microcontroller|stm32)\b',
  'AI / software':r'\b(software|python|compiler|machine learning|ai|ml|algorithm)\b'
 }
+# US-only mode: the README, US.md and CSV show only roles with a US location.
+US_ONLY = True
+US_STATES = 'alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming'
+US_CITIES = 'san francisco|san jose|santa clara|sunnyvale|mountain view|palo alto|menlo park|milpitas|fremont|cupertino|los gatos|berkeley|oakland|irvine|san diego|los angeles|el segundo|hawthorne|austin|dallas|houston|boston|cambridge,? ma|burlington|pittsburgh|seattle|redmond|bellevue|portland|hillsboro|boulder|fort collins|phoenix|chandler|tempe|durham|raleigh|cary|morrisville|atlanta|nyc|brooklyn|chicago|ann arbor|salt lake|reno|folsom|columbia'
+US_RE = re.compile(r'\b(united states|usa|u\.s\.a?\.?|us[- ]remote|remote[- ,(]*(?:us|usa|united states)|' + US_STATES + '|' + US_CITIES + r')\b|,\s*(?:AL|AZ|CA|CO|CT|FL|GA|IL|IN|MA|MD|MI|MN|NC|NH|NJ|NM|NV|NY|OH|OR|PA|SC|TN|TX|UT|VA|VT|WA|WI|DC)\b', re.I)
+NON_US_RE = re.compile(r'\b(canada|toronto|ontario|vancouver|british columbia|montr[eé]al|quebec|ottawa|calgary|waterloo|mexico|guadalajara)\b', re.I)
+def is_us(location):
+    # A multi-location role counts if any one segment is in the US; Canadian segments never count via ", CA".
+    for seg in re.split(r';| or |\|', str(location or '')):
+        if US_RE.search(seg) and not NON_US_RE.search(seg): return True
+    return False
+
 LOCKS = {}; ROBOTS = {}; GLOBAL_LOCK = threading.Lock()
 
 def now(): return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
@@ -114,6 +128,17 @@ def sync_companies(refresh=False):
         companies.append({'id':slug(row['Company']), 'name':row['Company'].strip(),'website':website,
                           'category':row['Technology'].strip(),'country':row['Country'].strip(),
                           'in_requested_categories':row['Technology'].strip() in CATEGORIES})
+    # Hand-curated companies outside the startup database (e.g. public SI / high-speed connectivity firms).
+    extra=ROOT/'data/extra_companies.csv'
+    if extra.exists():
+        known={c['id'] for c in companies}
+        for row in csv.DictReader(extra.open()):
+            if not row.get('Company','').strip() or slug(row['Company']) in known: continue
+            website=row['Website'].strip()
+            if not website.startswith(('http://','https://')): website='https://'+website
+            companies.append({'id':slug(row['Company']),'name':row['Company'].strip(),'website':website,
+                              'category':row['Technology'].strip(),'country':row['Country'].strip(),
+                              'in_requested_categories':row['Technology'].strip() in CATEGORIES,'curated':True})
     if len({c['id'] for c in companies})!=len(companies): raise ValueError('Duplicate company IDs')
     write_json(ROOT/'data/companies.json',companies)
     return companies
@@ -362,13 +387,13 @@ def link(label,url): return '['+cell(label).replace('[','\\[').replace(']','\\]'
 def table(headers,rows): return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(cell(x) for x in row)+' |' for row in rows])
 
 def render(companies,jobs,reports,stamp):
-    opened=[j for j in jobs if j['status']=='open']; byid={r['company_id']:r for r in reports}
+    opened=[j for j in jobs if j['status']=='open' and (not US_ONLY or is_us(j['location']))]; byid={r['company_id']:r for r in reports}
     complete=sum(r['coverage']=='API checked' for r in reports)
-    lines=['# Semiconductor Startup Internships','', '**2027 watchlist + all other terms · US + international · technical roles**','',
+    lines=['# Semiconductor Startup Internships','', '**2027 watchlist + all other terms · US locations only · technical roles · signal integrity / high-speed focus**','',
     'A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).','',
-    f'Latest scan: **{stamp}** · **{len(companies)} companies registered** · **{complete} with successful complete board API checks** · **{len(opened)} open technical internships found**.','',
+    f'Latest scan: **{stamp}** · **{len(companies)} companies registered** · **{complete} with successful complete board API checks** · **{len(opened)} open US technical internships found**.','',
     '**Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).','',
-    '[US locations](US.md) · [International / other locations](INTERNATIONAL.md) · [All companies / coverage](COVERAGE.md) · [Change log](CHANGELOG.md) · [Closed / unconfirmed](ARCHIVE.md) · [Setup](SETUP.md)','',
+    '[US locations](US.md) · [Big-company SI watchlist](WATCHLIST.md) · [All companies / coverage](COVERAGE.md) · [Change log](CHANGELOG.md) · [Closed / unconfirmed](ARCHIVE.md) · [Setup](SETUP.md)','',
     '## Dates and status','',
     '- **Posted** is the employer-supplied date, where available. It may reflect republication. “Unknown” means the source does not expose it; update timestamps are never substituted.',
     '- **First found** is when this tracker first saw the job; it is not a release date.',
@@ -378,6 +403,9 @@ def render(companies,jobs,reports,stamp):
     '- No resume, contact details, or application documents are included.','', '## Open internships','', '**Polling:** GitHub Actions checks every six hours. [View runs](https://github.com/sarva12/Semiconductor-Startup-Internships-2027/actions/workflows/update.yml). [Export CSV](data/internships.csv).','']
     headers=['Company','Role / apply','Location','Term','Posted','First found','Relevance']
     def rows(items): return [[j['company'],link(j['title'],j['url']),j['location'],j['term'],(j.get('employer_posted_at') or 'Unknown')[:10],j['first_seen_at'][:10],', '.join(j['fit_tags']) or 'Explore'] for j in sorted(items,key=lambda j:(j['first_seen_at'],j['company']),reverse=True)]
+    si=[j for j in opened if {'Signal / power integrity','Analog / SerDes'} & set(j['fit_tags'])]
+    lines += ['## ⚡ Signal integrity / high-speed picks','','Roles whose title or description mentions SI/PI, high-speed channels, SerDes or analog/mixed-signal work. Also listed in their category below.','',
+              table(headers,rows(si)) if si else '_None found in this scan._','','## By category','']
     lines += ['**Jump to:** '+ ' · '.join(link(cat,'#'+cat.lower().replace('-','-')) for cat in CATEGORIES),'']
     for cat in CATEGORIES+sorted({c['category'] for c in companies}-set(CATEGORIES)):
         entries=[j for j in opened if j['category']==cat]
@@ -392,15 +420,16 @@ def render(companies,jobs,reports,stamp):
     (ROOT/'COVERAGE.md').write_text('# Company coverage\n\nEvery upstream startup is listed. Company country is headquarters, not job location. API checked means a supported public board was retrieved; it is not a guarantee of all-company coverage. Errors remain visible.\n\n'+table(['Company','Category','HQ','Coverage','Careers / boards','Checked UTC','Issues'],coverage)+'\n')
     (ROOT/'LEADS.md').write_text('# Internship leads requiring verification\n\nThese are not counted as open jobs.\n\n'+table(['Company','Link','Status'],leadrows)+'\n')
     (ROOT/'ARCHIVE.md').write_text('# Closed, unconfirmed, and excluded\n\nExcluded means a listing was attributed to the wrong employer; it is not an opening at the listed startup.\n\n'+table(['Company','Role','Status','First found','Last seen','Closed at'],[[j['company'],link(j['title'],j['url']),j['status'],j['first_seen_at'],j['last_seen_at'],j.get('closed_at')] for j in jobs if j['status']!='open'])+'\n')
-    us=re.compile(r'\b(united states|usa|u\.s\.|california|texas|new york|massachusetts|oregon|washington|pennsylvania|colorado|arizona|georgia|san francisco|san jose|santa clara|austin|boston|pittsburgh|seattle|cupertino|sunnyvale|mountain view|san diego|durham|raleigh|portland|boulder|cambridge,? ma)\b|,\s*(CA|TX|MA|NY|WA|OR|PA|CO|AZ|GA|NC)\b',re.I)
-    for filename,title,items in [('US.md','US location matches',[j for j in opened if us.search(j['location'])]),('INTERNATIONAL.md','International / other / unspecified locations',[j for j in opened if not us.search(j['location'])])]:
+    for filename,title,items in [('US.md','US location matches',[j for j in opened if is_us(j['location'])])]:
         (ROOT/filename).write_text('# '+title+'\n\nLocation keyword grouping only. Multi-country roles may appear in US results; remote eligibility is not inferred. Consult the full README and employer listing.\n\n'+table(headers,rows(items))+'\n')
-    events=read_json(ROOT/'data/events.json',[])
+    (ROOT/'INTERNATIONAL.md').write_text('# International roles\n\nThis tracker runs in US-only mode, so non-US roles are not listed. They are still kept in `data/jobs.json`; set `US_ONLY = False` in `scripts/tracker.py` to show them again.\n')
+    events=[e for e in read_json(ROOT/'data/events.json',[]) if not US_ONLY or is_us(next((j['location'] for j in jobs if j['id']==e['job_id']),''))]
     (ROOT/'CHANGELOG.md').write_text('# Internship change log\n\nEvents use observation time in UTC, not employer publication time.\n\n'+table(['Observed UTC','Event','Company','Role'],[[e['at'],e['event'],e['company'],link(e['title'],e['url'])] for e in reversed(events)])+'\n')
     with (ROOT/'data/internships.csv').open('w',newline='') as f:
         fields=['company','category','title','location','term','status','url','employer_posted_at','first_seen_at','last_seen_at','fit_tags']
         writer=csv.DictWriter(f,fields,extrasaction='ignore'); writer.writeheader()
-        for j in jobs: writer.writerow(j|{'fit_tags':'; '.join(j['fit_tags'])})
+        for j in jobs:
+            if not US_ONLY or is_us(j['location']): writer.writerow(j|{'fit_tags':'; '.join(j['fit_tags'])})
 
 def main():
     p=argparse.ArgumentParser(); p.add_argument('--refresh-companies',action='store_true'); p.add_argument('--rediscover',action='store_true'); p.add_argument('--workers',type=int,default=12); p.add_argument('--limit',type=int); p.add_argument('--render-only',action='store_true'); args=p.parse_args()

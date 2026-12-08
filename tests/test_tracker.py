@@ -82,4 +82,16 @@ class TrackerTests(unittest.TestCase):
         jobs,_=t.reconcile([job],[],[],'2026-09-28T00:00:00+00:00')
         self.assertEqual(jobs[0]['status'],'excluded')
 
+    def test_us_only_location_filter(self):
+        for loc in ['San Jose, CA','Santa Clara, California, United States','Austin, TX','Remote - US','Toronto, Canada; San Jose, CA','Cary, North Carolina']:
+            self.assertTrue(t.is_us(loc),loc)
+        for loc in ['Toronto, Ontario, CA','Paris Office','Tel Aviv-Yafo, Israel','Vancouver, BC, Canada','Not specified']:
+            self.assertFalse(t.is_us(loc),loc)
+    def test_signal_integrity_tag(self):
+        j={'title':'Signal Integrity Engineer Intern','description':'HFSS, VNA and TDR measurements','source_id':'s','external_id':'1'}
+        tags=t.annotate(j,{'name':'A','id':'a','category':'NETWORKING'})['fit_tags']
+        self.assertIn('Signal / power integrity',tags)
+        j={'title':'AMS Design Verification Engineer Intern','description':'SerDes PAM4','source_id':'s','external_id':'2'}
+        self.assertIn('Analog / SerDes',t.annotate(j,{'name':'A','id':'a','category':'NETWORKING'})['fit_tags'])
+
 if __name__=='__main__': unittest.main()

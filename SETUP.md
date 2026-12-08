@@ -57,3 +57,11 @@ Supported complete-board adapters: Greenhouse, Lever (global and EU), Ashby, Rec
 Keep data files when updating the code. Deleting them resets first-found dates and history. Job board migration may produce a new identity because board IDs differ. Generic pages cannot establish company-wide closure, so absent generic jobs become unconfirmed. Relevance is a keyword hint, not a hiring prediction; degree, sponsorship, citizenship and dates must be checked in the employer's requirements.
 
 The scanner detects internship titles and structured internship employment types, excludes obvious nontechnical departments, and keeps other technical internships. Some multilingual titles and unconventional descriptions may be missed. The coverage report is the authoritative record of what the scan did and did not inspect.
+
+## Add a company that isn't in the startup database
+
+Add a row to `data/extra_companies.csv` (same columns as `data/upstream.csv`), then add its verified job board to `data/source_overrides.json` using the company's slug as the key (e.g. `astera-labs`). Big companies on Workday or custom sites can't be polled, so list them in `WATCHLIST.md` instead.
+
+## US-only mode
+
+`US_ONLY = True` in `scripts/tracker.py` limits the README, `US.md`, the change log and the CSV to US locations. Non-US roles are still stored in `data/jobs.json`.
