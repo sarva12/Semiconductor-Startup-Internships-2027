@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-08T18:50:45+00:00 | closed | Ayar Labs | [Intern, Link Modeling/Architecture - Statistical Analysis & Modeling](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b1970fbb2d82) |
 | 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Workplace Strategy & Project Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005) |
 | 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Talent Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732415005) |
 | 2026-12-08T06:42:49+00:00 | new | Astera Labs | [System Validation Engineer Intern (Vancouver)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005) |
