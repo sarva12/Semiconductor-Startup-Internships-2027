@@ -4,6 +4,52 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Workplace Strategy & Project Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Talent Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732415005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [System Validation Engineer Intern (Vancouver)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Supply Chain Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731991005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Signal Integrity Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [SG&A AI Implementation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Product Quality Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Product Engineering Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731410005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Product Applications Engineer Intern (Leo)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732216005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Procurement Operations Specialist Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731993005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Procurement Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743399005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Platform Solutions Product Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731590005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Platform Solutions Engineer Intern (MechE)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731588005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Platform Solutions Engineer Intern (CE)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731587005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Platform Software Diagnostics Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Physical Design Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727569005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Packaging Automation & Data Engineering Intern (Spring 2027 - January Start)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [NPI Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Lab Strategy Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731583005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Hardware Test/Mechanical Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Hardware Lab Engineer Intern (Co-Op, Spring or Fall only)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Hardware Electrical Validation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4740145005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Hardware Design Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Firmware Engineering Intern (Optical)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738565005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Facilities Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731393005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Engineering Ops Technology Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731411005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Emulation Engineering Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731394005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Electrical Validation Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724534005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Digital Design Engineering Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731407005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [DFT Engineering Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728387005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Design Verification Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4722012005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Design Engineering Intern (CCE2)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727655005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Design Architecture Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731413005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Data Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731995005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [CyberSecurity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743021005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Compensation and Benefits Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732417005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Business Acceleration Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [ATE Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731409005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Applied AI Intern (Non-Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Applied AI Engineer Intern (Silicon Engineering)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Analog Mixed Signal Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739767005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [AMS Digital Design Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739915005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [AMS Design Verification Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743360005) |
+| 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Advanced DV Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731412005) |
+| 2026-12-08T06:42:49+00:00 | new | Upscale AI | [Advanced SerDes & Analog/Mixed-Signal IC Design Intern – Summer 2027](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9) |
 | 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Silicon Validation & Test Automation, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008) |
 | 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Quality & Reliability, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474812008?gh_jid=5474812008) |
 | 2026-12-04T21:02:51+00:00 | closed | Lightmatter | [Firmware Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) |
