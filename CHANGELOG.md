@@ -4,6 +4,12 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-10T03:23:50+00:00 | updated | Astera Labs | [Serdes Failure Analysis Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005) |
+| 2026-12-10T03:23:50+00:00 | new | Cerebras Systems | [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75) |
+| 2026-12-10T03:23:50+00:00 | new | Cerebras Systems | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) |
+| 2026-12-10T03:23:50+00:00 | new | Cerebras Systems | [Power Validation Engineer New Grad](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) |
+| 2026-12-10T03:23:50+00:00 | new | Cerebras Systems | [Electrical Engineer New Grad](https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676) |
+| 2026-12-10T03:23:50+00:00 | new | Lightmatter | [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) |
 | 2026-12-08T18:50:45+00:00 | closed | Ayar Labs | [Intern, Link Modeling/Architecture - Statistical Analysis & Modeling](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b1970fbb2d82) |
 | 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Workplace Strategy & Project Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005) |
 | 2026-12-08T06:42:49+00:00 | new | Astera Labs | [Talent Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732415005) |
