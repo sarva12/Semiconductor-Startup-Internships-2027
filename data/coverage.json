@@ -59,17 +59,24 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://aistorm.ai/careers/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://aistorm.ai",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://aistorm.ai/careers/",
+        "error": "HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:01+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "aistorm",
-    "checked_at": "2026-12-11T15:24:03+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -82,9 +89,9 @@
       "https://www.aheadcomputing.com/career/cpu-performance-architect"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:00+00:00",
+    "discovered_at": "2026-12-12T09:45:32+00:00",
     "company_id": "ahead-computing",
-    "checked_at": "2026-12-11T15:24:01+00:00",
+    "checked_at": "2026-12-12T09:45:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -103,9 +110,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:23:59+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "agile-analog",
-    "checked_at": "2026-12-11T15:24:00+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -123,9 +130,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:00+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "agnit-semiconductor",
-    "checked_at": "2026-12-11T15:24:00+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -147,7 +154,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:17:58+00:00",
     "company_id": "allspice-io",
-    "checked_at": "2026-12-11T15:23:59+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [
       "ashby:allspice"
     ],
@@ -166,9 +173,9 @@
       "https://agentrys.ai/careers/solutions-engineer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:23:59+00:00",
+    "discovered_at": "2026-12-12T09:45:32+00:00",
     "company_id": "agentrys",
-    "checked_at": "2026-12-11T15:24:00+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -179,9 +186,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:23:58+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "abacus-semiconductor",
-    "checked_at": "2026-12-11T15:23:58+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -195,9 +202,9 @@
       "https://agitalabs.com/jobs/embedded-privacy-technology-entrepreneur/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:02+00:00",
+    "discovered_at": "2026-12-12T09:45:35+00:00",
     "company_id": "agita-labs",
-    "checked_at": "2026-12-11T15:24:03+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -233,7 +240,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:17:57+00:00",
     "company_id": "akhetonics",
-    "checked_at": "2026-12-11T15:23:59+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [],
     "errors": [
       {
@@ -253,9 +260,9 @@
       "https://ambientscientific.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:07+00:00",
+    "discovered_at": "2026-12-12T09:45:40+00:00",
     "company_id": "ambient-scientific",
-    "checked_at": "2026-12-11T15:24:12+00:00",
+    "checked_at": "2026-12-12T09:45:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -264,20 +271,32 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://hyperpv.com/",
-      "https://hyperpv.com/careers/",
-      "https://hyperpv.com/job/engineering-manager/",
-      "https://hyperpv.com/job/product-designer/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://amsimcel.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://hyperpv.com/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://hyperpv.com/careers/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://hyperpv.com/job/engineering-manager/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:15+00:00",
+    "discovered_at": "2026-12-12T09:45:33+00:00",
     "company_id": "amsimcel",
-    "checked_at": "2026-12-11T15:24:21+00:00",
+    "checked_at": "2026-12-12T09:45:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -289,9 +308,9 @@
       "https://anabrid.com/career/digital-asic-designer-m-w-d"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:06+00:00",
+    "discovered_at": "2026-12-12T09:45:35+00:00",
     "company_id": "anabrid",
-    "checked_at": "2026-12-11T15:24:09+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -325,9 +344,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:05+00:00",
+    "discovered_at": "2026-12-12T09:45:36+00:00",
     "company_id": "atoms-ai",
-    "checked_at": "2026-12-11T15:24:05+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -343,9 +362,9 @@
         "error": "robots.txt unavailable: <urlopen error [Errno 111] Connection refused>"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:00+00:00",
+    "discovered_at": "2026-12-12T09:45:32+00:00",
     "company_id": "andapt",
-    "checked_at": "2026-12-11T15:24:00+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -361,9 +380,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:04+00:00",
+    "discovered_at": "2026-12-12T09:45:34+00:00",
     "company_id": "atlant-3d",
-    "checked_at": "2026-12-11T15:24:04+00:00",
+    "checked_at": "2026-12-12T09:45:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -389,7 +408,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:02+00:00",
     "company_id": "anello",
-    "checked_at": "2026-12-11T15:24:01+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [
       "greenhouse:anellophotonics"
     ],
@@ -413,7 +432,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:02+00:00",
     "company_id": "arago",
-    "checked_at": "2026-12-11T15:24:01+00:00",
+    "checked_at": "2026-12-12T09:45:32+00:00",
     "successful_sources": [
       "ashby:arago"
     ],
@@ -426,9 +445,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:07+00:00",
+    "discovered_at": "2026-12-12T09:45:36+00:00",
     "company_id": "aule-technologies",
-    "checked_at": "2026-12-11T15:24:07+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -441,9 +460,9 @@
       "https://ascenium.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:05+00:00",
+    "discovered_at": "2026-12-12T09:45:35+00:00",
     "company_id": "ascenium",
-    "checked_at": "2026-12-11T15:24:06+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -454,9 +473,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:13+00:00",
+    "discovered_at": "2026-12-12T09:45:44+00:00",
     "company_id": "argus-space",
-    "checked_at": "2026-12-11T15:24:13+00:00",
+    "checked_at": "2026-12-12T09:45:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -480,9 +499,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:04+00:00",
+    "discovered_at": "2026-12-12T09:45:33+00:00",
     "company_id": "aspinity",
-    "checked_at": "2026-12-11T15:24:04+00:00",
+    "checked_at": "2026-12-12T09:45:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -502,9 +521,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:06+00:00",
+    "discovered_at": "2026-12-12T09:45:36+00:00",
     "company_id": "atmosic",
-    "checked_at": "2026-12-11T15:24:07+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -517,24 +536,9 @@
       "https://beamshaping.io/jobs/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:11+00:00",
+    "discovered_at": "2026-12-12T09:45:38+00:00",
     "company_id": "beam",
-    "checked_at": "2026-12-11T15:24:11+00:00",
-    "successful_sources": [],
-    "errors": [],
-    "leads": [],
-    "coverage": "Partial / needs review",
-    "total_board_jobs": 0
-  },
-  {
-    "sources": [],
-    "career_pages": [
-      "https://azimuth-ai.com/careers.html"
-    ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:11+00:00",
-    "company_id": "azimuth-ai",
-    "checked_at": "2026-12-11T15:24:12+00:00",
+    "checked_at": "2026-12-12T09:45:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -544,10 +548,32 @@
   {
     "sources": [],
     "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://azimuth-ai.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://azimuth-ai.com/careers.html",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:45:38+00:00",
+    "company_id": "azimuth-ai",
+    "checked_at": "2026-12-12T09:45:38+00:00",
+    "successful_sources": [],
+    "errors": [],
+    "leads": [],
+    "coverage": "Discovery blocked / needs review",
+    "total_board_jobs": 0
+  },
+  {
+    "sources": [],
+    "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:13+00:00",
+    "discovered_at": "2026-12-12T09:45:39+00:00",
     "company_id": "bluespec",
-    "checked_at": "2026-12-11T15:24:13+00:00",
+    "checked_at": "2026-12-12T09:45:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -570,7 +596,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:11+00:00",
     "company_id": "black-semiconductor",
-    "checked_at": "2026-12-11T15:24:12+00:00",
+    "checked_at": "2026-12-12T09:45:38+00:00",
     "successful_sources": [
       "ashby:blacksemiconductor"
     ],
@@ -588,9 +614,9 @@
         "error": "HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:13+00:00",
+    "discovered_at": "2026-12-12T09:45:39+00:00",
     "company_id": "bolt-semiconductor",
-    "checked_at": "2026-12-11T15:24:13+00:00",
+    "checked_at": "2026-12-12T09:45:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -606,9 +632,9 @@
       "https://bossemiconductors.jobday.vn/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:18+00:00",
+    "discovered_at": "2026-12-12T09:45:43+00:00",
     "company_id": "bos-semiconductors",
-    "checked_at": "2026-12-11T15:24:19+00:00",
+    "checked_at": "2026-12-12T09:45:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -638,9 +664,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:11+00:00",
+    "discovered_at": "2026-12-12T09:45:38+00:00",
     "company_id": "beacon-photonics",
-    "checked_at": "2026-12-11T15:24:11+00:00",
+    "checked_at": "2026-12-12T09:45:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -658,9 +684,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:04+00:00",
+    "discovered_at": "2026-12-12T09:45:35+00:00",
     "company_id": "analog-photonics",
-    "checked_at": "2026-12-11T15:24:05+00:00",
+    "checked_at": "2026-12-12T09:45:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -673,9 +699,9 @@
       "https://www.astrus.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:06+00:00",
+    "discovered_at": "2026-12-12T09:45:34+00:00",
     "company_id": "astrus",
-    "checked_at": "2026-12-11T15:24:06+00:00",
+    "checked_at": "2026-12-12T09:45:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -692,9 +718,9 @@
       "https://ats.rippling.com/bronco-ai/jobs/960be591-6a98-4129-ae6d-31614d0590a7/apply"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:16+00:00",
+    "discovered_at": "2026-12-12T09:45:42+00:00",
     "company_id": "bronco-ai",
-    "checked_at": "2026-12-11T15:24:17+00:00",
+    "checked_at": "2026-12-12T09:45:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -704,10 +730,15 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:15+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://build4sim.com",
+        "error": "robots.txt unavailable: <urlopen error timed out>"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:46:10+00:00",
     "company_id": "build4sim-inc",
-    "checked_at": "2026-12-11T15:24:15+00:00",
+    "checked_at": "2026-12-12T09:46:10+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -723,9 +754,9 @@
         "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:17+00:00",
+    "discovered_at": "2026-12-12T09:45:43+00:00",
     "company_id": "celero-communications",
-    "checked_at": "2026-12-11T15:24:17+00:00",
+    "checked_at": "2026-12-12T09:45:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -736,9 +767,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:14+00:00",
+    "discovered_at": "2026-12-12T09:45:40+00:00",
     "company_id": "blueshift-memory",
-    "checked_at": "2026-12-11T15:24:14+00:00",
+    "checked_at": "2026-12-12T09:45:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -754,9 +785,9 @@
         "error": "robots.txt unavailable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:16+00:00",
+    "discovered_at": "2026-12-12T09:45:42+00:00",
     "company_id": "cassia-ai",
-    "checked_at": "2026-12-11T15:24:16+00:00",
+    "checked_at": "2026-12-12T09:45:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -767,9 +798,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:18+00:00",
+    "discovered_at": "2026-12-12T09:45:43+00:00",
     "company_id": "cellium",
-    "checked_at": "2026-12-11T15:24:18+00:00",
+    "checked_at": "2026-12-12T09:45:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -791,9 +822,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:14+00:00",
+    "discovered_at": "2026-12-12T09:45:40+00:00",
     "company_id": "blumind",
-    "checked_at": "2026-12-11T15:24:15+00:00",
+    "checked_at": "2026-12-12T09:45:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -816,13 +847,21 @@
   {
     "sources": [],
     "career_pages": [
-      "https://www.youtube.com/embed/zG8z8o0_ggI?si=aeDjV8p8DeKB9PdI",
-      "https://avicena.tech/careers/"
+      "https://www.youtube.com/embed/zG8z8o0_ggI?si=aeDjV8p8DeKB9PdI"
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:12+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://avicena.tech",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://avicena.tech/careers/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:45:37+00:00",
     "company_id": "avicena",
-    "checked_at": "2026-12-11T15:24:14+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -833,9 +872,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:24+00:00",
+    "discovered_at": "2026-12-12T09:45:49+00:00",
     "company_id": "celtro",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:49+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -857,7 +896,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:07+00:00",
     "company_id": "axelera",
-    "checked_at": "2026-12-11T15:24:07+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [
       "ashby:axelera"
     ],
@@ -875,9 +914,9 @@
       "https://boolsi.com/careers-infrastructure-engineer.html"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:15+00:00",
+    "discovered_at": "2026-12-12T09:45:40+00:00",
     "company_id": "boolsi",
-    "checked_at": "2026-12-11T15:24:16+00:00",
+    "checked_at": "2026-12-12T09:45:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -888,9 +927,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:18+00:00",
+    "discovered_at": "2026-12-12T09:45:44+00:00",
     "company_id": "cerfe-labs",
-    "checked_at": "2026-12-11T15:24:18+00:00",
+    "checked_at": "2026-12-12T09:45:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -909,9 +948,9 @@
         "error": "HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:03+00:00",
+    "discovered_at": "2026-12-12T09:45:33+00:00",
     "company_id": "aniah",
-    "checked_at": "2026-12-11T15:24:04+00:00",
+    "checked_at": "2026-12-12T09:45:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -924,9 +963,9 @@
       "https://ceremorphic.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:18+00:00",
+    "discovered_at": "2026-12-12T09:45:44+00:00",
     "company_id": "ceremorphic",
-    "checked_at": "2026-12-11T15:24:19+00:00",
+    "checked_at": "2026-12-12T09:45:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -939,9 +978,9 @@
       "https://circuitleap.ai/careers.html"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:20+00:00",
+    "discovered_at": "2026-12-12T09:45:45+00:00",
     "company_id": "circuitleap-ai",
-    "checked_at": "2026-12-11T15:24:20+00:00",
+    "checked_at": "2026-12-12T09:45:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -968,9 +1007,9 @@
       "https://jobs.gem.com/cadstrom-io"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:17+00:00",
+    "discovered_at": "2026-12-12T09:45:42+00:00",
     "company_id": "cadstrom",
-    "checked_at": "2026-12-11T15:24:18+00:00",
+    "checked_at": "2026-12-12T09:45:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -991,7 +1030,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:17+00:00",
     "company_id": "chipagents",
-    "checked_at": "2026-12-11T15:24:18+00:00",
+    "checked_at": "2026-12-12T09:45:44+00:00",
     "successful_sources": [
       "ashby:alpha-design-ai-inc"
     ],
@@ -1010,9 +1049,9 @@
       "https://finsweet.com/jobs/home"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:14+00:00",
+    "discovered_at": "2026-12-12T09:45:39+00:00",
     "company_id": "belfort",
-    "checked_at": "2026-12-11T15:24:15+00:00",
+    "checked_at": "2026-12-12T09:45:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1027,9 +1066,9 @@
       "https://www.appliedbrainresearch.com/career/head-of-software-operations"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:18+00:00",
+    "discovered_at": "2026-12-12T09:45:55+00:00",
     "company_id": "applied-brain-research",
-    "checked_at": "2026-12-11T15:24:27+00:00",
+    "checked_at": "2026-12-12T09:46:04+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1045,9 +1084,9 @@
         "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:21+00:00",
+    "discovered_at": "2026-12-12T09:45:46+00:00",
     "company_id": "cornami",
-    "checked_at": "2026-12-11T15:24:21+00:00",
+    "checked_at": "2026-12-12T09:45:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1068,14 +1107,18 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:26+00:00",
     "company_id": "ayar-labs",
-    "checked_at": "2026-12-11T15:24:19+00:00",
-    "successful_sources": [
-      "ayar:ayarlabs"
+    "checked_at": "2026-12-12T09:45:57+00:00",
+    "successful_sources": [],
+    "errors": [
+      {
+        "source": "ayar:ayarlabs",
+        "url": "https://ayarlabs.com/careers/",
+        "error": "Ayar career data schema changed"
+      }
     ],
-    "errors": [],
     "leads": [],
-    "coverage": "API checked",
-    "total_board_jobs": 81
+    "coverage": "Partial / needs review",
+    "total_board_jobs": 0
   },
   {
     "sources": [],
@@ -1083,9 +1126,9 @@
       "https://www.chipletz.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:20+00:00",
+    "discovered_at": "2026-12-12T09:45:45+00:00",
     "company_id": "chipletz",
-    "checked_at": "2026-12-11T15:24:20+00:00",
+    "checked_at": "2026-12-12T09:45:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1114,9 +1157,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:22+00:00",
+    "discovered_at": "2026-12-12T09:45:48+00:00",
     "company_id": "cyrillic",
-    "checked_at": "2026-12-11T15:24:22+00:00",
+    "checked_at": "2026-12-12T09:45:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1136,9 +1179,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:41+00:00",
+    "discovered_at": "2026-12-12T09:46:08+00:00",
     "company_id": "baya-systems",
-    "checked_at": "2026-12-11T15:25:02+00:00",
+    "checked_at": "2026-12-12T09:46:28+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1190,9 +1233,9 @@
       "https://denpaflux.factorial.com/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:28+00:00",
+    "discovered_at": "2026-12-12T09:45:51+00:00",
     "company_id": "denpaflux",
-    "checked_at": "2026-12-11T15:24:29+00:00",
+    "checked_at": "2026-12-12T09:45:52+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1232,9 +1275,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-05T08:03:16+00:00",
+    "discovered_at": "2026-12-12T09:45:54+00:00",
     "company_id": "diode-computers",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:54+00:00",
     "successful_sources": [
       "ashby:Diode"
     ],
@@ -1249,9 +1292,9 @@
       "https://dno.career.greetinghr.com/ko/home"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:27+00:00",
+    "discovered_at": "2026-12-12T09:45:53+00:00",
     "company_id": "dnotitia",
-    "checked_at": "2026-12-11T15:24:28+00:00",
+    "checked_at": "2026-12-12T09:45:54+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1262,9 +1305,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:24+00:00",
+    "discovered_at": "2026-12-12T09:45:49+00:00",
     "company_id": "degirum",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:49+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1279,9 +1322,9 @@
       "https://www.dovermicrosystems.com/about-us/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:27+00:00",
+    "discovered_at": "2026-12-12T09:45:52+00:00",
     "company_id": "dover",
-    "checked_at": "2026-12-11T15:24:28+00:00",
+    "checked_at": "2026-12-12T09:45:53+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1325,20 +1368,17 @@
   },
   {
     "sources": [],
-    "career_pages": [],
-    "discovery_errors": [
-      {
-        "url": "https://dashtechic.com/careers",
-        "error": "<urlopen error [Errno 104] Connection reset by peer>"
-      }
+    "career_pages": [
+      "https://dashtechic.com/careers"
     ],
-    "discovered_at": "2026-12-11T15:24:23+00:00",
+    "discovery_errors": [],
+    "discovered_at": "2026-12-12T09:45:48+00:00",
     "company_id": "dash-tech-ic",
-    "checked_at": "2026-12-11T15:24:23+00:00",
+    "checked_at": "2026-12-12T09:45:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Discovery blocked / needs review",
+    "coverage": "Partial / needs review",
     "total_board_jobs": 0
   },
   {
@@ -1350,9 +1390,9 @@
       "https://www.chipmind.ai/job-application"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:21+00:00",
+    "discovered_at": "2026-12-12T09:45:45+00:00",
     "company_id": "chipmind",
-    "checked_at": "2026-12-11T15:24:22+00:00",
+    "checked_at": "2026-12-12T09:45:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -1393,9 +1433,9 @@
       "https://talent.octopyd.com/careers/cognichip/apply/5f9670d0-7850-4843-89c5-39c8d0911c6f"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:23+00:00",
+    "discovered_at": "2026-12-12T09:45:47+00:00",
     "company_id": "cognichip",
-    "checked_at": "2026-12-11T15:24:25+00:00",
+    "checked_at": "2026-12-12T09:45:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1408,9 +1448,9 @@
       "https://deepx.career.greetinghr.com/ko/career"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:27+00:00",
+    "discovered_at": "2026-12-12T09:45:53+00:00",
     "company_id": "deepx",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -1430,9 +1470,9 @@
       "https://edgecortix.bamboohr.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:27+00:00",
+    "discovered_at": "2026-12-12T09:45:53+00:00",
     "company_id": "edgecortix",
-    "checked_at": "2026-12-11T15:24:29+00:00",
+    "checked_at": "2026-12-12T09:45:54+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1445,9 +1485,9 @@
       "https://edgeq.io/career/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:26+00:00",
+    "discovered_at": "2026-12-12T09:45:54+00:00",
     "company_id": "edgeq",
-    "checked_at": "2026-12-11T15:24:26+00:00",
+    "checked_at": "2026-12-12T09:45:54+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1475,9 +1515,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:29+00:00",
+    "discovered_at": "2026-12-12T09:45:55+00:00",
     "company_id": "enzzo",
-    "checked_at": "2026-12-11T15:24:29+00:00",
+    "checked_at": "2026-12-12T09:45:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1491,9 +1531,9 @@
       "https://www.youtube.com/embed/HgXkV11ANqc?rel=0&controls=0&autoplay=0&mute=0&start=0"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:16+00:00",
+    "discovered_at": "2026-12-12T09:45:41+00:00",
     "company_id": "cadlab-io",
-    "checked_at": "2026-12-11T15:24:17+00:00",
+    "checked_at": "2026-12-12T09:45:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1504,9 +1544,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:28+00:00",
+    "discovered_at": "2026-12-12T09:45:56+00:00",
     "company_id": "efinix",
-    "checked_at": "2026-12-11T15:24:28+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1533,7 +1573,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:31+00:00",
     "company_id": "etched",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [
       "ashby:Etched"
     ],
@@ -1567,7 +1607,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:34+00:00",
     "company_id": "ethernovia",
-    "checked_at": "2026-12-11T15:24:29+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [
       "greenhouse:ethernovia"
     ],
@@ -1585,9 +1625,9 @@
       "https://etopus.com/careers-socdesign/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:35+00:00",
+    "discovered_at": "2026-12-12T09:46:11+00:00",
     "company_id": "etopus",
-    "checked_at": "2026-12-11T15:24:37+00:00",
+    "checked_at": "2026-12-12T09:46:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1598,9 +1638,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:30+00:00",
+    "discovered_at": "2026-12-12T09:45:56+00:00",
     "company_id": "enlightra",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1639,7 +1679,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:17+00:00",
     "company_id": "celus",
-    "checked_at": "2026-12-11T15:24:18+00:00",
+    "checked_at": "2026-12-12T09:45:43+00:00",
     "successful_sources": [
       "personio:celus.jobs.personio.de"
     ],
@@ -1655,9 +1695,9 @@
       "https://careers.circuitmind.io"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:22+00:00",
+    "discovered_at": "2026-12-12T09:45:46+00:00",
     "company_id": "circuit-mind",
-    "checked_at": "2026-12-11T15:24:22+00:00",
+    "checked_at": "2026-12-12T09:45:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1675,9 +1715,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:20+00:00",
+    "discovered_at": "2026-12-12T09:45:45+00:00",
     "company_id": "chipflow",
-    "checked_at": "2026-12-11T15:24:20+00:00",
+    "checked_at": "2026-12-12T09:45:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1688,9 +1728,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:30+00:00",
+    "discovered_at": "2026-12-12T09:45:57+00:00",
     "company_id": "everactive",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:57+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1701,9 +1741,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:30+00:00",
+    "discovered_at": "2026-12-12T09:45:56+00:00",
     "company_id": "equal1",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1714,9 +1754,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:34+00:00",
+    "discovered_at": "2026-12-12T09:45:59+00:00",
     "company_id": "finchetto",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:45:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1738,7 +1778,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:35+00:00",
     "company_id": "extropic",
-    "checked_at": "2026-12-11T15:24:31+00:00",
+    "checked_at": "2026-12-12T09:45:58+00:00",
     "successful_sources": [
       "lever:extropic"
     ],
@@ -1762,7 +1802,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:37+00:00",
     "company_id": "eliyan",
-    "checked_at": "2026-12-11T15:24:28+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [
       "lever:eliyan"
     ],
@@ -1774,10 +1814,15 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:33+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://fermionic.design",
+        "error": "robots.txt unavailable: <urlopen error timed out>"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:46:29+00:00",
     "company_id": "fermionic",
-    "checked_at": "2026-12-11T15:24:33+00:00",
+    "checked_at": "2026-12-12T09:46:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1788,9 +1833,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:35+00:00",
+    "discovered_at": "2026-12-12T09:46:00+00:00",
     "company_id": "flow-computing",
-    "checked_at": "2026-12-11T15:24:35+00:00",
+    "checked_at": "2026-12-12T09:46:00+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1804,9 +1849,9 @@
       "https://forefrontrf.com/media/pages/careers/f42b9497c4-1772123633/forefront_corporate-brochure-v9-screen.pdf"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:38+00:00",
+    "discovered_at": "2026-12-12T09:46:02+00:00",
     "company_id": "forefrontrf",
-    "checked_at": "2026-12-11T15:24:40+00:00",
+    "checked_at": "2026-12-12T09:46:02+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1828,7 +1873,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:28+00:00",
     "company_id": "efficient-computer",
-    "checked_at": "2026-12-11T15:24:27+00:00",
+    "checked_at": "2026-12-12T09:45:54+00:00",
     "successful_sources": [
       "greenhouse:efficientcomputer"
     ],
@@ -1848,9 +1893,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:32+00:00",
+    "discovered_at": "2026-12-12T09:45:58+00:00",
     "company_id": "exo-imaging",
-    "checked_at": "2026-12-11T15:24:32+00:00",
+    "checked_at": "2026-12-12T09:45:58+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1871,7 +1916,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:38+00:00",
     "company_id": "fractile",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:46:01+00:00",
     "successful_sources": [
       "ashby:fractile"
     ],
@@ -1887,9 +1932,9 @@
       "https://fabriccryptography.bamboohr.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:33+00:00",
+    "discovered_at": "2026-12-12T09:45:58+00:00",
     "company_id": "fabric-cryptography",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:45:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1911,7 +1956,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:28+00:00",
     "company_id": "encharge-ai",
-    "checked_at": "2026-12-11T15:24:28+00:00",
+    "checked_at": "2026-12-12T09:45:55+00:00",
     "successful_sources": [
       "greenhouse:enchargeai36"
     ],
@@ -1945,9 +1990,9 @@
       "https://apply.workable.com/falcomm/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:32+00:00",
+    "discovered_at": "2026-12-12T09:45:58+00:00",
     "company_id": "falcomm",
-    "checked_at": "2026-12-11T15:24:32+00:00",
+    "checked_at": "2026-12-12T09:45:58+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -1970,7 +2015,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:22+00:00",
     "company_id": "d-matrix",
-    "checked_at": "2026-12-11T15:24:23+00:00",
+    "checked_at": "2026-12-12T09:45:47+00:00",
     "successful_sources": [
       "ashby:d-Matrix"
     ],
@@ -2007,9 +2052,9 @@
       "https://ats.rippling.com/en-GB/eridu-ai/jobs/90542551-0f9e-43a5-83db-9dbf9b976c9e"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:32+00:00",
+    "discovered_at": "2026-12-12T09:45:58+00:00",
     "company_id": "eridu-ai",
-    "checked_at": "2026-12-11T15:24:33+00:00",
+    "checked_at": "2026-12-12T09:46:00+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2065,9 +2110,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:39+00:00",
+    "discovered_at": "2026-12-12T09:46:06+00:00",
     "company_id": "hawai-tech",
-    "checked_at": "2026-12-11T15:24:39+00:00",
+    "checked_at": "2026-12-12T09:46:06+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2083,9 +2128,9 @@
         "error": "robots.txt unavailable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:39+00:00",
+    "discovered_at": "2026-12-12T09:46:05+00:00",
     "company_id": "hypercim",
-    "checked_at": "2026-12-11T15:24:39+00:00",
+    "checked_at": "2026-12-12T09:46:05+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2111,7 +2156,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:31+00:00",
     "company_id": "eridan",
-    "checked_at": "2026-12-11T15:24:29+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [
       "greenhouse:eridan"
     ],
@@ -2134,7 +2179,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:37+00:00",
     "company_id": "flux",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:45:59+00:00",
     "successful_sources": [
       "ashby:flux"
     ],
@@ -2162,7 +2207,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:43+00:00",
     "company_id": "furiosa",
-    "checked_at": "2026-12-11T15:24:35+00:00",
+    "checked_at": "2026-12-12T09:46:02+00:00",
     "successful_sources": [
       "greenhouse:furiosaai"
     ],
@@ -2194,9 +2239,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:36+00:00",
+    "discovered_at": "2026-12-12T09:46:03+00:00",
     "company_id": "haila",
-    "checked_at": "2026-12-11T15:24:37+00:00",
+    "checked_at": "2026-12-12T09:46:04+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2213,9 +2258,9 @@
       "https://gen-alpha.io/careers/forward-deployed-silicon"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:37+00:00",
+    "discovered_at": "2026-12-12T09:46:04+00:00",
     "company_id": "generation-alpha-transistor",
-    "checked_at": "2026-12-11T15:24:39+00:00",
+    "checked_at": "2026-12-12T09:46:05+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2250,9 +2295,9 @@
       "https://www.heronic.ai/careers/senior-digital-design-engineer/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:38+00:00",
+    "discovered_at": "2026-12-12T09:46:06+00:00",
     "company_id": "heronic",
-    "checked_at": "2026-12-11T15:24:39+00:00",
+    "checked_at": "2026-12-12T09:46:07+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2284,9 +2329,9 @@
       "https://github.com/ingonyama-zk/Challenges"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:43+00:00",
+    "discovered_at": "2026-12-12T09:46:08+00:00",
     "company_id": "ingonyama",
-    "checked_at": "2026-12-11T15:24:44+00:00",
+    "checked_at": "2026-12-12T09:46:08+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2298,10 +2343,15 @@
     "career_pages": [
       "https://incoresemi.zohorecruit.com/jobs/Careers"
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:46+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://incoresemi.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:46:10+00:00",
     "company_id": "incore-semi",
-    "checked_at": "2026-12-11T15:24:47+00:00",
+    "checked_at": "2026-12-12T09:46:12+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2310,18 +2360,28 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://gowinsemi.com/en/about/career/",
-      "https://gowinsemi.com/ja/about/career/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://gowinsemi.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://gowinsemi.com/en/about/career/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://gowinsemi.com/ja/about/career/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:42+00:00",
+    "discovered_at": "2026-12-12T09:46:04+00:00",
     "company_id": "gowin",
-    "checked_at": "2026-12-11T15:24:45+00:00",
+    "checked_at": "2026-12-12T09:46:04+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -2341,7 +2401,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:48+00:00",
     "company_id": "fmc",
-    "checked_at": "2026-12-11T15:24:40+00:00",
+    "checked_at": "2026-12-12T09:46:04+00:00",
     "successful_sources": [],
     "errors": [
       {
@@ -2373,7 +2433,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:56+00:00",
     "company_id": "jitx",
-    "checked_at": "2026-12-11T15:24:46+00:00",
+    "checked_at": "2026-12-12T09:46:13+00:00",
     "successful_sources": [
       "lever:jitxinc"
     ],
@@ -2394,9 +2454,9 @@
         "error": "robots.txt unavailable: HTTP Error 429: Too Many Requests"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:45+00:00",
+    "discovered_at": "2026-12-12T09:46:12+00:00",
     "company_id": "hyperaccel",
-    "checked_at": "2026-12-11T15:24:48+00:00",
+    "checked_at": "2026-12-12T09:46:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -2422,7 +2482,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T06:40:06+00:00",
     "company_id": "innatera",
-    "checked_at": "2026-12-11T15:24:42+00:00",
+    "checked_at": "2026-12-12T09:46:08+00:00",
     "successful_sources": [
       "ashby:innatera"
     ],
@@ -2437,9 +2497,9 @@
       "https://keplercompute.com/jobs"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:49+00:00",
+    "discovered_at": "2026-12-12T09:46:15+00:00",
     "company_id": "kepler-computing",
-    "checked_at": "2026-12-11T15:24:49+00:00",
+    "checked_at": "2026-12-12T09:46:15+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2450,9 +2510,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:50+00:00",
+    "discovered_at": "2026-12-12T09:46:16+00:00",
     "company_id": "krutrim",
-    "checked_at": "2026-12-11T15:24:50+00:00",
+    "checked_at": "2026-12-12T09:46:16+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2520,9 +2580,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:50+00:00",
+    "discovered_at": "2026-12-12T09:46:17+00:00",
     "company_id": "light-solver",
-    "checked_at": "2026-12-11T15:24:50+00:00",
+    "checked_at": "2026-12-12T09:46:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2545,7 +2605,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:01+00:00",
     "company_id": "lightmatter",
-    "checked_at": "2026-12-11T15:24:51+00:00",
+    "checked_at": "2026-12-12T09:46:18+00:00",
     "successful_sources": [
       "greenhouse:lightmatter"
     ],
@@ -2558,9 +2618,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:52+00:00",
+    "discovered_at": "2026-12-12T09:46:18+00:00",
     "company_id": "light-trace-photonics",
-    "checked_at": "2026-12-11T15:24:52+00:00",
+    "checked_at": "2026-12-12T09:46:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2588,7 +2648,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:18:59+00:00",
     "company_id": "lemurian-labs",
-    "checked_at": "2026-12-11T15:24:51+00:00",
+    "checked_at": "2026-12-12T09:46:18+00:00",
     "successful_sources": [
       "greenhouse:lemurianlabs"
     ],
@@ -2609,9 +2669,9 @@
       "https://linque.eu/careers.html"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:53+00:00",
+    "discovered_at": "2026-12-12T09:46:19+00:00",
     "company_id": "linque",
-    "checked_at": "2026-12-11T15:24:53+00:00",
+    "checked_at": "2026-12-12T09:46:19+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2624,9 +2684,9 @@
       "https://keysom.io/company/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:51+00:00",
+    "discovered_at": "2026-12-12T09:46:16+00:00",
     "company_id": "keysom",
-    "checked_at": "2026-12-11T15:24:52+00:00",
+    "checked_at": "2026-12-12T09:46:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2637,9 +2697,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:53+00:00",
+    "discovered_at": "2026-12-12T09:46:19+00:00",
     "company_id": "literal-labs",
-    "checked_at": "2026-12-11T15:24:53+00:00",
+    "checked_at": "2026-12-12T09:46:19+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2668,7 +2728,7 @@
     ],
     "discovered_at": "2026-12-08T02:18:47+00:00",
     "company_id": "gemesys",
-    "checked_at": "2026-12-11T15:24:35+00:00",
+    "checked_at": "2026-12-12T09:46:02+00:00",
     "successful_sources": [
       "personio:gemesys.jobs.personio.de"
     ],
@@ -2681,9 +2741,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:54+00:00",
+    "discovered_at": "2026-12-12T09:46:20+00:00",
     "company_id": "luminous-computing",
-    "checked_at": "2026-12-11T15:24:54+00:00",
+    "checked_at": "2026-12-12T09:46:20+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2704,7 +2764,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:42:38+00:00",
     "company_id": "lumai",
-    "checked_at": "2026-12-11T15:24:54+00:00",
+    "checked_at": "2026-12-12T09:46:19+00:00",
     "successful_sources": [
       "ashby:lumai"
     ],
@@ -2734,9 +2794,9 @@
       "https://lyte.ai/Careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:56+00:00",
+    "discovered_at": "2026-12-12T09:46:21+00:00",
     "company_id": "lyte-ai",
-    "checked_at": "2026-12-11T15:24:56+00:00",
+    "checked_at": "2026-12-12T09:46:21+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2755,9 +2815,9 @@
         "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:00+00:00",
+    "discovered_at": "2026-12-12T09:46:24+00:00",
     "company_id": "majestic-labs",
-    "checked_at": "2026-12-11T15:25:02+00:00",
+    "checked_at": "2026-12-12T09:46:25+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2774,9 +2834,9 @@
       "https://www.magics.tech/news/open-position-marketing-sales-support-specialist"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:58+00:00",
+    "discovered_at": "2026-12-12T09:46:23+00:00",
     "company_id": "magics-technologies",
-    "checked_at": "2026-12-11T15:24:59+00:00",
+    "checked_at": "2026-12-12T09:46:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2805,7 +2865,7 @@
     ],
     "discovered_at": "2026-12-08T02:19:05+00:00",
     "company_id": "lumotive",
-    "checked_at": "2026-12-11T15:24:55+00:00",
+    "checked_at": "2026-12-12T09:46:21+00:00",
     "successful_sources": [
       "lever:lumotive"
     ],
@@ -2816,17 +2876,24 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://memryx.ai/careers/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://memryx.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://memryx.ai/careers/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:00+00:00",
+    "discovered_at": "2026-12-12T09:46:23+00:00",
     "company_id": "memryx",
-    "checked_at": "2026-12-11T15:25:00+00:00",
+    "checked_at": "2026-12-12T09:46:23+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -2835,9 +2902,9 @@
       "https://mesaquantum.com/contact/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:03+00:00",
+    "discovered_at": "2026-12-12T09:46:25+00:00",
     "company_id": "mesa-quantum",
-    "checked_at": "2026-12-11T15:25:03+00:00",
+    "checked_at": "2026-12-12T09:46:25+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2864,7 +2931,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:07+00:00",
     "company_id": "matx",
-    "checked_at": "2026-12-11T15:24:57+00:00",
+    "checked_at": "2026-12-12T09:46:23+00:00",
     "successful_sources": [
       "ashby:matx"
     ],
@@ -2902,9 +2969,9 @@
       "https://maieuticsemi.com/career/ai-ml-engineer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:00+00:00",
+    "discovered_at": "2026-12-12T09:46:24+00:00",
     "company_id": "maieutic-semiconductors",
-    "checked_at": "2026-12-11T15:25:02+00:00",
+    "checked_at": "2026-12-12T09:46:26+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2917,9 +2984,9 @@
       "https://mintneuro.com/home"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:05+00:00",
+    "discovered_at": "2026-12-12T09:46:28+00:00",
     "company_id": "mintneuro",
-    "checked_at": "2026-12-11T15:25:05+00:00",
+    "checked_at": "2026-12-12T09:46:28+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2934,9 +3001,9 @@
       "https://mobilinthire.career.greetinghr.com/ko/recruit"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:10+00:00",
+    "discovered_at": "2026-12-12T09:46:32+00:00",
     "company_id": "mobilint",
-    "checked_at": "2026-12-11T15:25:13+00:00",
+    "checked_at": "2026-12-12T09:46:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2945,17 +3012,24 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://mosaicsoc.ch/careers/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://mosaicsoc.ch",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "url": "https://mosaicsoc.ch/careers/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:29+00:00",
+    "discovered_at": "2026-12-12T09:47:29+00:00",
     "company_id": "mosaic-soc",
-    "checked_at": "2026-12-11T15:25:40+00:00",
+    "checked_at": "2026-12-12T09:47:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -2964,12 +3038,18 @@
       "https://careers.lightium.com/",
       "https://careers.lightium.com/jobs",
       "https://careers.lightium.com/jobs/8801930-pic-process-engineer",
-      "https://careers.lightium.com/jobs/8867944-executive-assistant-office-manager"
+      "https://careers.lightium.com/jobs/8867944-executive-assistant-office-manager",
+      "https://careers.lightium.com/jobs/8867274-chief-of-staff"
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:07+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://lightium.com",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:46:51+00:00",
     "company_id": "lightium",
-    "checked_at": "2026-12-11T15:25:08+00:00",
+    "checked_at": "2026-12-12T09:46:51+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -2984,9 +3064,9 @@
       "https://biz.chosun.com/it-science/ict/2026/11/04/KIUA5XDVK5EKHI5W5LCDQRKNRQ/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:04+00:00",
+    "discovered_at": "2026-12-12T09:46:25+00:00",
     "company_id": "mangoboost",
-    "checked_at": "2026-12-11T15:25:07+00:00",
+    "checked_at": "2026-12-12T09:46:27+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3000,9 +3080,9 @@
       "https://www.youtube.com/embed/k4MgrJ2shrQ?rel=0&controls=0&autoplay=1&mute=1&start=36"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:11+00:00",
+    "discovered_at": "2026-12-12T09:46:32+00:00",
     "company_id": "morphing-machines",
-    "checked_at": "2026-12-11T15:25:13+00:00",
+    "checked_at": "2026-12-12T09:46:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3031,7 +3111,7 @@
     ],
     "discovered_at": "2026-12-10T23:08:00+00:00",
     "company_id": "mythic",
-    "checked_at": "2026-12-11T15:25:11+00:00",
+    "checked_at": "2026-12-12T09:46:35+00:00",
     "successful_sources": [
       "lever:mythic-ai.com"
     ],
@@ -3046,9 +3126,9 @@
       "https://motivo.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:08+00:00",
+    "discovered_at": "2026-12-12T09:46:30+00:00",
     "company_id": "motivo",
-    "checked_at": "2026-12-11T15:25:08+00:00",
+    "checked_at": "2026-12-12T09:46:30+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3062,9 +3142,9 @@
       "https://www.movellus.com/zh-hans/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:11+00:00",
+    "discovered_at": "2026-12-12T09:46:32+00:00",
     "company_id": "movellus",
-    "checked_at": "2026-12-11T15:25:12+00:00",
+    "checked_at": "2026-12-12T09:46:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3077,9 +3157,9 @@
       "https://nanopowersemi.com/career"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:12+00:00",
+    "discovered_at": "2026-12-12T09:46:35+00:00",
     "company_id": "nanopower",
-    "checked_at": "2026-12-11T15:25:12+00:00",
+    "checked_at": "2026-12-12T09:46:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3101,7 +3181,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:20+00:00",
     "company_id": "morse-micro",
-    "checked_at": "2026-12-11T15:25:07+00:00",
+    "checked_at": "2026-12-12T09:46:29+00:00",
     "successful_sources": [
       "ashby:morse-micro"
     ],
@@ -3119,9 +3199,9 @@
         "error": "robots.txt unavailable: <urlopen error timed out>"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:14+00:00",
+    "discovered_at": "2026-12-12T09:46:40+00:00",
     "company_id": "jeeva-wireless",
-    "checked_at": "2026-12-11T15:25:14+00:00",
+    "checked_at": "2026-12-12T09:46:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3148,9 +3228,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:15+00:00",
+    "discovered_at": "2026-12-12T09:46:35+00:00",
     "company_id": "mz-technologies",
-    "checked_at": "2026-12-11T15:25:15+00:00",
+    "checked_at": "2026-12-12T09:46:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3176,9 +3256,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:17+00:00",
+    "discovered_at": "2026-12-12T09:46:39+00:00",
     "company_id": "neurxcore",
-    "checked_at": "2026-12-11T15:25:17+00:00",
+    "checked_at": "2026-12-12T09:46:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3203,7 +3283,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:11+00:00",
     "company_id": "lubis-eda",
-    "checked_at": "2026-12-11T15:24:54+00:00",
+    "checked_at": "2026-12-12T09:46:19+00:00",
     "successful_sources": [
       "personio:lubis-eda.jobs.personio.de"
     ],
@@ -3226,7 +3306,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:24+00:00",
     "company_id": "neurophos",
-    "checked_at": "2026-12-11T15:25:15+00:00",
+    "checked_at": "2026-12-12T09:46:37+00:00",
     "successful_sources": [
       "ashby:neurophos"
     ],
@@ -3239,15 +3319,21 @@
     "sources": [],
     "career_pages": [
       "https://app.sesametime.com/jobs/ipronicsprogrammablephotonicssl/9466cf81-c378-400e-99d4-37e170eceeba/overview",
-      "https://app.sesametime.com/jobs/ipronicsprogrammablephotonicssl/a2af0522-bf02-4519-b9e1-e156d3a97ca0/overview",
-      "https://ipronics.com/careers/",
-      "https://app.sesametime.com/jobs/ipronicsprogrammablephotonicssl/aff40435-56cd-4ef6-bd1d-d8855cc41295/overview",
-      "https://app.sesametime.com/jobs/ipronicsprogrammablephotonicssl/1c85df52-4b23-449e-beea-6cb4ca38494a/overview"
+      "https://app.sesametime.com/jobs/ipronicsprogrammablephotonicssl/a2af0522-bf02-4519-b9e1-e156d3a97ca0/overview"
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:59+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://ipronics.com",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://ipronics.com/careers/",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:46:21+00:00",
     "company_id": "ipronics",
-    "checked_at": "2026-12-11T15:25:03+00:00",
+    "checked_at": "2026-12-12T09:46:22+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3296,9 +3382,9 @@
       "https://www.nextsilicon.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:18+00:00",
+    "discovered_at": "2026-12-12T09:46:39+00:00",
     "company_id": "nextsilicon",
-    "checked_at": "2026-12-11T15:25:18+00:00",
+    "checked_at": "2026-12-12T09:46:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3325,17 +3411,24 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://netrasemi.com/career"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://netrasemi.com",
+        "error": "robots.txt unavailable: <urlopen error timed out>"
+      },
+      {
+        "url": "https://netrasemi.com/career",
+        "error": "robots.txt unavailable: <urlopen error timed out>"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:18+00:00",
+    "discovered_at": "2026-12-12T09:47:35+00:00",
     "company_id": "netrasemi",
-    "checked_at": "2026-12-11T15:25:20+00:00",
+    "checked_at": "2026-12-12T09:47:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -3347,9 +3440,9 @@
         "error": "robots.txt unavailable: <urlopen error [Errno 111] Connection refused>"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:19+00:00",
+    "discovered_at": "2026-12-12T09:46:41+00:00",
     "company_id": "one-silicon-chip-photonics",
-    "checked_at": "2026-12-11T15:25:19+00:00",
+    "checked_at": "2026-12-12T09:46:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3360,9 +3453,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:20+00:00",
+    "discovered_at": "2026-12-12T09:46:41+00:00",
     "company_id": "omnidesign",
-    "checked_at": "2026-12-11T15:25:20+00:00",
+    "checked_at": "2026-12-12T09:46:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3373,9 +3466,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:17+00:00",
+    "discovered_at": "2026-12-12T09:46:38+00:00",
     "company_id": "next-semiconductor",
-    "checked_at": "2026-12-11T15:25:17+00:00",
+    "checked_at": "2026-12-12T09:46:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3386,9 +3479,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:21+00:00",
+    "discovered_at": "2026-12-12T09:46:41+00:00",
     "company_id": "openmachine",
-    "checked_at": "2026-12-11T15:25:21+00:00",
+    "checked_at": "2026-12-12T09:46:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3401,9 +3494,9 @@
       "https://www.neologicvlsi.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:18+00:00",
+    "discovered_at": "2026-12-12T09:46:37+00:00",
     "company_id": "neologic",
-    "checked_at": "2026-12-11T15:25:19+00:00",
+    "checked_at": "2026-12-12T09:46:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3433,7 +3526,7 @@
     ],
     "discovered_at": "2026-12-08T02:19:28+00:00",
     "company_id": "ncodin",
-    "checked_at": "2026-12-11T15:25:19+00:00",
+    "checked_at": "2026-12-12T09:46:41+00:00",
     "successful_sources": [],
     "errors": [
       {
@@ -3455,9 +3548,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:21+00:00",
+    "discovered_at": "2026-12-12T09:46:41+00:00",
     "company_id": "optoml",
-    "checked_at": "2026-12-11T15:25:21+00:00",
+    "checked_at": "2026-12-12T09:46:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3473,9 +3566,9 @@
         "error": "robots.txt unavailable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'ozarkic.com'. (_ssl.c:1011)>"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:44+00:00",
     "company_id": "ozark-ics",
-    "checked_at": "2026-12-11T15:25:23+00:00",
+    "checked_at": "2026-12-12T09:46:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3489,9 +3582,9 @@
       "https://niobium.bamboohr.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:19+00:00",
+    "discovered_at": "2026-12-12T09:46:40+00:00",
     "company_id": "niobium-microsystems",
-    "checked_at": "2026-12-11T15:25:20+00:00",
+    "checked_at": "2026-12-12T09:46:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3507,9 +3600,9 @@
         "error": "robots.txt unavailable: <urlopen error timed out>"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:18+00:00",
+    "discovered_at": "2026-12-12T09:46:45+00:00",
     "company_id": "kneron",
-    "checked_at": "2026-12-11T15:25:18+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3520,9 +3613,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:24+00:00",
+    "discovered_at": "2026-12-12T09:46:45+00:00",
     "company_id": "par-tcl",
-    "checked_at": "2026-12-11T15:25:24+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3547,14 +3640,14 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:29+00:00",
     "company_id": "olix",
-    "checked_at": "2026-12-11T15:25:19+00:00",
+    "checked_at": "2026-12-12T09:46:40+00:00",
     "successful_sources": [
       "ashby:olix"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 26
+    "total_board_jobs": 31
   },
   {
     "sources": [],
@@ -3562,9 +3655,9 @@
       "https://apply.workable.com/persimmons-ai/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:25+00:00",
+    "discovered_at": "2026-12-12T09:46:45+00:00",
     "company_id": "persimmons",
-    "checked_at": "2026-12-11T15:25:26+00:00",
+    "checked_at": "2026-12-12T09:46:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3577,9 +3670,9 @@
       "https://www.ososemi.com/about"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:43+00:00",
     "company_id": "oso-semiconductor",
-    "checked_at": "2026-12-11T15:25:23+00:00",
+    "checked_at": "2026-12-12T09:46:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3590,9 +3683,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:26+00:00",
+    "discovered_at": "2026-12-12T09:46:46+00:00",
     "company_id": "piris-labs",
-    "checked_at": "2026-12-11T15:25:26+00:00",
+    "checked_at": "2026-12-12T09:46:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3618,9 +3711,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:27+00:00",
+    "discovered_at": "2026-12-12T09:46:46+00:00",
     "company_id": "plaid-semiconductor",
-    "checked_at": "2026-12-11T15:25:27+00:00",
+    "checked_at": "2026-12-12T09:46:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3637,9 +3730,9 @@
       "https://optalysys.com/wp-content/uploads/2026/10/Senior-RTL-Design-Engineer.pdf"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:43+00:00",
     "company_id": "optalysys",
-    "checked_at": "2026-12-11T15:25:24+00:00",
+    "checked_at": "2026-12-12T09:46:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3656,9 +3749,9 @@
       "https://panmnesia.com/careers_kr/culture/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:26+00:00",
+    "discovered_at": "2026-12-12T09:46:48+00:00",
     "company_id": "panmnesia",
-    "checked_at": "2026-12-11T15:25:27+00:00",
+    "checked_at": "2026-12-12T09:46:49+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3671,9 +3764,9 @@
       "https://www.owlai.us/about-owl-ai/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:44+00:00",
     "company_id": "owl",
-    "checked_at": "2026-12-11T15:25:23+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3687,9 +3780,9 @@
       "https://apply.workable.com/oxford-quantum-circuits-8/?lng=en"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:24+00:00",
+    "discovered_at": "2026-12-12T09:46:45+00:00",
     "company_id": "oxford-quantum-circuits",
-    "checked_at": "2026-12-11T15:25:24+00:00",
+    "checked_at": "2026-12-12T09:46:46+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3703,9 +3796,9 @@
       "https://pliops.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:29+00:00",
+    "discovered_at": "2026-12-12T09:46:48+00:00",
     "company_id": "pliops",
-    "checked_at": "2026-12-11T15:25:30+00:00",
+    "checked_at": "2026-12-12T09:46:49+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3726,9 +3819,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:27+00:00",
+    "discovered_at": "2026-12-12T09:46:46+00:00",
     "company_id": "phanofi",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:47+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3744,9 +3837,9 @@
       "https://www.onio.com/career/open-application.html"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:43+00:00",
     "company_id": "onio",
-    "checked_at": "2026-12-11T15:25:25+00:00",
+    "checked_at": "2026-12-12T09:46:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3789,9 +3882,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:28+00:00",
+    "discovered_at": "2026-12-12T09:46:48+00:00",
     "company_id": "polaris-eo",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3804,9 +3897,9 @@
       "https://www.youtube.com/embed/xjYROQGAgb8?start=27"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:28+00:00",
+    "discovered_at": "2026-12-12T09:46:48+00:00",
     "company_id": "pointcloud",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3819,9 +3912,9 @@
       "https://polyn.ai/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:30+00:00",
+    "discovered_at": "2026-12-12T09:46:49+00:00",
     "company_id": "polyn-technology",
-    "checked_at": "2026-12-11T15:25:31+00:00",
+    "checked_at": "2026-12-12T09:46:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3847,12 +3940,12 @@
     "discovery_errors": [
       {
         "url": "https://qromis.com",
-        "error": "robots.txt unavailable: <urlopen error timed out>"
+        "error": "robots.txt unavailable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:00+00:00",
+    "discovered_at": "2026-12-12T09:46:51+00:00",
     "company_id": "qromis",
-    "checked_at": "2026-12-11T15:26:00+00:00",
+    "checked_at": "2026-12-12T09:46:51+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3867,9 +3960,9 @@
       "https://www.jazzhr.com/job-seekers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:30+00:00",
+    "discovered_at": "2026-12-12T09:46:57+00:00",
     "company_id": "phoenix-semiconductor",
-    "checked_at": "2026-12-11T15:25:31+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3882,9 +3975,9 @@
       "https://www.pseudolithic.com/company"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:31+00:00",
+    "discovered_at": "2026-12-12T09:46:50+00:00",
     "company_id": "pseudolithic",
-    "checked_at": "2026-12-11T15:25:31+00:00",
+    "checked_at": "2026-12-12T09:46:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3899,9 +3992,9 @@
       "https://www.proteantecs.com/pressroom/proteantecs-joins-rapidus-core-to-accelerate-next-generation-semiconductor-innovation-at-2nm-and-beyond"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:32+00:00",
+    "discovered_at": "2026-12-12T09:46:51+00:00",
     "company_id": "proteantecs",
-    "checked_at": "2026-12-11T15:25:33+00:00",
+    "checked_at": "2026-12-12T09:46:52+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -3923,7 +4016,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:37+00:00",
     "company_id": "psiquantum",
-    "checked_at": "2026-12-11T15:25:30+00:00",
+    "checked_at": "2026-12-12T09:46:50+00:00",
     "successful_sources": [
       "greenhouse:psiquantum"
     ],
@@ -3947,7 +4040,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:25:34+00:00",
     "company_id": "quadric-io",
-    "checked_at": "2026-12-11T15:25:34+00:00",
+    "checked_at": "2026-12-12T09:46:51+00:00",
     "successful_sources": [
       "ashby:quadric"
     ],
@@ -3970,7 +4063,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:41+00:00",
     "company_id": "qruise",
-    "checked_at": "2026-12-11T15:25:31+00:00",
+    "checked_at": "2026-12-12T09:46:51+00:00",
     "successful_sources": [
       "personio:qruise.jobs.personio.de"
     ],
@@ -3995,7 +4088,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:41+00:00",
     "company_id": "qualinx",
-    "checked_at": "2026-12-11T15:25:32+00:00",
+    "checked_at": "2026-12-12T09:46:51+00:00",
     "successful_sources": [
       "recruitee:qualinx"
     ],
@@ -4012,9 +4105,9 @@
       "https://www.quera.com/hpc-centers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:37+00:00",
+    "discovered_at": "2026-12-12T09:46:54+00:00",
     "company_id": "quera-computing",
-    "checked_at": "2026-12-11T15:25:38+00:00",
+    "checked_at": "2026-12-12T09:46:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4027,13 +4120,13 @@
       "https://talent.pragmaticsemi.com/",
       "https://talent.pragmaticsemi.com/jobs",
       "https://talent.pragmaticsemi.com/jobs/8587612-principal-advanced-packaging-engineer-r-d",
-      "https://www.pragmaticsemi.com/company/careers/",
-      "https://talent.pragmaticsemi.com/jobs/8527115-equipment-engineer-photolithography"
+      "https://talent.pragmaticsemi.com/jobs/8527115-equipment-engineer-photolithography",
+      "https://talent.pragmaticsemi.com/jobs/8523823-senior-process-development-engineer-back-end"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:38+00:00",
+    "discovered_at": "2026-12-12T09:46:52+00:00",
     "company_id": "pragmatic",
-    "checked_at": "2026-12-11T15:25:40+00:00",
+    "checked_at": "2026-12-12T09:46:53+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -4063,7 +4156,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:47+00:00",
     "company_id": "quilter",
-    "checked_at": "2026-12-11T15:25:35+00:00",
+    "checked_at": "2026-12-12T09:46:53+00:00",
     "successful_sources": [
       "ashby:quilter"
     ],
@@ -4078,9 +4171,9 @@
       "https://raaam-tech.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:36+00:00",
+    "discovered_at": "2026-12-12T09:46:54+00:00",
     "company_id": "raaam",
-    "checked_at": "2026-12-11T15:25:37+00:00",
+    "checked_at": "2026-12-12T09:46:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4098,9 +4191,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:36+00:00",
+    "discovered_at": "2026-12-12T09:46:54+00:00",
     "company_id": "quintessent",
-    "checked_at": "2026-12-11T15:25:36+00:00",
+    "checked_at": "2026-12-12T09:46:54+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4113,9 +4206,9 @@
       "https://raiderchip.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:37+00:00",
+    "discovered_at": "2026-12-12T09:46:55+00:00",
     "company_id": "raiderchip",
-    "checked_at": "2026-12-11T15:25:37+00:00",
+    "checked_at": "2026-12-12T09:46:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4141,7 +4234,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:41+00:00",
     "company_id": "pqshield",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:49+00:00",
     "successful_sources": [
       "greenhouse:pqshield"
     ],
@@ -4153,15 +4246,10 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [
-      {
-        "url": "https://rapidsilicon.com",
-        "error": "<urlopen error [Errno 104] Connection reset by peer>"
-      }
-    ],
-    "discovered_at": "2026-12-11T15:25:38+00:00",
+    "discovery_errors": [],
+    "discovered_at": "2026-12-12T09:46:56+00:00",
     "company_id": "rapidsilicon",
-    "checked_at": "2026-12-11T15:25:38+00:00",
+    "checked_at": "2026-12-12T09:46:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4174,9 +4262,9 @@
       "https://movandi.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:16+00:00",
+    "discovered_at": "2026-12-12T09:46:39+00:00",
     "company_id": "movandi",
-    "checked_at": "2026-12-11T15:25:20+00:00",
+    "checked_at": "2026-12-12T09:46:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4237,9 +4325,9 @@
       "https://codasip.com/wp-content/uploads/2026/05/equal-opportunities-and-diversity-and-Inclusion.pdf"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:51+00:00",
+    "discovered_at": "2026-12-12T09:46:15+00:00",
     "company_id": "codasip",
-    "checked_at": "2026-12-11T15:25:11+00:00",
+    "checked_at": "2026-12-12T09:46:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4254,9 +4342,9 @@
       "https://ranovus.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:41+00:00",
+    "discovered_at": "2026-12-12T09:46:57+00:00",
     "company_id": "ranovus",
-    "checked_at": "2026-12-11T15:25:42+00:00",
+    "checked_at": "2026-12-12T09:46:58+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4269,9 +4357,9 @@
       "https://www.redwoodeda.com/jobs"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:41+00:00",
+    "discovered_at": "2026-12-12T09:46:58+00:00",
     "company_id": "redwood-eda",
-    "checked_at": "2026-12-11T15:25:42+00:00",
+    "checked_at": "2026-12-12T09:46:58+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4282,9 +4370,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:43+00:00",
+    "discovered_at": "2026-12-12T09:46:57+00:00",
     "company_id": "red-semiconductor",
-    "checked_at": "2026-12-11T15:25:43+00:00",
+    "checked_at": "2026-12-12T09:46:57+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4305,7 +4393,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:55+00:00",
     "company_id": "ricursive-intelligence",
-    "checked_at": "2026-12-11T15:25:42+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [
       "ashby:Ricursive%20Intelligence"
     ],
@@ -4323,9 +4411,9 @@
         "error": "robots.txt unavailable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:29+00:00",
+    "discovered_at": "2026-12-12T09:46:49+00:00",
     "company_id": "primemas",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:49+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4335,10 +4423,15 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:43+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://rise-da.com",
+        "error": "robots.txt unavailable: <urlopen error timed out>"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:47:29+00:00",
     "company_id": "rise",
-    "checked_at": "2026-12-11T15:25:43+00:00",
+    "checked_at": "2026-12-12T09:47:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4386,9 +4479,9 @@
       "https://www.saliencelabs.ai/careers/?department=Engineering"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:48+00:00",
+    "discovered_at": "2026-12-12T09:47:01+00:00",
     "company_id": "salience-labs",
-    "checked_at": "2026-12-11T15:25:49+00:00",
+    "checked_at": "2026-12-12T09:47:02+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4411,7 +4504,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:43:18+00:00",
     "company_id": "quantum-motion",
-    "checked_at": "2026-12-11T15:25:34+00:00",
+    "checked_at": "2026-12-12T09:46:52+00:00",
     "successful_sources": [
       "personio:quantummotion.jobs.personio.com"
     ],
@@ -4438,7 +4531,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:59+00:00",
     "company_id": "riverlane",
-    "checked_at": "2026-12-11T15:25:44+00:00",
+    "checked_at": "2026-12-12T09:47:00+00:00",
     "successful_sources": [],
     "errors": [
       {
@@ -4462,9 +4555,9 @@
       "https://picocom.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:31+00:00",
+    "discovered_at": "2026-12-12T09:46:53+00:00",
     "company_id": "picocom",
-    "checked_at": "2026-12-11T15:25:33+00:00",
+    "checked_at": "2026-12-12T09:46:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4488,22 +4581,22 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:57+00:00",
     "company_id": "sambanova",
-    "checked_at": "2026-12-11T15:25:43+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [
       "greenhouse:sambanovasystems"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 98
+    "total_board_jobs": 97
   },
   {
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:50+00:00",
+    "discovered_at": "2026-12-12T09:47:06+00:00",
     "company_id": "semidynamics",
-    "checked_at": "2026-12-11T15:25:50+00:00",
+    "checked_at": "2026-12-12T09:47:06+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4535,9 +4628,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:45+00:00",
+    "discovered_at": "2026-12-12T09:47:03+00:00",
     "company_id": "scintil",
-    "checked_at": "2026-12-11T15:25:46+00:00",
+    "checked_at": "2026-12-12T09:47:04+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4546,17 +4639,24 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://rapidphotonics.com/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://rapidphotonics.com",
+        "error": "robots.txt unavailable: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      },
+      {
+        "url": "https://rapidphotonics.com/",
+        "error": "robots.txt unavailable: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:48+00:00",
+    "discovered_at": "2026-12-12T09:47:55+00:00",
     "company_id": "rapid-photonics",
-    "checked_at": "2026-12-11T15:25:49+00:00",
+    "checked_at": "2026-12-12T09:47:55+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -4566,9 +4666,9 @@
       "https://rebellions.career.greetinghr.com/en/accelerate-your-career"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:46+00:00",
+    "discovered_at": "2026-12-12T09:47:04+00:00",
     "company_id": "rebellions",
-    "checked_at": "2026-12-11T15:25:51+00:00",
+    "checked_at": "2026-12-12T09:47:09+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -4592,9 +4692,9 @@
       "https://www.semify-eda.com/new_assets/backend_table"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:51+00:00",
+    "discovered_at": "2026-12-12T09:47:07+00:00",
     "company_id": "semify",
-    "checked_at": "2026-12-11T15:25:52+00:00",
+    "checked_at": "2026-12-12T09:47:08+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4611,9 +4711,9 @@
       "https://www.semiqon.com/job-openings/looking-for-ambitious-people-to-join-us"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:53+00:00",
+    "discovered_at": "2026-12-12T09:47:08+00:00",
     "company_id": "semiqon",
-    "checked_at": "2026-12-11T15:25:54+00:00",
+    "checked_at": "2026-12-12T09:47:08+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4626,13 +4726,13 @@
       "https://app.trinethire.com/companies/36178-saras-micro-devices/jobs",
       "https://app.trinethire.com/companies/36178-saras-micro-devices/jobs/126699-r-d-engineer-iii",
       "https://app.trinethire.com/companies/36178-saras-micro-devices/jobs/126709-r-d-technician-ii",
-      "https://www.sarasmicro.com/careers/",
-      "https://app.trinethire.com/companies/36178-saras-micro-devices/jobs/126600-office-manager"
+      "https://app.trinethire.com/companies/36178-saras-micro-devices/jobs/126600-office-manager",
+      "https://app.trinethire.com/companies/36178-saras-micro-devices/jobs/125014-process-technician"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:49+00:00",
+    "discovered_at": "2026-12-12T09:47:02+00:00",
     "company_id": "saras-micro-devices",
-    "checked_at": "2026-12-11T15:25:50+00:00",
+    "checked_at": "2026-12-12T09:47:03+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4650,9 +4750,9 @@
         "error": "HTTP Error 404: Not Found"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:42+00:00",
+    "discovered_at": "2026-12-12T09:46:58+00:00",
     "company_id": "ramon-space",
-    "checked_at": "2026-12-11T15:25:43+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4668,9 +4768,9 @@
         "error": "HTTP Error 400: Bad Request"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:54+00:00",
+    "discovered_at": "2026-12-12T09:47:10+00:00",
     "company_id": "silicon-box",
-    "checked_at": "2026-12-11T15:25:54+00:00",
+    "checked_at": "2026-12-12T09:47:10+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4687,9 +4787,9 @@
       "https://www.secqai.com/opportunities/category/London"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:48+00:00",
+    "discovered_at": "2026-12-12T09:47:05+00:00",
     "company_id": "secqai",
-    "checked_at": "2026-12-11T15:25:49+00:00",
+    "checked_at": "2026-12-12T09:47:06+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4705,9 +4805,9 @@
       "https://www.scalinx.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:49+00:00",
+    "discovered_at": "2026-12-12T09:47:04+00:00",
     "company_id": "scalinx",
-    "checked_at": "2026-12-11T15:25:52+00:00",
+    "checked_at": "2026-12-12T09:47:06+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4718,9 +4818,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:42+00:00",
+    "discovered_at": "2026-12-12T09:46:59+00:00",
     "company_id": "sagence-ai",
-    "checked_at": "2026-12-11T15:25:42+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4731,9 +4831,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:54+00:00",
+    "discovered_at": "2026-12-12T09:47:11+00:00",
     "company_id": "silogy",
-    "checked_at": "2026-12-11T15:25:54+00:00",
+    "checked_at": "2026-12-12T09:47:11+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4762,9 +4862,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:53+00:00",
+    "discovered_at": "2026-12-12T09:47:10+00:00",
     "company_id": "siliconspace",
-    "checked_at": "2026-12-11T15:25:53+00:00",
+    "checked_at": "2026-12-12T09:47:10+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4789,7 +4889,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:19:44+00:00",
     "company_id": "qant",
-    "checked_at": "2026-12-11T15:25:31+00:00",
+    "checked_at": "2026-12-12T09:46:50+00:00",
     "successful_sources": [
       "personio:q-ant-gmbh.jobs.personio.de"
     ],
@@ -4811,9 +4911,9 @@
         "error": "robots.txt unavailable: HTTP Error 429: Too Many Requests"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:55+00:00",
+    "discovered_at": "2026-12-12T09:47:09+00:00",
     "company_id": "sifive",
-    "checked_at": "2026-12-11T15:25:56+00:00",
+    "checked_at": "2026-12-12T09:47:10+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4843,9 +4943,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:56+00:00",
+    "discovered_at": "2026-12-12T09:47:12+00:00",
     "company_id": "simbricks",
-    "checked_at": "2026-12-11T15:25:56+00:00",
+    "checked_at": "2026-12-12T09:47:12+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4860,9 +4960,9 @@
       "https://sima.ai/careers/?jobviteiframe=jobAlerts&nl=1"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:56+00:00",
+    "discovered_at": "2026-12-12T09:47:12+00:00",
     "company_id": "sima-ai",
-    "checked_at": "2026-12-11T15:25:57+00:00",
+    "checked_at": "2026-12-12T09:47:13+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4887,7 +4987,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:20:11+00:00",
     "company_id": "semron",
-    "checked_at": "2026-12-11T15:25:50+00:00",
+    "checked_at": "2026-12-12T09:47:08+00:00",
     "successful_sources": [
       "personio:semron.jobs.personio.de"
     ],
@@ -4907,9 +5007,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:57+00:00",
+    "discovered_at": "2026-12-12T09:47:14+00:00",
     "company_id": "siphox",
-    "checked_at": "2026-12-11T15:25:58+00:00",
+    "checked_at": "2026-12-12T09:47:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4923,9 +5023,9 @@
       "https://join.com/companies/singularphotonicscom"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:57+00:00",
+    "discovered_at": "2026-12-12T09:47:14+00:00",
     "company_id": "singular-photonics",
-    "checked_at": "2026-12-11T15:25:59+00:00",
+    "checked_at": "2026-12-12T09:47:15+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4938,9 +5038,9 @@
       "https://jobs.snowcapcompute.com"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:59+00:00",
+    "discovered_at": "2026-12-12T09:47:17+00:00",
     "company_id": "snowcap-compute",
-    "checked_at": "2026-12-11T15:26:00+00:00",
+    "checked_at": "2026-12-12T09:47:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -4957,19 +5057,15 @@
       "https://www.ycombinator.com/companies/silimate/jobs/kxgYCET-chip-software-engineer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:59+00:00",
+    "discovered_at": "2026-12-12T09:47:12+00:00",
     "company_id": "silimate",
-    "checked_at": "2026-12-11T15:26:02+00:00",
+    "checked_at": "2026-12-12T09:47:15+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
       {
         "title": "Applied AI Intern",
         "url": "https://www.ycombinator.com/companies/silimate/jobs/xt2UihN-applied-ai-intern"
-      },
-      {
-        "title": "Vouch (S19)•Insurance and risk management tools for startups and growth-stage…(7 days ago)",
-        "url": "https://www.ycombinator.com/companies/vouch"
       },
       {
         "title": "Internships",
@@ -4985,9 +5081,9 @@
       "https://www.skycore-semi.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:59+00:00",
+    "discovered_at": "2026-12-12T09:47:16+00:00",
     "company_id": "skycore-semiconductors",
-    "checked_at": "2026-12-11T15:26:01+00:00",
+    "checked_at": "2026-12-12T09:47:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5003,14 +5099,14 @@
       "https://careers.sipearl.com/fr/jobs/8712262-end-of-study-internship-graphic-designer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:04+00:00",
+    "discovered_at": "2026-12-12T09:47:18+00:00",
     "company_id": "sipearl",
-    "checked_at": "2026-12-11T15:26:10+00:00",
+    "checked_at": "2026-12-12T09:47:21+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
     "coverage": "Partial / needs review",
-    "total_board_jobs": 5
+    "total_board_jobs": 6
   },
   {
     "sources": [],
@@ -5022,9 +5118,9 @@
       "https://www.speedata.io/careers/lead-soc-architect"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:05+00:00",
+    "discovered_at": "2026-12-12T09:47:21+00:00",
     "company_id": "speedata",
-    "checked_at": "2026-12-11T15:26:06+00:00",
+    "checked_at": "2026-12-12T09:47:22+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5035,9 +5131,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:03+00:00",
+    "discovered_at": "2026-12-12T09:47:20+00:00",
     "company_id": "starfive",
-    "checked_at": "2026-12-11T15:26:03+00:00",
+    "checked_at": "2026-12-12T09:47:20+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5082,9 +5178,9 @@
       "https://spherical.breezy.hr/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:05+00:00",
+    "discovered_at": "2026-12-12T09:47:20+00:00",
     "company_id": "spherical",
-    "checked_at": "2026-12-11T15:26:06+00:00",
+    "checked_at": "2026-12-12T09:47:21+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5101,9 +5197,9 @@
       "https://www.tachyum.com/zh-hans/jobs/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:07+00:00",
+    "discovered_at": "2026-12-12T09:47:24+00:00",
     "company_id": "tachyum",
-    "checked_at": "2026-12-11T15:26:08+00:00",
+    "checked_at": "2026-12-12T09:47:25+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5115,14 +5211,12 @@
     "career_pages": [
       "https://www.sparkmicro.com/careers/",
       "https://www.sparkmicro.com/careers/why-join-spark/",
-      "https://www.sparkmicro.com/careers/life-at-spark/",
-      "https://www.sparkmicro.com/careers/open-roles/",
-      "https://www.sparkmicro.com/careers/university-recruit/"
+      "https://www.sparkmicro.com/careers/life-at-spark/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:04+00:00",
+    "discovered_at": "2026-12-12T09:47:18+00:00",
     "company_id": "spark-micro",
-    "checked_at": "2026-12-11T15:26:06+00:00",
+    "checked_at": "2026-12-12T09:47:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5138,9 +5232,9 @@
         "error": "robots.txt unavailable: HTTP Error 429: Too Many Requests"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:08+00:00",
+    "discovered_at": "2026-12-12T09:47:25+00:00",
     "company_id": "thintronics",
-    "checked_at": "2026-12-11T15:26:08+00:00",
+    "checked_at": "2026-12-12T09:47:25+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5154,9 +5248,9 @@
       "https://www.syntiant.com/company/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:06+00:00",
+    "discovered_at": "2026-12-12T09:47:23+00:00",
     "company_id": "syntiant",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:23+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5169,9 +5263,9 @@
       "https://www.tandempv.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:06+00:00",
+    "discovered_at": "2026-12-12T09:47:23+00:00",
     "company_id": "tandem-pv",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:23+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5189,9 +5283,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:12+00:00",
+    "discovered_at": "2026-12-12T09:47:28+00:00",
     "company_id": "ubilite",
-    "checked_at": "2026-12-11T15:26:12+00:00",
+    "checked_at": "2026-12-12T09:47:28+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5231,7 +5325,7 @@
     ],
     "discovered_at": "2026-12-08T02:20:35+00:00",
     "company_id": "tenstorrent",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:25+00:00",
     "successful_sources": [
       "greenhouse:tenstorrentuniversity",
       "greenhouse:tenstorrent"
@@ -5239,7 +5333,7 @@
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 155
+    "total_board_jobs": 152
   },
   {
     "sources": [
@@ -5263,7 +5357,7 @@
     ],
     "discovered_at": "2026-12-08T02:20:29+00:00",
     "company_id": "swave",
-    "checked_at": "2026-12-11T15:26:04+00:00",
+    "checked_at": "2026-12-12T09:47:20+00:00",
     "successful_sources": [
       "lever:swave"
     ],
@@ -5280,9 +5374,9 @@
       "https://siliconassurance.com/jobs/director-of-software-engineering/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:58+00:00",
+    "discovered_at": "2026-12-12T09:47:21+00:00",
     "company_id": "silicon-assurance",
-    "checked_at": "2026-12-11T15:26:00+00:00",
+    "checked_at": "2026-12-12T09:47:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5340,14 +5434,14 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:20:43+00:00",
     "company_id": "unconventional-ai",
-    "checked_at": "2026-12-11T15:26:11+00:00",
+    "checked_at": "2026-12-12T09:47:29+00:00",
     "successful_sources": [
       "greenhouse:unconventionalinc"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 29
+    "total_board_jobs": 26
   },
   {
     "sources": [],
@@ -5357,12 +5451,12 @@
     "discovery_errors": [
       {
         "url": "https://uhnder.com",
-        "error": "robots.txt unavailable: <urlopen error timed out>"
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:41+00:00",
+    "discovered_at": "2026-12-12T09:47:29+00:00",
     "company_id": "uhnder",
-    "checked_at": "2026-12-11T15:26:42+00:00",
+    "checked_at": "2026-12-12T09:47:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5373,9 +5467,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:15+00:00",
+    "discovered_at": "2026-12-12T09:47:30+00:00",
     "company_id": "vaire-computing",
-    "checked_at": "2026-12-11T15:26:15+00:00",
+    "checked_at": "2026-12-12T09:47:30+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5387,18 +5481,17 @@
     "career_pages": [
       "https://apply.clearcompany.com/tetramem?noheader=True",
       "https://tetramem.com/job-openings/",
-      "https://tetramem.com/jobs/ux-engineer/",
-      "https://tetramem.com/cookie-policy/"
+      "https://tetramem.com/jobs/ux-engineer/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:13+00:00",
+    "discovered_at": "2026-12-12T09:47:26+00:00",
     "company_id": "tetramem",
-    "checked_at": "2026-12-11T15:26:14+00:00",
+    "checked_at": "2026-12-12T09:47:27+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
     "coverage": "Partial / needs review",
-    "total_board_jobs": 1
+    "total_board_jobs": 0
   },
   {
     "sources": [],
@@ -5406,9 +5499,9 @@
       "https://www.unifabrix.com/career"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:13+00:00",
+    "discovered_at": "2026-12-12T09:47:30+00:00",
     "company_id": "unifabrix",
-    "checked_at": "2026-12-11T15:26:14+00:00",
+    "checked_at": "2026-12-12T09:47:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5419,9 +5512,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:17+00:00",
+    "discovered_at": "2026-12-12T09:47:32+00:00",
     "company_id": "verifaix",
-    "checked_at": "2026-12-11T15:26:17+00:00",
+    "checked_at": "2026-12-12T09:47:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5434,9 +5527,9 @@
       "https://www.youtube.com/embed/lznhKckEdWI?start=204"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:17+00:00",
+    "discovered_at": "2026-12-12T09:47:32+00:00",
     "company_id": "verifai",
-    "checked_at": "2026-12-11T15:26:18+00:00",
+    "checked_at": "2026-12-12T09:47:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5451,9 +5544,9 @@
       "https://apply.workable.com/vayyar/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:17+00:00",
+    "discovered_at": "2026-12-12T09:47:32+00:00",
     "company_id": "vayyar",
-    "checked_at": "2026-12-11T15:26:19+00:00",
+    "checked_at": "2026-12-12T09:47:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5474,7 +5567,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:20:53+00:00",
     "company_id": "vinci",
-    "checked_at": "2026-12-11T15:26:19+00:00",
+    "checked_at": "2026-12-12T09:47:33+00:00",
     "successful_sources": [
       "ashby:vinci"
     ],
@@ -5509,26 +5602,20 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://www.vectorphotonics.co.uk/careers/"
-    ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:18+00:00",
-    "company_id": "vector-photonics",
-    "checked_at": "2026-12-11T15:26:19+00:00",
-    "successful_sources": [],
-    "errors": [],
-    "leads": [],
-    "coverage": "Partial / needs review",
-    "total_board_jobs": 0
-  },
-  {
-    "sources": [],
     "career_pages": [],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:14+00:00",
-    "company_id": "ubitium",
-    "checked_at": "2026-12-11T15:26:14+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://vectorphotonics.co.uk",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.vectorphotonics.co.uk/careers/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:47:31+00:00",
+    "company_id": "vector-photonics",
+    "checked_at": "2026-12-12T09:47:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5539,9 +5626,22 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:23+00:00",
+    "discovered_at": "2026-12-12T09:47:32+00:00",
+    "company_id": "ubitium",
+    "checked_at": "2026-12-12T09:47:32+00:00",
+    "successful_sources": [],
+    "errors": [],
+    "leads": [],
+    "coverage": "Discovery blocked / needs review",
+    "total_board_jobs": 0
+  },
+  {
+    "sources": [],
+    "career_pages": [],
+    "discovery_errors": [],
+    "discovered_at": "2026-12-12T09:47:36+00:00",
     "company_id": "viqthor",
-    "checked_at": "2026-12-11T15:26:23+00:00",
+    "checked_at": "2026-12-12T09:47:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5562,7 +5662,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:21:01+00:00",
     "company_id": "voltai",
-    "checked_at": "2026-12-11T15:26:23+00:00",
+    "checked_at": "2026-12-12T09:47:35+00:00",
     "successful_sources": [
       "ashby:voltai.careers"
     ],
@@ -5591,9 +5691,9 @@
       "https://apply.workable.com/wavephotonics/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:25+00:00",
+    "discovered_at": "2026-12-12T09:47:36+00:00",
     "company_id": "wave-photonics",
-    "checked_at": "2026-12-11T15:26:26+00:00",
+    "checked_at": "2026-12-12T09:47:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5608,9 +5708,9 @@
       "https://mercato-emploi.com/offres-emploi/?idCompany=107486&companyName=VSORA"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:28+00:00",
+    "discovered_at": "2026-12-12T09:47:39+00:00",
     "company_id": "vsora",
-    "checked_at": "2026-12-11T15:26:32+00:00",
+    "checked_at": "2026-12-12T09:47:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5627,9 +5727,9 @@
       "https://volantissemi.ai/careers/4336971009"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:26+00:00",
+    "discovered_at": "2026-12-12T09:47:36+00:00",
     "company_id": "volantis-semiconductor",
-    "checked_at": "2026-12-11T15:26:28+00:00",
+    "checked_at": "2026-12-12T09:47:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5645,9 +5745,9 @@
       "https://www.welinq.fr/career/quantum-error-correction-researcher"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:29+00:00",
+    "discovered_at": "2026-12-12T09:47:37+00:00",
     "company_id": "welinq",
-    "checked_at": "2026-12-11T15:26:30+00:00",
+    "checked_at": "2026-12-12T09:47:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5662,9 +5762,9 @@
       "https://retym.com/careers-2/co/armenia/70.369/analog-layout-designer-graduate/all/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:49+00:00",
+    "discovered_at": "2026-12-12T09:47:07+00:00",
     "company_id": "retym",
-    "checked_at": "2026-12-11T15:25:51+00:00",
+    "checked_at": "2026-12-12T09:47:11+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5680,9 +5780,9 @@
         "error": "HTTP Error 429: Too Many Requests"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:36+00:00",
+    "discovered_at": "2026-12-12T09:47:41+00:00",
     "company_id": "xsight-labs",
-    "checked_at": "2026-12-11T15:26:36+00:00",
+    "checked_at": "2026-12-12T09:47:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5691,21 +5791,33 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://trieye.tech/careers/",
-      "https://trieye.tech/careers/co/development-engineering/all/",
-      "https://trieye.tech/careers/co/tel-aviv/8C.27A/senior-board-design-engineer/all/",
-      "https://trieye.tech/careers/co/tel-aviv/E1.674/electro-optics-system-engineer/all/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://trieye.tech",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://trieye.tech/careers/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://trieye.tech/careers/co/development-engineering/all/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://trieye.tech/careers/co/tel-aviv/8C.27A/senior-board-design-engineer/all/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:19+00:00",
+    "discovered_at": "2026-12-12T09:47:26+00:00",
     "company_id": "trieye",
-    "checked_at": "2026-12-11T15:26:23+00:00",
+    "checked_at": "2026-12-12T09:47:26+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
-    "total_board_jobs": 1
+    "coverage": "Discovery blocked / needs review",
+    "total_board_jobs": 0
   },
   {
     "sources": [
@@ -5722,7 +5834,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:21:13+00:00",
     "company_id": "xscape-photonics",
-    "checked_at": "2026-12-11T15:26:34+00:00",
+    "checked_at": "2026-12-12T09:47:39+00:00",
     "successful_sources": [
       "greenhouse:xscapephotonicsinc"
     ],
@@ -5735,9 +5847,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:37+00:00",
+    "discovered_at": "2026-12-12T09:47:40+00:00",
     "company_id": "yorchip",
-    "checked_at": "2026-12-11T15:26:37+00:00",
+    "checked_at": "2026-12-12T09:47:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5751,9 +5863,9 @@
       "https://zendar.breezy.hr"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:39+00:00",
+    "discovered_at": "2026-12-12T09:47:41+00:00",
     "company_id": "zendar",
-    "checked_at": "2026-12-11T15:26:40+00:00",
+    "checked_at": "2026-12-12T09:47:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -5773,9 +5885,9 @@
       "https://xcena.career.greetinghr.com/ko/career"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:37+00:00",
+    "discovered_at": "2026-12-12T09:47:44+00:00",
     "company_id": "xcena",
-    "checked_at": "2026-12-11T15:26:40+00:00",
+    "checked_at": "2026-12-12T09:47:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5792,9 +5904,9 @@
       "https://usound-16.odoo.com/jobs/detail/senior-firmware-engineer-bluetooth-ble-wuqi-platform-237"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:23+00:00",
+    "discovered_at": "2026-12-12T09:47:35+00:00",
     "company_id": "usound",
-    "checked_at": "2026-12-11T15:26:27+00:00",
+    "checked_at": "2026-12-12T09:47:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5809,9 +5921,9 @@
       "https://ximplic.com/careers/embedded-ai-intern/apply/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:35+00:00",
+    "discovered_at": "2026-12-12T09:47:40+00:00",
     "company_id": "ximplic",
-    "checked_at": "2026-12-11T15:26:36+00:00",
+    "checked_at": "2026-12-12T09:47:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5824,9 +5936,9 @@
       "https://www.zeropointmotion.com/joinus"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:38+00:00",
+    "discovered_at": "2026-12-12T09:47:42+00:00",
     "company_id": "zero-point-motion",
-    "checked_at": "2026-12-11T15:26:39+00:00",
+    "checked_at": "2026-12-12T09:47:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5842,9 +5954,9 @@
       "https://www.zeroasic.com/jobs/digital-ic-designer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:39+00:00",
+    "discovered_at": "2026-12-12T09:47:43+00:00",
     "company_id": "zeroasic",
-    "checked_at": "2026-12-11T15:26:40+00:00",
+    "checked_at": "2026-12-12T09:47:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5865,9 +5977,9 @@
         "error": "robots.txt unavailable: HTTP Error 429: Too Many Requests"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:36+00:00",
+    "discovered_at": "2026-12-12T09:47:41+00:00",
     "company_id": "xconntech",
-    "checked_at": "2026-12-11T15:26:37+00:00",
+    "checked_at": "2026-12-12T09:47:42+00:00",
     "successful_sources": [],
     "errors": [
       {
@@ -5891,9 +6003,9 @@
       "https://www.zeropoint-tech.com/jobs"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:40+00:00",
+    "discovered_at": "2026-12-12T09:47:43+00:00",
     "company_id": "zeropoint",
-    "checked_at": "2026-12-11T15:26:41+00:00",
+    "checked_at": "2026-12-12T09:47:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5915,7 +6027,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T02:21:18+00:00",
     "company_id": "zerorisc",
-    "checked_at": "2026-12-11T15:26:39+00:00",
+    "checked_at": "2026-12-12T09:47:43+00:00",
     "successful_sources": [
       "lever:zerorisc"
     ],
@@ -5951,9 +6063,28 @@
       "https://silc.com/join-us/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:52+00:00",
+    "discovered_at": "2026-12-12T09:47:09+00:00",
     "company_id": "silc",
-    "checked_at": "2026-12-11T15:25:53+00:00",
+    "checked_at": "2026-12-12T09:47:09+00:00",
+    "successful_sources": [],
+    "errors": [],
+    "leads": [],
+    "coverage": "Partial / needs review",
+    "total_board_jobs": 0
+  },
+  {
+    "sources": [],
+    "career_pages": [
+      "https://xcelerium.com/careers/",
+      "https://xcelerium.com/job/senior-software-engineer-ai-compiler-runtime-infrastructure/",
+      "https://xcelerium.com/job/embedded-software-engineer/",
+      "https://xcelerium.com/job/hardware-engineer/",
+      "https://xcelerium.com/job/system-engineer/"
+    ],
+    "discovery_errors": [],
+    "discovered_at": "2026-12-12T09:47:59+00:00",
+    "company_id": "xcelerium",
+    "checked_at": "2026-12-12T09:48:08+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5965,25 +6096,25 @@
     "career_pages": [],
     "discovery_errors": [
       {
-        "url": "https://xcelerium.com",
-        "error": "robots.txt unavailable: The read operation timed out"
+        "url": "https://synthara.ai",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "url": "https://xcelerium.com/careers/",
-        "error": "robots.txt unavailable: The read operation timed out"
+        "url": "https://synthara.ai/jobs/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "url": "https://xcelerium.com/job/senior-software-engineer-ai-compiler-runtime-infrastructure/",
-        "error": "robots.txt unavailable: The read operation timed out"
+        "url": "https://synthara.ai/jobs/senior-engineer-backend-physical-design-timing/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "url": "https://xcelerium.com/job/embedded-software-engineer/",
-        "error": "The read operation timed out"
+        "url": "https://synthara.ai/jobs/technical-lead-physical-design-rtl-to-gdsii/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
       }
     ],
-    "discovered_at": "2026-12-11T15:28:41+00:00",
-    "company_id": "xcelerium",
-    "checked_at": "2026-12-11T15:28:41+00:00",
+    "discovered_at": "2026-12-12T09:49:21+00:00",
+    "company_id": "synthara",
+    "checked_at": "2026-12-12T09:49:21+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -5992,42 +6123,32 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://synthara.ai/jobs/",
-      "https://synthara.ai/jobs/senior-engineer-backend-physical-design-timing/",
-      "https://synthara.ai/jobs/technical-lead-physical-design-rtl-to-gdsii/",
-      "https://synthara.ai/jobs/standard-custom-design-engineer/"
-    ],
+    "career_pages": [],
     "discovery_errors": [
       {
-        "url": "https://www.linkedin.com/company/synthara/jobs/",
-        "error": "robots.txt disallows this URL"
+        "url": "https://trameto.com",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "url": "https://e-peas.com/careers/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "url": "https://e-peas.com/jobs/field-application-engineer/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "url": "https://e-peas.com/privacy-policy/",
+        "error": "robots.txt unavailable: <urlopen error [Errno 101] Network is unreachable>"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:58+00:00",
-    "company_id": "synthara",
-    "checked_at": "2026-12-11T15:27:31+00:00",
-    "successful_sources": [],
-    "errors": [],
-    "leads": [],
-    "coverage": "Partial / needs review",
-    "total_board_jobs": 0
-  },
-  {
-    "sources": [],
-    "career_pages": [
-      "https://e-peas.com/careers/",
-      "https://e-peas.com/jobs/field-application-engineer/",
-      "https://e-peas.com/privacy-policy/"
-    ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:27:08+00:00",
+    "discovered_at": "2026-12-12T09:49:25+00:00",
     "company_id": "trameto",
-    "checked_at": "2026-12-11T15:27:41+00:00",
+    "checked_at": "2026-12-12T09:49:25+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -6044,7 +6165,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-05T20:41:37+00:00",
     "company_id": "ayo-semiconductor",
-    "checked_at": "2026-12-11T15:24:09+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [
       "ashby:ayosemi"
     ],
@@ -6059,9 +6180,9 @@
       "https://chipcraft-ic.com/homepage/the-company/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:22+00:00",
+    "discovered_at": "2026-12-12T09:45:47+00:00",
     "company_id": "chipcraft",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6083,7 +6204,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:41:55+00:00",
     "company_id": "attotude",
-    "checked_at": "2026-12-11T15:24:07+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [
       "greenhouse:attotude"
     ],
@@ -6098,9 +6219,9 @@
       "https://axonne.com/company/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:09+00:00",
+    "discovered_at": "2026-12-12T09:45:37+00:00",
     "company_id": "axonne",
-    "checked_at": "2026-12-11T15:24:09+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6117,9 +6238,9 @@
       "https://www.accelercomm.com/careers?location=bristol-uk"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:05+00:00",
+    "discovered_at": "2026-12-12T09:45:37+00:00",
     "company_id": "accelercomm",
-    "checked_at": "2026-12-11T15:24:09+00:00",
+    "checked_at": "2026-12-12T09:45:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6133,9 +6254,9 @@
       "https://atlasmagnetics.com/careers/e5pqlftbhvu7pzg8h3zmj1z8"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:09+00:00",
+    "discovered_at": "2026-12-12T09:45:37+00:00",
     "company_id": "atlas-magnetics",
-    "checked_at": "2026-12-11T15:24:11+00:00",
+    "checked_at": "2026-12-12T09:45:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6146,9 +6267,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:17+00:00",
+    "discovered_at": "2026-12-12T09:45:43+00:00",
     "company_id": "celera-semiconductor",
-    "checked_at": "2026-12-11T15:24:17+00:00",
+    "checked_at": "2026-12-12T09:45:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6161,9 +6282,9 @@
       "https://www.thzcorp.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:17+00:00",
+    "discovered_at": "2026-12-12T09:45:43+00:00",
     "company_id": "cambridge-terahertz",
-    "checked_at": "2026-12-11T15:24:17+00:00",
+    "checked_at": "2026-12-12T09:45:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6185,28 +6306,31 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:42:10+00:00",
     "company_id": "densityai",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:49+00:00",
     "successful_sources": [
       "greenhouse:densityai"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 30
+    "total_board_jobs": 31
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://careers.euclyd.ai/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://careers.euclyd.ai/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:33+00:00",
+    "discovered_at": "2026-12-12T09:45:57+00:00",
     "company_id": "euclyd",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:45:57+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -6218,9 +6342,9 @@
         "error": "robots.txt unavailable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:46+00:00",
+    "discovered_at": "2026-12-12T09:46:14+00:00",
     "company_id": "kandou-ai",
-    "checked_at": "2026-12-11T15:24:46+00:00",
+    "checked_at": "2026-12-12T09:46:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6231,9 +6355,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:50+00:00",
+    "discovered_at": "2026-12-12T09:46:17+00:00",
     "company_id": "lamb-labs",
-    "checked_at": "2026-12-11T15:24:50+00:00",
+    "checked_at": "2026-12-12T09:46:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6244,9 +6368,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:52+00:00",
+    "discovered_at": "2026-12-12T09:46:18+00:00",
     "company_id": "lightxcelerate",
-    "checked_at": "2026-12-11T15:24:52+00:00",
+    "checked_at": "2026-12-12T09:46:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6263,9 +6387,9 @@
       "https://careers.lacelithography.com/jobs/8812676-head-of-security-ciso-cso"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:53+00:00",
+    "discovered_at": "2026-12-12T09:46:18+00:00",
     "company_id": "lace-lithography",
-    "checked_at": "2026-12-11T15:24:54+00:00",
+    "checked_at": "2026-12-12T09:46:19+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6282,9 +6406,9 @@
       "https://ludwigcomputing.com/careers/ml-research-intern-model-efficiency"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:55+00:00",
+    "discovered_at": "2026-12-12T09:46:20+00:00",
     "company_id": "ludwig-computing",
-    "checked_at": "2026-12-11T15:24:56+00:00",
+    "checked_at": "2026-12-12T09:46:21+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
@@ -6305,9 +6429,9 @@
         "error": "robots.txt unavailable: <urlopen error timed out>"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:05+00:00",
+    "discovered_at": "2026-12-12T09:46:33+00:00",
     "company_id": "gyrfalcon",
-    "checked_at": "2026-12-11T15:25:05+00:00",
+    "checked_at": "2026-12-12T09:46:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6320,9 +6444,9 @@
       "https://mueon.com/careers.html"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:10+00:00",
+    "discovered_at": "2026-12-12T09:46:33+00:00",
     "company_id": "mueon",
-    "checked_at": "2026-12-11T15:25:10+00:00",
+    "checked_at": "2026-12-12T09:46:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6335,9 +6459,9 @@
       "https://nellow.eu/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:21+00:00",
+    "discovered_at": "2026-12-12T09:46:42+00:00",
     "company_id": "nellow",
-    "checked_at": "2026-12-11T15:25:23+00:00",
+    "checked_at": "2026-12-12T09:46:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6348,9 +6472,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:24+00:00",
+    "discovered_at": "2026-12-12T09:46:45+00:00",
     "company_id": "oxmiq",
-    "checked_at": "2026-12-11T15:25:24+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6376,7 +6500,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:43:04+00:00",
     "company_id": "nuvacore",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:41+00:00",
     "successful_sources": [
       "lever:nuvacore"
     ],
@@ -6392,9 +6516,9 @@
       "https://careers.kula.ai/openlightphotonics"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:22+00:00",
+    "discovered_at": "2026-12-12T09:46:44+00:00",
     "company_id": "openlight",
-    "checked_at": "2026-12-11T15:25:24+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6415,7 +6539,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:43:09+00:00",
     "company_id": "powerlattice",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:49+00:00",
     "successful_sources": [
       "ashby:powerlattice"
     ],
@@ -6428,9 +6552,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:32+00:00",
+    "discovered_at": "2026-12-12T09:46:51+00:00",
     "company_id": "quamcore",
-    "checked_at": "2026-12-11T15:25:32+00:00",
+    "checked_at": "2026-12-12T09:46:51+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6443,9 +6567,9 @@
       "https://www.paragraf.com/pages/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:26+00:00",
+    "discovered_at": "2026-12-12T09:46:46+00:00",
     "company_id": "paragraf",
-    "checked_at": "2026-12-11T15:25:27+00:00",
+    "checked_at": "2026-12-12T09:46:47+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6467,7 +6591,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:43:13+00:00",
     "company_id": "quix-quantum",
-    "checked_at": "2026-12-11T15:25:35+00:00",
+    "checked_at": "2026-12-12T09:46:54+00:00",
     "successful_sources": [],
     "errors": [
       {
@@ -6500,7 +6624,7 @@
     ],
     "discovered_at": "2026-12-09T11:43:17+00:00",
     "company_id": "quobly",
-    "checked_at": "2026-12-11T15:25:37+00:00",
+    "checked_at": "2026-12-12T09:46:55+00:00",
     "successful_sources": [
       "recruitee:quobly"
     ],
@@ -6516,9 +6640,9 @@
       "https://semiqa.com/en/careers/mixed-signal-silicon-design-engineer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:52+00:00",
+    "discovered_at": "2026-12-12T09:47:07+00:00",
     "company_id": "semiqa",
-    "checked_at": "2026-12-11T15:25:52+00:00",
+    "checked_at": "2026-12-12T09:47:08+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6529,9 +6653,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:51+00:00",
+    "discovered_at": "2026-12-12T09:47:08+00:00",
     "company_id": "sigmantic-ai",
-    "checked_at": "2026-12-11T15:25:51+00:00",
+    "checked_at": "2026-12-12T09:47:08+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6544,9 +6668,9 @@
       "https://stathera.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:02+00:00",
+    "discovered_at": "2026-12-12T09:47:19+00:00",
     "company_id": "stathera",
-    "checked_at": "2026-12-11T15:26:02+00:00",
+    "checked_at": "2026-12-12T09:47:19+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6557,9 +6681,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:04+00:00",
+    "discovered_at": "2026-12-12T09:47:21+00:00",
     "company_id": "sylvarisai",
-    "checked_at": "2026-12-11T15:26:04+00:00",
+    "checked_at": "2026-12-12T09:47:21+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6574,9 +6698,9 @@
       "https://www.scisemi.com/company/careers-legacy/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:50+00:00",
+    "discovered_at": "2026-12-12T09:47:06+00:00",
     "company_id": "sci-semiconductor",
-    "checked_at": "2026-12-11T15:25:54+00:00",
+    "checked_at": "2026-12-12T09:47:09+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6589,9 +6713,9 @@
       "https://www.tensordyne.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:08+00:00",
+    "discovered_at": "2026-12-12T09:47:24+00:00",
     "company_id": "tensordyne",
-    "checked_at": "2026-12-11T15:26:08+00:00",
+    "checked_at": "2026-12-12T09:47:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6602,9 +6726,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:07+00:00",
+    "discovered_at": "2026-12-12T09:47:24+00:00",
     "company_id": "synseis",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6615,9 +6739,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:09+00:00",
+    "discovered_at": "2026-12-12T09:47:26+00:00",
     "company_id": "trimagnetix",
-    "checked_at": "2026-12-11T15:26:09+00:00",
+    "checked_at": "2026-12-12T09:47:26+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6633,9 +6757,9 @@
       "https://www.tenxsemi.com/careers/chip-design-and-verification-methodology-engineer"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:10+00:00",
+    "discovered_at": "2026-12-12T09:47:26+00:00",
     "company_id": "tenx-semi",
-    "checked_at": "2026-12-11T15:26:11+00:00",
+    "checked_at": "2026-12-12T09:47:26+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6653,9 +6777,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:10+00:00",
+    "discovered_at": "2026-12-12T09:47:27+00:00",
     "company_id": "tsavorite-scalable-intelligence",
-    "checked_at": "2026-12-11T15:26:10+00:00",
+    "checked_at": "2026-12-12T09:47:28+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6676,7 +6800,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-10T23:08:45+00:00",
     "company_id": "syenta",
-    "checked_at": "2026-12-11T15:26:03+00:00",
+    "checked_at": "2026-12-12T09:47:20+00:00",
     "successful_sources": [
       "ashby:syenta"
     ],
@@ -6700,14 +6824,14 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T06:41:19+00:00",
     "company_id": "upscale-ai",
-    "checked_at": "2026-12-11T15:26:13+00:00",
+    "checked_at": "2026-12-12T09:47:31+00:00",
     "successful_sources": [
       "lever:upscale-ai"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 43
+    "total_board_jobs": 44
   },
   {
     "sources": [],
@@ -6719,9 +6843,9 @@
       "https://ats.rippling.com/tylsemi/jobs/1a64bf07-b41a-4e53-94c4-a38c01f66c25"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:15+00:00",
+    "discovered_at": "2026-12-12T09:47:31+00:00",
     "company_id": "tylsemi",
-    "checked_at": "2026-12-11T15:26:16+00:00",
+    "checked_at": "2026-12-12T09:47:32+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6734,9 +6858,9 @@
       "https://www.waveforgeda.com/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:25+00:00",
+    "discovered_at": "2026-12-12T09:47:36+00:00",
     "company_id": "waveforge",
-    "checked_at": "2026-12-11T15:26:26+00:00",
+    "checked_at": "2026-12-12T09:47:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6753,9 +6877,9 @@
       "https://www.ycombinator.com/companies/visibl-semiconductors/jobs/o2iGDo7-senior-digital-ic-engineer-rtl-design-verification"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:22+00:00",
+    "discovered_at": "2026-12-12T09:47:35+00:00",
     "company_id": "visibl-semiconductors",
-    "checked_at": "2026-12-11T15:26:24+00:00",
+    "checked_at": "2026-12-12T09:47:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6785,9 +6909,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:33+00:00",
+    "discovered_at": "2026-12-12T09:47:39+00:00",
     "company_id": "xlight",
-    "checked_at": "2026-12-11T15:26:33+00:00",
+    "checked_at": "2026-12-12T09:47:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6804,9 +6928,9 @@
       "https://zscc.ai/careers?job_id=127262"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:42+00:00",
+    "discovered_at": "2026-12-12T09:47:44+00:00",
     "company_id": "zettascale-computing",
-    "checked_at": "2026-12-11T15:26:44+00:00",
+    "checked_at": "2026-12-12T09:47:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6832,7 +6956,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-09T11:43:57+00:00",
     "company_id": "zoo",
-    "checked_at": "2026-12-11T15:26:39+00:00",
+    "checked_at": "2026-12-12T09:47:43+00:00",
     "successful_sources": [
       "greenhouse:zoo"
     ],
@@ -6845,9 +6969,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:23:59+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "active-layer-parametrics",
-    "checked_at": "2026-12-11T15:23:59+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6860,9 +6984,9 @@
       "https://www.3dgsinc.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:23:58+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "3d-glass-solutions",
-    "checked_at": "2026-12-11T15:23:59+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6875,9 +6999,9 @@
       "https://www.avronna.com/joining-us"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:09+00:00",
+    "discovered_at": "2026-12-12T09:45:37+00:00",
     "company_id": "avronna",
-    "checked_at": "2026-12-11T15:24:09+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6900,22 +7024,22 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-10T23:07:00+00:00",
     "company_id": "atom-computing",
-    "checked_at": "2026-12-11T15:24:10+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [
       "lever:atomcomputing"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 47
+    "total_board_jobs": 51
   },
   {
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:22+00:00",
+    "discovered_at": "2026-12-12T09:45:47+00:00",
     "company_id": "cortisonic",
-    "checked_at": "2026-12-11T15:24:22+00:00",
+    "checked_at": "2026-12-12T09:45:47+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6926,9 +7050,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:24+00:00",
+    "discovered_at": "2026-12-12T09:45:50+00:00",
     "company_id": "diamond-quanta",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6939,9 +7063,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:29+00:00",
+    "discovered_at": "2026-12-12T09:45:56+00:00",
     "company_id": "epic-microsystems",
-    "checked_at": "2026-12-11T15:24:29+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6952,9 +7076,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:36+00:00",
+    "discovered_at": "2026-12-12T09:46:03+00:00",
     "company_id": "gigantor-technologies",
-    "checked_at": "2026-12-11T15:24:36+00:00",
+    "checked_at": "2026-12-12T09:46:03+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6965,9 +7089,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:49+00:00",
+    "discovered_at": "2026-12-12T09:46:17+00:00",
     "company_id": "jmem-tek",
-    "checked_at": "2026-12-11T15:24:49+00:00",
+    "checked_at": "2026-12-12T09:46:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6978,9 +7102,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:55+00:00",
+    "discovered_at": "2026-12-12T09:46:20+00:00",
     "company_id": "lux-semiconductors",
-    "checked_at": "2026-12-11T15:24:55+00:00",
+    "checked_at": "2026-12-12T09:46:20+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -6989,26 +7113,33 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://mentium.tech/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://mentium.tech",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://mentium.tech/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:03+00:00",
+    "discovered_at": "2026-12-12T09:46:24+00:00",
     "company_id": "mentium-technologies",
-    "checked_at": "2026-12-11T15:25:05+00:00",
+    "checked_at": "2026-12-12T09:46:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:09+00:00",
+    "discovered_at": "2026-12-12T09:46:33+00:00",
     "company_id": "mpower-technology",
-    "checked_at": "2026-12-11T15:25:09+00:00",
+    "checked_at": "2026-12-12T09:46:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7021,9 +7152,9 @@
       "https://mmtron.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:12+00:00",
+    "discovered_at": "2026-12-12T09:46:34+00:00",
     "company_id": "mmtron",
-    "checked_at": "2026-12-11T15:25:15+00:00",
+    "checked_at": "2026-12-12T09:46:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7048,7 +7179,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-10T23:08:04+00:00",
     "company_id": "netpreme",
-    "checked_at": "2026-12-11T15:25:14+00:00",
+    "checked_at": "2026-12-12T09:46:36+00:00",
     "successful_sources": [
       "ashby:netpreme"
     ],
@@ -7061,9 +7192,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:30+00:00",
+    "discovered_at": "2026-12-12T09:46:50+00:00",
     "company_id": "q-pixel",
-    "checked_at": "2026-12-11T15:25:30+00:00",
+    "checked_at": "2026-12-12T09:46:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7074,9 +7205,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:02+00:00",
+    "discovered_at": "2026-12-12T09:47:18+00:00",
     "company_id": "sparxity",
-    "checked_at": "2026-12-11T15:26:02+00:00",
+    "checked_at": "2026-12-12T09:47:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7089,9 +7220,9 @@
       "https://www.simplexmicro.com/jobs/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:56+00:00",
+    "discovered_at": "2026-12-12T09:47:12+00:00",
     "company_id": "simplex-micro",
-    "checked_at": "2026-12-11T15:25:56+00:00",
+    "checked_at": "2026-12-12T09:47:12+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7104,9 +7235,9 @@
       "https://www.sofant.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:00+00:00",
+    "discovered_at": "2026-12-12T09:47:16+00:00",
     "company_id": "sofant-technologies",
-    "checked_at": "2026-12-11T15:26:00+00:00",
+    "checked_at": "2026-12-12T09:47:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7117,9 +7248,35 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:07+00:00",
+    "discovered_at": "2026-12-12T09:47:25+00:00",
     "company_id": "teraspatial",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:25+00:00",
+    "successful_sources": [],
+    "errors": [],
+    "leads": [],
+    "coverage": "Discovery blocked / needs review",
+    "total_board_jobs": 0
+  },
+  {
+    "sources": [],
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://teradar.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://teradar.com/future-opportunities/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://teradar.com/careers/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:47:24+00:00",
+    "company_id": "teradar",
+    "checked_at": "2026-12-12T09:47:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7129,28 +7286,12 @@
   {
     "sources": [],
     "career_pages": [
-      "https://teradar.com/future-opportunities/",
-      "https://teradar.com/careers/"
-    ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:09+00:00",
-    "company_id": "teradar",
-    "checked_at": "2026-12-11T15:26:10+00:00",
-    "successful_sources": [],
-    "errors": [],
-    "leads": [],
-    "coverage": "Partial / needs review",
-    "total_board_jobs": 0
-  },
-  {
-    "sources": [],
-    "career_pages": [
       "https://weeteq.com/company/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:28+00:00",
+    "discovered_at": "2026-12-12T09:47:38+00:00",
     "company_id": "weeteq",
-    "checked_at": "2026-12-11T15:26:29+00:00",
+    "checked_at": "2026-12-12T09:47:39+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7165,16 +7306,12 @@
     "discovery_errors": [
       {
         "url": "https://visic-tech.com",
-        "error": "robots.txt unavailable: <urlopen error timed out>"
-      },
-      {
-        "url": "https://visic-tech.com/about/careers/",
-        "error": "<urlopen error timed out>"
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:27:23+00:00",
+    "discovered_at": "2026-12-12T09:47:34+00:00",
     "company_id": "visic-technologies",
-    "checked_at": "2026-12-11T15:27:23+00:00",
+    "checked_at": "2026-12-12T09:47:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7185,9 +7322,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:38+00:00",
+    "discovered_at": "2026-12-12T09:47:41+00:00",
     "company_id": "zepsor",
-    "checked_at": "2026-12-11T15:26:38+00:00",
+    "checked_at": "2026-12-12T09:47:41+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7206,9 +7343,9 @@
         "error": "URL can't contain control characters. '/careers/apply?job=Product Test Engineer' (found at least ' ')"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:32+00:00",
+    "discovered_at": "2026-12-12T09:47:50+00:00",
     "company_id": "sigmasense",
-    "checked_at": "2026-12-11T15:26:52+00:00",
+    "checked_at": "2026-12-12T09:48:11+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7219,9 +7356,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:23:58+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "ainekko",
-    "checked_at": "2026-12-11T15:23:58+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7232,9 +7369,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:00+00:00",
+    "discovered_at": "2026-12-12T09:45:33+00:00",
     "company_id": "alixlabs",
-    "checked_at": "2026-12-11T15:24:00+00:00",
+    "checked_at": "2026-12-12T09:45:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7252,9 +7389,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:02+00:00",
+    "discovered_at": "2026-12-12T09:45:34+00:00",
     "company_id": "2d-photonics",
-    "checked_at": "2026-12-11T15:24:03+00:00",
+    "checked_at": "2026-12-12T09:45:34+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7276,7 +7413,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:24:03+00:00",
     "company_id": "architect-labs",
-    "checked_at": "2026-12-11T15:24:04+00:00",
+    "checked_at": "2026-12-12T09:45:33+00:00",
     "successful_sources": [
       "ashby:architect"
     ],
@@ -7296,9 +7433,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:04+00:00",
+    "discovered_at": "2026-12-12T09:45:35+00:00",
     "company_id": "arycs-technologies",
-    "checked_at": "2026-12-11T15:24:05+00:00",
+    "checked_at": "2026-12-12T09:45:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7309,9 +7446,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:20+00:00",
+    "discovered_at": "2026-12-12T09:45:45+00:00",
     "company_id": "chipnexus",
-    "checked_at": "2026-12-11T15:24:20+00:00",
+    "checked_at": "2026-12-12T09:45:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7322,9 +7459,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:24+00:00",
+    "discovered_at": "2026-12-12T09:45:50+00:00",
     "company_id": "deteqt",
-    "checked_at": "2026-12-11T15:24:24+00:00",
+    "checked_at": "2026-12-12T09:45:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7335,9 +7472,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:25+00:00",
+    "discovered_at": "2026-12-12T09:45:50+00:00",
     "company_id": "diraq",
-    "checked_at": "2026-12-11T15:24:25+00:00",
+    "checked_at": "2026-12-12T09:45:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7351,9 +7488,9 @@
       "https://femto.zohorecruit.com/jobs/Careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:33+00:00",
+    "discovered_at": "2026-12-12T09:46:00+00:00",
     "company_id": "femtoai",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:46:03+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7370,9 +7507,9 @@
       "https://effectphotonics.careers.hibob.com/jobs/abbd2860-cd7a-4cd4-82a3-83d96e620440/apply"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:32+00:00",
+    "discovered_at": "2026-12-12T09:45:59+00:00",
     "company_id": "effect-photonics",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:46:01+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7383,9 +7520,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:35+00:00",
+    "discovered_at": "2026-12-12T09:46:01+00:00",
     "company_id": "fractal-semiconductor",
-    "checked_at": "2026-12-11T15:24:35+00:00",
+    "checked_at": "2026-12-12T09:46:01+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7402,9 +7539,9 @@
       "https://www.brilliancergb.com/careers/process-development-engineer/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:28+00:00",
+    "discovered_at": "2026-12-12T09:45:53+00:00",
     "company_id": "brilliance-rgb",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:45:58+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7415,9 +7552,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:39+00:00",
+    "discovered_at": "2026-12-12T09:46:05+00:00",
     "company_id": "hyfix",
-    "checked_at": "2026-12-11T15:24:39+00:00",
+    "checked_at": "2026-12-12T09:46:05+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7427,18 +7564,21 @@
   {
     "sources": [],
     "career_pages": [
-      "https://apply.workable.com/hyperlight/",
-      "https://hyperlightcorp.com/company"
+      "https://apply.workable.com/hyperlight/"
     ],
     "discovery_errors": [
       {
-        "url": "https://www.linkedin.com/company/hyperlight-corporation/jobs",
-        "error": "robots.txt disallows this URL"
+        "url": "https://hyperlightcorp.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://hyperlightcorp.com/company",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:41+00:00",
+    "discovered_at": "2026-12-12T09:46:06+00:00",
     "company_id": "hyperlight",
-    "checked_at": "2026-12-11T15:24:42+00:00",
+    "checked_at": "2026-12-12T09:46:06+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7450,13 +7590,13 @@
     "career_pages": [],
     "discovery_errors": [
       {
-        "url": "http://hilight-semi.com/careers/",
-        "error": "HTTP Error 404: Not Found"
+        "url": "https://hilight-semi.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:46+00:00",
+    "discovered_at": "2026-12-12T09:46:05+00:00",
     "company_id": "hilight-semiconductor",
-    "checked_at": "2026-12-11T15:24:46+00:00",
+    "checked_at": "2026-12-12T09:46:05+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7467,9 +7607,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:47+00:00",
+    "discovered_at": "2026-12-12T09:46:14+00:00",
     "company_id": "kd",
-    "checked_at": "2026-12-11T15:24:47+00:00",
+    "checked_at": "2026-12-12T09:46:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7484,9 +7624,9 @@
       "https://www.ingage-mems.com/jobs/job-offer-technicien-test-caracterisation-capteurs/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:51+00:00",
+    "discovered_at": "2026-12-12T09:46:13+00:00",
     "company_id": "ingage",
-    "checked_at": "2026-12-11T15:24:56+00:00",
+    "checked_at": "2026-12-12T09:46:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7500,9 +7640,9 @@
       "https://finwavesemi.com/finwave-jobs/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:44+00:00",
+    "discovered_at": "2026-12-12T09:46:14+00:00",
     "company_id": "finwave-semiconductor",
-    "checked_at": "2026-12-11T15:24:48+00:00",
+    "checked_at": "2026-12-12T09:46:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7524,7 +7664,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-10T23:07:54+00:00",
     "company_id": "metalenz",
-    "checked_at": "2026-12-11T15:25:02+00:00",
+    "checked_at": "2026-12-12T09:46:25+00:00",
     "successful_sources": [
       "ashby:metalenz"
     ],
@@ -7542,9 +7682,9 @@
       "https://menlomicro.com/careers/sr-field-applications-engineer-ca"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:04+00:00",
+    "discovered_at": "2026-12-12T09:46:26+00:00",
     "company_id": "menlo-microsystems",
-    "checked_at": "2026-12-11T15:25:06+00:00",
+    "checked_at": "2026-12-12T09:46:27+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7557,9 +7697,9 @@
       "https://microalign.nl/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:07+00:00",
+    "discovered_at": "2026-12-12T09:46:28+00:00",
     "company_id": "microalign",
-    "checked_at": "2026-12-11T15:25:08+00:00",
+    "checked_at": "2026-12-12T09:46:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7572,9 +7712,9 @@
       "https://nexstrom.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:16+00:00",
+    "discovered_at": "2026-12-12T09:46:38+00:00",
     "company_id": "nexstrom",
-    "checked_at": "2026-12-11T15:25:16+00:00",
+    "checked_at": "2026-12-12T09:46:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7595,28 +7735,35 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:25:19+00:00",
     "company_id": "normal-computing",
-    "checked_at": "2026-12-11T15:25:20+00:00",
+    "checked_at": "2026-12-12T09:46:39+00:00",
     "successful_sources": [
       "ashby:NormalComputing"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 36
+    "total_board_jobs": 33
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://www.nanusens.com/career/"
+    "career_pages": [],
+    "discovery_errors": [
+      {
+        "url": "https://nanusens.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.nanusens.com/career/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
     ],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:20+00:00",
+    "discovered_at": "2026-12-12T09:46:35+00:00",
     "company_id": "nanusens",
-    "checked_at": "2026-12-11T15:25:21+00:00",
+    "checked_at": "2026-12-12T09:46:35+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
+    "coverage": "Discovery blocked / needs review",
     "total_board_jobs": 0
   },
   {
@@ -7627,9 +7774,9 @@
       "https://www.nlmphotonics.com/jobs/vp-of-engineering/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:26+00:00",
+    "discovered_at": "2026-12-12T09:46:49+00:00",
     "company_id": "nlm-photonics",
-    "checked_at": "2026-12-11T15:25:29+00:00",
+    "checked_at": "2026-12-12T09:46:52+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7654,7 +7801,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:25:33+00:00",
     "company_id": "planqc",
-    "checked_at": "2026-12-11T15:25:34+00:00",
+    "checked_at": "2026-12-12T09:46:46+00:00",
     "successful_sources": [
       "personio:planqc-gmbh.jobs.personio.de"
     ],
@@ -7677,7 +7824,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:25:35+00:00",
     "company_id": "quantware",
-    "checked_at": "2026-12-11T15:25:35+00:00",
+    "checked_at": "2026-12-12T09:46:53+00:00",
     "successful_sources": [
       "ashby:quantware"
     ],
@@ -7693,9 +7840,9 @@
       "https://raana.in/careers/vice-president-finance"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:38+00:00",
+    "discovered_at": "2026-12-12T09:46:55+00:00",
     "company_id": "raana-semiconductors",
-    "checked_at": "2026-12-11T15:25:39+00:00",
+    "checked_at": "2026-12-12T09:46:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7712,9 +7859,9 @@
       "https://quantumbrilliance.careers.hibob.com/jobs/da871ce9-2649-4467-89f1-c2f0f797752c/overview"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:39+00:00",
+    "discovered_at": "2026-12-12T09:46:56+00:00",
     "company_id": "quantum-brilliance",
-    "checked_at": "2026-12-11T15:25:42+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7732,9 +7879,9 @@
         "error": "robots.txt disallows this URL"
       }
     ],
-    "discovered_at": "2026-12-11T15:25:47+00:00",
+    "discovered_at": "2026-12-12T09:47:04+00:00",
     "company_id": "seeqc",
-    "checked_at": "2026-12-11T15:25:48+00:00",
+    "checked_at": "2026-12-12T09:47:05+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7748,9 +7895,9 @@
       "https://www.quandela.com/fr/about-us/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:38+00:00",
+    "discovered_at": "2026-12-12T09:46:56+00:00",
     "company_id": "quandela",
-    "checked_at": "2026-12-11T15:25:41+00:00",
+    "checked_at": "2026-12-12T09:46:58+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7766,9 +7913,9 @@
       "https://point2tech.com/jobs/rf-chip-verification-engineer/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:49+00:00",
+    "discovered_at": "2026-12-12T09:47:08+00:00",
     "company_id": "point2-technology",
-    "checked_at": "2026-12-11T15:25:58+00:00",
+    "checked_at": "2026-12-12T09:47:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7782,9 +7929,9 @@
       "https://smartphotonics.nl/start-production"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:59+00:00",
+    "discovered_at": "2026-12-12T09:47:15+00:00",
     "company_id": "smart-photonics",
-    "checked_at": "2026-12-11T15:25:59+00:00",
+    "checked_at": "2026-12-12T09:47:16+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7797,9 +7944,9 @@
       "https://www.spaceforge.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:00+00:00",
+    "discovered_at": "2026-12-12T09:47:17+00:00",
     "company_id": "space-forge",
-    "checked_at": "2026-12-11T15:26:00+00:00",
+    "checked_at": "2026-12-12T09:47:17+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7812,9 +7959,9 @@
       "https://jobs.gem.com/sphere-semi"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:02+00:00",
+    "discovered_at": "2026-12-12T09:47:18+00:00",
     "company_id": "sphere-semi",
-    "checked_at": "2026-12-11T15:26:02+00:00",
+    "checked_at": "2026-12-12T09:47:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7824,10 +7971,15 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:03+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://sisusemi.com",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:47:14+00:00",
     "company_id": "sisusemi",
-    "checked_at": "2026-12-11T15:26:03+00:00",
+    "checked_at": "2026-12-12T09:47:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7840,9 +7992,9 @@
       "https://www.tattvamlabs.ai/careers.html"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:07+00:00",
+    "discovered_at": "2026-12-12T09:47:24+00:00",
     "company_id": "tattvam-ai",
-    "checked_at": "2026-12-11T15:26:08+00:00",
+    "checked_at": "2026-12-12T09:47:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7855,9 +8007,9 @@
       "https://swegan.se/career/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:05+00:00",
+    "discovered_at": "2026-12-12T09:47:24+00:00",
     "company_id": "swegan",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:25+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7868,9 +8020,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:10+00:00",
+    "discovered_at": "2026-12-12T09:47:29+00:00",
     "company_id": "thinktrans-semiconductor",
-    "checked_at": "2026-12-11T15:26:10+00:00",
+    "checked_at": "2026-12-12T09:47:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7881,9 +8033,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:23+00:00",
+    "discovered_at": "2026-12-12T09:47:33+00:00",
     "company_id": "vervesemi",
-    "checked_at": "2026-12-11T15:26:23+00:00",
+    "checked_at": "2026-12-12T09:47:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7904,7 +8056,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:26:20+00:00",
     "company_id": "vertical-semiconductor",
-    "checked_at": "2026-12-11T15:26:20+00:00",
+    "checked_at": "2026-12-12T09:47:32+00:00",
     "successful_sources": [
       "ashby:verticalsemi"
     ],
@@ -7922,9 +8074,9 @@
       "https://tusk-ic.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:29+00:00",
+    "discovered_at": "2026-12-12T09:47:42+00:00",
     "company_id": "tusk-ic",
-    "checked_at": "2026-12-11T15:26:37+00:00",
+    "checked_at": "2026-12-12T09:47:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7935,9 +8087,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:23:58+00:00",
+    "discovered_at": "2026-12-12T09:45:31+00:00",
     "company_id": "aerogen-systems",
-    "checked_at": "2026-12-11T15:23:58+00:00",
+    "checked_at": "2026-12-12T09:45:31+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7948,9 +8100,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:02+00:00",
+    "discovered_at": "2026-12-12T09:45:33+00:00",
     "company_id": "archgen-labs",
-    "checked_at": "2026-12-11T15:24:02+00:00",
+    "checked_at": "2026-12-12T09:45:33+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7961,9 +8113,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:06+00:00",
+    "discovered_at": "2026-12-12T09:45:36+00:00",
     "company_id": "atopile",
-    "checked_at": "2026-12-11T15:24:06+00:00",
+    "checked_at": "2026-12-12T09:45:36+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7981,9 +8133,9 @@
         "error": "HTTP Error 404: Not Found"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:08+00:00",
+    "discovered_at": "2026-12-12T09:45:36+00:00",
     "company_id": "atrisa",
-    "checked_at": "2026-12-11T15:24:08+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -7994,9 +8146,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:10+00:00",
+    "discovered_at": "2026-12-12T09:45:37+00:00",
     "company_id": "baud",
-    "checked_at": "2026-12-11T15:24:10+00:00",
+    "checked_at": "2026-12-12T09:45:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8010,9 +8162,9 @@
       "https://camgandevices.com/zh/p/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:17+00:00",
+    "discovered_at": "2026-12-12T09:45:42+00:00",
     "company_id": "cambridge-gan-devices",
-    "checked_at": "2026-12-11T15:24:17+00:00",
+    "checked_at": "2026-12-12T09:45:42+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8025,9 +8177,9 @@
       "https://copperpilot.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:22+00:00",
+    "discovered_at": "2026-12-12T09:45:47+00:00",
     "company_id": "copperpilot",
-    "checked_at": "2026-12-11T15:24:22+00:00",
+    "checked_at": "2026-12-12T09:45:47+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8038,9 +8190,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:23+00:00",
+    "discovered_at": "2026-12-12T09:45:48+00:00",
     "company_id": "deepsim",
-    "checked_at": "2026-12-11T15:24:23+00:00",
+    "checked_at": "2026-12-12T09:45:48+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8057,14 +8209,14 @@
       "https://www.ycombinator.com/companies/discovered-materials/jobs/wbpPnFw-founding-organic-chemist"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:28+00:00",
+    "discovered_at": "2026-12-12T09:45:54+00:00",
     "company_id": "discovered-materials",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:56+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [
       {
-        "title": "Vouch (S19)•Insurance and risk management tools for startups and growth-stage…(7 days ago)",
+        "title": "Vouch (S19)•Insurance and risk management tools for startups and growth-stage…(8 days ago)",
         "url": "https://www.ycombinator.com/companies/vouch"
       },
       {
@@ -8079,9 +8231,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:36+00:00",
+    "discovered_at": "2026-12-12T09:46:04+00:00",
     "company_id": "hardware-intelligence",
-    "checked_at": "2026-12-11T15:24:36+00:00",
+    "checked_at": "2026-12-12T09:46:04+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8092,9 +8244,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:41+00:00",
+    "discovered_at": "2026-12-12T09:46:06+00:00",
     "company_id": "ic-optimize",
-    "checked_at": "2026-12-11T15:24:41+00:00",
+    "checked_at": "2026-12-12T09:46:06+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8105,9 +8257,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:43+00:00",
+    "discovered_at": "2026-12-12T09:46:09+00:00",
     "company_id": "inversion-semiconductor",
-    "checked_at": "2026-12-11T15:24:43+00:00",
+    "checked_at": "2026-12-12T09:46:09+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8122,9 +8274,9 @@
       "https://hiveware.io/careers-3/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:44+00:00",
+    "discovered_at": "2026-12-12T09:46:11+00:00",
     "company_id": "hiveware",
-    "checked_at": "2026-12-11T15:24:48+00:00",
+    "checked_at": "2026-12-12T09:46:14+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8135,9 +8287,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:56+00:00",
+    "discovered_at": "2026-12-12T09:46:20+00:00",
     "company_id": "mach42",
-    "checked_at": "2026-12-11T15:24:56+00:00",
+    "checked_at": "2026-12-12T09:46:20+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8150,9 +8302,9 @@
       "https://www.mooreslab.ai/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:07+00:00",
+    "discovered_at": "2026-12-12T09:46:29+00:00",
     "company_id": "mooreslabai",
-    "checked_at": "2026-12-11T15:25:07+00:00",
+    "checked_at": "2026-12-12T09:46:29+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8165,9 +8317,9 @@
       "https://mindgrovetech.zohorecruit.in/jobs/Careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:12+00:00",
+    "discovered_at": "2026-12-12T09:46:37+00:00",
     "company_id": "mindgrove",
-    "checked_at": "2026-12-11T15:25:16+00:00",
+    "checked_at": "2026-12-12T09:46:40+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8180,9 +8332,9 @@
       "https://www.neuronovatech.com/blank-1"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:15+00:00",
+    "discovered_at": "2026-12-12T09:46:36+00:00",
     "company_id": "neuronova",
-    "checked_at": "2026-12-11T15:25:16+00:00",
+    "checked_at": "2026-12-12T09:46:37+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8195,9 +8347,9 @@
       "https://orcacomputing.com/careers/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:44+00:00",
     "company_id": "orca-computing",
-    "checked_at": "2026-12-11T15:25:25+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8218,7 +8370,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:25:26+00:00",
     "company_id": "phinity-labs",
-    "checked_at": "2026-12-11T15:25:26+00:00",
+    "checked_at": "2026-12-12T09:46:45+00:00",
     "successful_sources": [
       "ashby:Phinitylabs"
     ],
@@ -8234,9 +8386,9 @@
       "https://www.opsydia.com/about-opsydia/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:23+00:00",
+    "discovered_at": "2026-12-12T09:46:43+00:00",
     "company_id": "opsydia",
-    "checked_at": "2026-12-11T15:25:25+00:00",
+    "checked_at": "2026-12-12T09:46:44+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8246,10 +8398,15 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:27+00:00",
+    "discovery_errors": [
+      {
+        "url": "https://phovir.com",
+        "error": "robots.txt unavailable: <urlopen error timed out>"
+      }
+    ],
+    "discovered_at": "2026-12-12T09:47:15+00:00",
     "company_id": "phovir",
-    "checked_at": "2026-12-11T15:25:27+00:00",
+    "checked_at": "2026-12-12T09:47:15+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8263,9 +8420,9 @@
       "https://www.qs-labs.com/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:35+00:00",
+    "discovered_at": "2026-12-12T09:46:53+00:00",
     "company_id": "quantum-source",
-    "checked_at": "2026-12-11T15:25:36+00:00",
+    "checked_at": "2026-12-12T09:46:54+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8276,9 +8433,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:41+00:00",
+    "discovered_at": "2026-12-12T09:46:59+00:00",
     "company_id": "resin-technologies",
-    "checked_at": "2026-12-11T15:25:41+00:00",
+    "checked_at": "2026-12-12T09:46:59+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8289,9 +8446,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:53+00:00",
+    "discovered_at": "2026-12-12T09:47:10+00:00",
     "company_id": "silixon",
-    "checked_at": "2026-12-11T15:25:53+00:00",
+    "checked_at": "2026-12-12T09:47:10+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8302,9 +8459,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:01+00:00",
+    "discovered_at": "2026-12-12T09:47:18+00:00",
     "company_id": "standard-machines",
-    "checked_at": "2026-12-11T15:26:01+00:00",
+    "checked_at": "2026-12-12T09:47:18+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8325,7 +8482,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-11T15:26:03+00:00",
     "company_id": "sygaldry",
-    "checked_at": "2026-12-11T15:26:04+00:00",
+    "checked_at": "2026-12-12T09:47:21+00:00",
     "successful_sources": [
       "ashby:sygaldry-technologies"
     ],
@@ -8340,9 +8497,9 @@
       "https://www.synapsesemi.org/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:05+00:00",
+    "discovered_at": "2026-12-12T09:47:21+00:00",
     "company_id": "synapse-semiconductor",
-    "checked_at": "2026-12-11T15:26:05+00:00",
+    "checked_at": "2026-12-12T09:47:22+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8358,9 +8515,9 @@
         "error": "robots.txt unavailable: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:40+00:00",
+    "discovered_at": "2026-12-12T09:47:43+00:00",
     "company_id": "zuriq",
-    "checked_at": "2026-12-11T15:26:40+00:00",
+    "checked_at": "2026-12-12T09:47:43+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8371,9 +8528,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:58+00:00",
+    "discovered_at": "2026-12-12T09:46:23+00:00",
     "company_id": "melten",
-    "checked_at": "2026-12-11T15:24:58+00:00",
+    "checked_at": "2026-12-12T09:46:23+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8384,9 +8541,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:07+00:00",
+    "discovered_at": "2026-12-12T09:47:24+00:00",
     "company_id": "tenspresso",
-    "checked_at": "2026-12-11T15:26:07+00:00",
+    "checked_at": "2026-12-12T09:47:24+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8397,9 +8554,9 @@
     "sources": [],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:54+00:00",
+    "discovered_at": "2026-12-12T09:47:13+00:00",
     "company_id": "simra",
-    "checked_at": "2026-12-11T15:25:54+00:00",
+    "checked_at": "2026-12-12T09:47:13+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8412,9 +8569,9 @@
       "https://www.tropicsquare.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:26:10+00:00",
+    "discovered_at": "2026-12-12T09:47:26+00:00",
     "company_id": "tropic-square",
-    "checked_at": "2026-12-11T15:26:10+00:00",
+    "checked_at": "2026-12-12T09:47:27+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8427,9 +8584,9 @@
       "https://bharatsemi.ai/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:24:12+00:00",
+    "discovered_at": "2026-12-12T09:45:38+00:00",
     "company_id": "bharat-semi",
-    "checked_at": "2026-12-11T15:24:13+00:00",
+    "checked_at": "2026-12-12T09:45:38+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8446,9 +8603,9 @@
     ],
     "career_pages": [],
     "discovery_errors": [],
-    "discovered_at": "2026-12-04T20:59:48+00:00",
+    "discovered_at": "2026-12-12T09:45:57+00:00",
     "company_id": "fab2",
-    "checked_at": "2026-12-11T15:24:30+00:00",
+    "checked_at": "2026-12-12T09:45:57+00:00",
     "successful_sources": [
       "ashby:fab2"
     ],
@@ -8467,9 +8624,9 @@
       "https://microalchemy.xyz/careers/founding-semi-eng/"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-11T15:25:04+00:00",
+    "discovered_at": "2026-12-12T09:46:27+00:00",
     "company_id": "microalchemy",
-    "checked_at": "2026-12-11T15:25:05+00:00",
+    "checked_at": "2026-12-12T09:46:27+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8478,27 +8635,25 @@
   },
   {
     "sources": [],
-    "career_pages": [
-      "https://quanfluence.com/jobs/technical-lead-optoelectronic-products-engineering/"
-    ],
+    "career_pages": [],
     "discovery_errors": [
       {
         "url": "https://quanfluence.com",
-        "error": "robots.txt unavailable: <urlopen error timed out>"
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       },
       {
-        "url": "https://quanfluence.com/careers/",
-        "error": "<urlopen error timed out>"
+        "url": "https://quanfluence.com/jobs/technical-lead-optoelectronic-products-engineering/",
+        "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-11T15:26:35+00:00",
+    "discovered_at": "2026-12-12T09:46:53+00:00",
     "company_id": "quanfluence",
-    "checked_at": "2026-12-11T15:26:37+00:00",
+    "checked_at": "2026-12-12T09:46:53+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
-    "coverage": "Partial / needs review",
-    "total_board_jobs": 1
+    "coverage": "Discovery blocked / needs review",
+    "total_board_jobs": 0
   },
   {
     "sources": [
@@ -8523,9 +8678,9 @@
         "error": "robots.txt unavailable: HTTP Error 403: Forbidden"
       }
     ],
-    "discovered_at": "2026-12-04T21:01:27+00:00",
+    "discovered_at": "2026-12-12T09:47:33+00:00",
     "company_id": "velaura-ai",
-    "checked_at": "2026-12-11T15:26:17+00:00",
+    "checked_at": "2026-12-12T09:47:35+00:00",
     "successful_sources": [
       "lever:velaura"
     ],
@@ -8546,9 +8701,9 @@
       "https://www.delosdata.com/careers"
     ],
     "discovery_errors": [],
-    "discovered_at": "2026-12-05T08:03:11+00:00",
+    "discovered_at": "2026-12-12T09:45:49+00:00",
     "company_id": "delos-data",
-    "checked_at": "2026-12-11T15:24:23+00:00",
+    "checked_at": "2026-12-12T09:45:49+00:00",
     "successful_sources": [
       "ashby:delos-data"
     ],
@@ -8560,15 +8715,10 @@
   {
     "sources": [],
     "career_pages": [],
-    "discovery_errors": [
-      {
-        "url": "https://fricxel.com",
-        "error": "robots.txt unavailable: <urlopen error [Errno 104] Connection reset by peer>"
-      }
-    ],
-    "discovered_at": "2026-12-11T15:24:34+00:00",
+    "discovery_errors": [],
+    "discovered_at": "2026-12-12T09:46:02+00:00",
     "company_id": "fricxel",
-    "checked_at": "2026-12-11T15:24:34+00:00",
+    "checked_at": "2026-12-12T09:46:02+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8598,9 +8748,9 @@
         "error": "robots.txt unavailable: <urlopen error [Errno 111] Connection refused>"
       }
     ],
-    "discovered_at": "2026-12-11T15:24:22+00:00",
+    "discovered_at": "2026-12-12T09:45:50+00:00",
     "company_id": "corelab",
-    "checked_at": "2026-12-11T15:24:23+00:00",
+    "checked_at": "2026-12-12T09:45:50+00:00",
     "successful_sources": [],
     "errors": [],
     "leads": [],
@@ -8620,7 +8770,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T06:41:40+00:00",
     "company_id": "sk-hynix-america",
-    "checked_at": "2026-12-11T15:26:41+00:00",
+    "checked_at": "2026-12-12T09:47:44+00:00",
     "successful_sources": [
       "greenhouse:skhynixamerica"
     ],
@@ -8644,14 +8794,14 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T06:41:41+00:00",
     "company_id": "cerebras-systems",
-    "checked_at": "2026-12-11T15:26:41+00:00",
+    "checked_at": "2026-12-12T09:47:44+00:00",
     "successful_sources": [
       "ashby:cerebras"
     ],
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 112
+    "total_board_jobs": 113
   },
   {
     "sources": [
@@ -8675,7 +8825,7 @@
     "discovery_errors": [],
     "discovered_at": "2026-12-08T06:41:40+00:00",
     "company_id": "astera-labs",
-    "checked_at": "2026-12-11T15:26:41+00:00",
+    "checked_at": "2026-12-12T09:47:43+00:00",
     "successful_sources": [
       "greenhouse:asteraearlycareer2027",
       "greenhouse:asteralabs"
@@ -8683,6 +8833,6 @@
     "errors": [],
     "leads": [],
     "coverage": "API checked",
-    "total_board_jobs": 250
+    "total_board_jobs": 251
   }
 ]

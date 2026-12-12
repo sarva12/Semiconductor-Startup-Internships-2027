@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-12T09:49:25+00:00 | closed | Lightmatter | [Product & Test Engineering, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474690008?gh_jid=5474690008) |
 | 2026-12-10T23:10:17+00:00 | new | Etched | [Datapath Architecture Intern](https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187) |
 | 2026-12-10T03:23:50+00:00 | updated | Astera Labs | [Serdes Failure Analysis Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005) |
 | 2026-12-10T03:23:50+00:00 | new | Cerebras Systems | [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75) |
