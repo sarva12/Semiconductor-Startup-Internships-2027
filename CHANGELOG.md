@@ -4,6 +4,9 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-13T04:44:09+00:00 | closed | Ayar Labs | [Intern, Module Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e161a600702) |
+| 2026-12-13T04:44:09+00:00 | closed | Ayar Labs | [Intern, Laser Control & Validation Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1a748188b5d3d) |
+| 2026-12-13T04:44:09+00:00 | closed | Astera Labs | [Platform Solutions Engineer Intern (CE)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731587005) |
 | 2026-12-12T09:49:25+00:00 | closed | Lightmatter | [Product & Test Engineering, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474690008?gh_jid=5474690008) |
 | 2026-12-10T23:10:17+00:00 | new | Etched | [Datapath Architecture Intern](https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187) |
 | 2026-12-10T03:23:50+00:00 | updated | Astera Labs | [Serdes Failure Analysis Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005) |
