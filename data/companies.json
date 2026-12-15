@@ -1136,12 +1136,12 @@
     "in_requested_categories": true
   },
   {
-    "id": "generation-alpha-transistor",
-    "name": "Generation Alpha Transistor",
-    "website": "https://generation-alpha-transistor.com",
-    "category": "EDA",
+    "id": "genalpha",
+    "name": "GenAlpha",
+    "website": "https://gen-alpha.io",
+    "category": "ANALOG",
     "country": "US",
-    "in_requested_categories": true
+    "in_requested_categories": false
   },
   {
     "id": "gigantor-technologies",
