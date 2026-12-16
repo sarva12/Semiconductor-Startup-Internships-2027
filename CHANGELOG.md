@@ -4,6 +4,11 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-16T21:17:45+00:00 | closed | Ayar Labs | [Intern, Laser Die Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e0f78b5051e) |
+| 2026-12-16T21:17:45+00:00 | closed | Astera Labs | [Signal Integrity Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005) |
+| 2026-12-16T21:17:45+00:00 | closed | Astera Labs | [SG&A AI Implementation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) |
+| 2026-12-16T21:17:45+00:00 | closed | Astera Labs | [Applied AI Intern (Non-Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005) |
+| 2026-12-16T21:17:45+00:00 | new | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) |
 | 2026-12-15T14:14:12+00:00 | new | Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) |
 | 2026-12-13T04:44:09+00:00 | closed | Ayar Labs | [Intern, Module Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e161a600702) |
 | 2026-12-13T04:44:09+00:00 | closed | Ayar Labs | [Intern, Laser Control & Validation Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1a748188b5d3d) |

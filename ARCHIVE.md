@@ -4,10 +4,10 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 
 | Company | Role | Status | First found | Last seen | Closed at |
 | --- | --- | --- | --- | --- | --- |
-| Astera Labs | [Applied AI Intern (Non-Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005) | unconfirmed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | — |
+| Astera Labs | [Applied AI Intern (Non-Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | 2026-12-16T21:17:45+00:00 |
 | Astera Labs | [Platform Solutions Engineer Intern (CE)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731587005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-11T15:28:41+00:00 | 2026-12-13T04:44:09+00:00 |
-| Astera Labs | [SG&A AI Implementation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) | unconfirmed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | — |
-| Astera Labs | [Signal Integrity Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005) | unconfirmed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | — |
+| Astera Labs | [SG&A AI Implementation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | 2026-12-16T21:17:45+00:00 |
+| Astera Labs | [Signal Integrity Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | 2026-12-16T21:17:45+00:00 |
 | Axelera | [Career Day Start Up - Politecnico Milano](https://jobs.ashbyhq.com/axelera/1ccc621f-953a-42e4-abde-8e0b0dba1fd3) | closed | 2026-10-21T17:25:07+00:00 | 2026-11-03T07:01:32+00:00 | 2026-11-04T06:44:34+00:00 |
 | Axelera | [Intern - ML Inference Performance Engineer](https://jobs.ashbyhq.com/axelera/5d48cd6c-5c5b-45e2-973e-1017a70a5485) | closed | 2026-09-27T07:15:21+00:00 | 2026-10-20T11:53:44+00:00 | 2026-10-21T05:03:17+00:00 |
 | Axelera | [UK Electronics Skills Foundation (UKESF)](https://jobs.ashbyhq.com/axelera/7f6172b1-76d9-4289-9e79-b935ef753d33) | closed | 2026-09-27T07:15:21+00:00 | 2026-09-28T14:13:14+00:00 | 2026-09-29T05:55:12+00:00 |
@@ -17,7 +17,7 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Ayar Labs | [Intern, Firmware](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19dc4631d64a5) | closed | 2026-11-03T19:40:40+00:00 | 2026-11-06T19:34:42+00:00 | 2026-11-07T22:03:04+00:00 |
 | Ayar Labs | [Intern, Hardware Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1caf9d72300f4) | closed | 2026-11-11T19:46:42+00:00 | 2026-11-12T07:27:54+00:00 | 2026-11-13T19:55:27+00:00 |
 | Ayar Labs | [Intern, Laser Control & Validation Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1a748188b5d3d) | closed | 2026-11-04T19:56:22+00:00 | 2026-12-10T03:23:50+00:00 | 2026-12-13T04:44:09+00:00 |
-| Ayar Labs | [Intern, Laser Die Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e0f78b5051e) | unconfirmed | 2026-11-03T19:40:40+00:00 | 2026-12-14T14:34:19+00:00 | — |
+| Ayar Labs | [Intern, Laser Die Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e0f78b5051e) | closed | 2026-11-03T19:40:40+00:00 | 2026-12-14T14:34:19+00:00 | 2026-12-16T21:17:45+00:00 |
 | Ayar Labs | [Intern, Laser Source Reliability](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19dfb6b7c7b97) | closed | 2026-11-03T19:40:40+00:00 | 2026-11-05T20:09:03+00:00 | 2026-11-06T19:34:42+00:00 |
 | Ayar Labs | [Intern, Link Modeling/Architecture - Mixed Signal Modeling and Analysis](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b18b825027ef) | closed | 2026-11-06T19:34:42+00:00 | 2026-11-23T07:56:19+00:00 | 2026-11-24T10:08:52+00:00 |
 | Ayar Labs | [Intern, Link Modeling/Architecture - Statistical Analysis & Modeling](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b1970fbb2d82) | closed | 2026-11-06T19:34:42+00:00 | 2026-12-05T20:44:56+00:00 | 2026-12-08T18:50:45+00:00 |
@@ -85,6 +85,7 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Olix | [Software Engineering Intern](https://jobs.ashbyhq.com/olix/a2365ad7-3b5d-4f6e-a917-2586efc6a07e) | closed | 2026-10-29T22:53:54+00:00 | 2026-11-02T06:28:23+00:00 | 2026-11-03T07:01:32+00:00 |
 | planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) | closed | 2026-12-02T03:07:16+00:00 | 2026-12-06T07:52:14+00:00 | 2026-12-07T08:38:15+00:00 |
 | PsiQuantum | [Intern - Site Operations, Australia](https://www.psiquantum.com/apply?gh_jid=8198317003) | closed | 2026-11-25T08:54:42+00:00 | 2026-11-25T08:54:42+00:00 | 2026-11-26T08:40:06+00:00 |
+| PsiQuantum | [Intern, Optical Packaging and Characterization Engineer](https://www.psiquantum.com/apply?gh_jid=7761881003) | unconfirmed | 2026-09-27T07:19:40+00:00 | 2026-12-16T08:46:00+00:00 | — |
 | Quadric.io | [AI Kernel Engineer Intern](https://jobs.ashbyhq.com/quadric/cb79384e-5dd8-49a0-a075-549e7285316c) | closed | 2026-09-30T22:25:49+00:00 | 2026-11-24T22:39:28+00:00 | 2026-11-25T21:53:03+00:00 |
 | Quadric.io | [Deep Learning Compiler Intern](https://jobs.ashbyhq.com/quadric/3f972411-63a7-4b94-869b-85012cc10d52) | closed | 2026-09-30T22:25:49+00:00 | 2026-11-19T07:42:16+00:00 | 2026-11-20T07:33:49+00:00 |
 | Quadric.io | [Design Verification Intern](https://jobs.ashbyhq.com/quadric/42074f13-dab4-4203-99a7-8fa3186de168) | closed | 2026-09-30T22:25:49+00:00 | 2026-11-10T19:54:42+00:00 | 2026-11-11T19:46:42+00:00 |
@@ -92,6 +93,7 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Quobly | [Generative AI Internship](https://careers.quobly.io/o/generative-ai-internship) | closed | 2026-11-17T21:08:25+00:00 | 2026-12-03T07:53:11+00:00 | 2026-12-04T21:02:51+00:00 |
 | SiPearl | [\[INTERNSHIP\] Compilers, libs and Tools Internship](https://careers.sipearl.com/jobs/8667917-internship-compilers-libs-and-tools-internship) | unconfirmed | 2026-11-04T19:56:22+00:00 | 2026-12-08T06:42:49+00:00 | — |
 | SiPearl | [\[STAGE\] - Interconnect design](https://careers.sipearl.com/fr/jobs/6791202-stage-interconnect-design) | unconfirmed | 2026-11-05T20:09:03+00:00 | 2026-11-12T07:27:54+00:00 | — |
+| SiPearl | [\[Stage\] Génération de patterns en vue du test sur ATE](https://careers.sipearl.com/fr/jobs/8668086-stage-generation-de-patterns-en-vue-du-test-sur-ate) | unconfirmed | 2026-11-04T19:56:22+00:00 | 2026-12-16T08:46:00+00:00 | — |
 | Syenta | [Intern - Electrodeposition](https://employmenthero.com/jobs/position/syenta-intern-electrodeposition-57ljj/) | unconfirmed | 2026-11-03T19:40:40+00:00 | 2026-11-03T19:40:40+00:00 | — |
 | Syenta | [Process Engineer Internship](https://jobs.ashbyhq.com/syenta/3f34acdc-aeac-4846-9efc-fd6d56e704d6) | closed | 2026-11-19T07:42:16+00:00 | 2026-11-22T19:53:45+00:00 | 2026-11-24T00:06:55+00:00 |
 | Tenstorrent | [AI Compiler Software Intern (PEY)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/4873659007) | closed | 2026-09-27T07:01:59+00:00 | 2026-10-06T06:35:02+00:00 | 2026-10-07T06:13:43+00:00 |
@@ -102,3 +104,4 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Tenstorrent | [Infrastructure Automation Engineering Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5165445007) | closed | 2026-09-27T07:01:59+00:00 | 2026-09-29T13:08:34+00:00 | 2026-09-30T05:45:50+00:00 |
 | Tenstorrent | [Physical Design Intern - CPU/AI Hardware](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/4526301007) | closed | 2026-09-27T07:01:59+00:00 | 2026-10-02T12:53:04+00:00 | 2026-10-03T05:30:25+00:00 |
 | Tenstorrent | [Software Engineer Intern, AI Compiler (Serbia)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5080887007) | closed | 2026-09-27T07:01:59+00:00 | 2026-09-29T05:55:12+00:00 | 2026-09-29T22:26:54+00:00 |
+| Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | unconfirmed | 2026-12-15T14:14:12+00:00 | 2026-12-16T08:46:00+00:00 | — |
