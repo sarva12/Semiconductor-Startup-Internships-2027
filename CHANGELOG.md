@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-17T22:18:59+00:00 | updated | Fab2 | [Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) |
 | 2026-12-17T06:11:13+00:00 | closed | Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) |
 | 2026-12-17T06:11:13+00:00 | closed | PsiQuantum | [Intern, Optical Packaging and Characterization Engineer](https://www.psiquantum.com/apply?gh_jid=7761881003) |
 | 2026-12-17T06:11:13+00:00 | updated | Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) |
