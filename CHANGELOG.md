@@ -4,6 +4,9 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-17T06:11:13+00:00 | closed | Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) |
+| 2026-12-17T06:11:13+00:00 | closed | PsiQuantum | [Intern, Optical Packaging and Characterization Engineer](https://www.psiquantum.com/apply?gh_jid=7761881003) |
+| 2026-12-17T06:11:13+00:00 | updated | Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) |
 | 2026-12-16T21:17:45+00:00 | closed | Ayar Labs | [Intern, Laser Die Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e0f78b5051e) |
 | 2026-12-16T21:17:45+00:00 | closed | Astera Labs | [Signal Integrity Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005) |
 | 2026-12-16T21:17:45+00:00 | closed | Astera Labs | [SG&A AI Implementation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) |

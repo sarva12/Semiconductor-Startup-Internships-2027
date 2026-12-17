@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-16T21:17:45+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **138 open US technical internships found**.
+Latest scan: **2026-12-17T06:11:13+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **138 open US technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -202,7 +202,7 @@ _No verified matching openings found in successfully checked sources. See covera
 | Astera Labs | [Hardware Lab Engineer Intern (Co-Op, Spring or Fall only)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005) | San Jose, CA | Not specified | 2026-09-04 | 2026-12-08 | Signal / power integrity, Analog / SerDes, Server / validation, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Astera Labs | [Hardware Test/Mechanical Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005) | San Jose, California | Not specified | 2026-08-27 | 2026-12-08 | Server / validation, Embedded / boards, AI / software |
 | Astera Labs | [Lab Strategy Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731583005) | San Jose, CA | Not specified | 2026-09-09 | 2026-12-08 | Server / validation, AI / software |
-| Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) | San Jose, CA | Not specified | 2026-10-22 | 2026-12-08 | Server / validation, Interconnect / networking, AI / software |
+| Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) | Seattle, WA | Not specified | 2026-10-22 | 2026-12-08 | Server / validation, Interconnect / networking, AI / software |
 | Astera Labs | [NPI Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005) | San Jose, CA | Not specified | 2026-08-27 | 2026-12-08 | Server / validation, Interconnect / networking, Embedded / boards |
 | Astera Labs | [Packaging Automation & Data Engineering Intern (Spring 2027 - January Start)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005) | San Jose, CA | Spring 2027 | 2026-09-25 | 2026-12-08 | Server / validation, Interconnect / networking, AI / software |
 | Astera Labs | [Physical Design Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727569005) | San Jose, CA, United States | Not specified | 2026-09-07 | 2026-12-08 | Server / validation, RTL / verification, Physical design, Interconnect / networking, AI / software |

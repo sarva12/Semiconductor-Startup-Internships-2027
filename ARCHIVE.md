@@ -85,7 +85,7 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Olix | [Software Engineering Intern](https://jobs.ashbyhq.com/olix/a2365ad7-3b5d-4f6e-a917-2586efc6a07e) | closed | 2026-10-29T22:53:54+00:00 | 2026-11-02T06:28:23+00:00 | 2026-11-03T07:01:32+00:00 |
 | planqc | [Working Student – People & Culture (m/f/d)](https://planqc-gmbh.jobs.personio.de/job/2712242?language=en) | closed | 2026-12-02T03:07:16+00:00 | 2026-12-06T07:52:14+00:00 | 2026-12-07T08:38:15+00:00 |
 | PsiQuantum | [Intern - Site Operations, Australia](https://www.psiquantum.com/apply?gh_jid=8198317003) | closed | 2026-11-25T08:54:42+00:00 | 2026-11-25T08:54:42+00:00 | 2026-11-26T08:40:06+00:00 |
-| PsiQuantum | [Intern, Optical Packaging and Characterization Engineer](https://www.psiquantum.com/apply?gh_jid=7761881003) | unconfirmed | 2026-09-27T07:19:40+00:00 | 2026-12-16T08:46:00+00:00 | — |
+| PsiQuantum | [Intern, Optical Packaging and Characterization Engineer](https://www.psiquantum.com/apply?gh_jid=7761881003) | closed | 2026-09-27T07:19:40+00:00 | 2026-12-16T08:46:00+00:00 | 2026-12-17T06:11:13+00:00 |
 | Quadric.io | [AI Kernel Engineer Intern](https://jobs.ashbyhq.com/quadric/cb79384e-5dd8-49a0-a075-549e7285316c) | closed | 2026-09-30T22:25:49+00:00 | 2026-11-24T22:39:28+00:00 | 2026-11-25T21:53:03+00:00 |
 | Quadric.io | [Deep Learning Compiler Intern](https://jobs.ashbyhq.com/quadric/3f972411-63a7-4b94-869b-85012cc10d52) | closed | 2026-09-30T22:25:49+00:00 | 2026-11-19T07:42:16+00:00 | 2026-11-20T07:33:49+00:00 |
 | Quadric.io | [Design Verification Intern](https://jobs.ashbyhq.com/quadric/42074f13-dab4-4203-99a7-8fa3186de168) | closed | 2026-09-30T22:25:49+00:00 | 2026-11-10T19:54:42+00:00 | 2026-11-11T19:46:42+00:00 |
@@ -104,4 +104,4 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Tenstorrent | [Infrastructure Automation Engineering Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5165445007) | closed | 2026-09-27T07:01:59+00:00 | 2026-09-29T13:08:34+00:00 | 2026-09-30T05:45:50+00:00 |
 | Tenstorrent | [Physical Design Intern - CPU/AI Hardware](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/4526301007) | closed | 2026-09-27T07:01:59+00:00 | 2026-10-02T12:53:04+00:00 | 2026-10-03T05:30:25+00:00 |
 | Tenstorrent | [Software Engineer Intern, AI Compiler (Serbia)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5080887007) | closed | 2026-09-27T07:01:59+00:00 | 2026-09-29T05:55:12+00:00 | 2026-09-29T22:26:54+00:00 |
-| Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | unconfirmed | 2026-12-15T14:14:12+00:00 | 2026-12-16T08:46:00+00:00 | — |
+| Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | closed | 2026-12-15T14:14:12+00:00 | 2026-12-16T08:46:00+00:00 | 2026-12-17T06:11:13+00:00 |
