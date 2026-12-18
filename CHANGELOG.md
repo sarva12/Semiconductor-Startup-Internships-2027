@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-18T13:04:01+00:00 | closed | Ayar Labs | [Intern, Architect - Link Architecture and Analysis](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e095cfd0260) |
 | 2026-12-18T05:41:02+00:00 | closed | Lightmatter | [Photonics Characterization Intern- Winter 2026](https://boards.greenhouse.io/lightmatter/jobs/5473572008?gh_jid=5473572008) |
 | 2026-12-17T22:18:59+00:00 | updated | Fab2 | [Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) |
 | 2026-12-17T06:11:13+00:00 | closed | Xscape Photonics | [Firmware Development Internship](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) |
