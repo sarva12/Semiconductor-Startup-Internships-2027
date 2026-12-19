@@ -4,6 +4,11 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-19T05:31:11+00:00 | closed | Lightmatter | [Photonics Engineer Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479605008?gh_jid=5479605008) |
+| 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) |
+| 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75) |
+| 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [Power Validation Engineer New Grad](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) |
+| 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [Electrical Engineer New Grad](https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676) |
 | 2026-12-18T22:14:50+00:00 | new | DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | 2026-12-18T13:04:01+00:00 | closed | Ayar Labs | [Intern, Architect - Link Architecture and Analysis](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e095cfd0260) |
 | 2026-12-18T05:41:02+00:00 | closed | Lightmatter | [Photonics Characterization Intern- Winter 2026](https://boards.greenhouse.io/lightmatter/jobs/5473572008?gh_jid=5473572008) |
