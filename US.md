@@ -4,6 +4,7 @@ Location keyword grouping only. Multi-country roles may appear in US results; re
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA, United States | Fall 2027 | 2026-09-07 | 2026-12-19 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | Fall 2027 | 2026-12-18 | 2026-12-18 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) | San Jose, CA, United States | Not specified | 2026-12-16 | 2026-12-16 | Interconnect / networking, AI / software |
 | Etched | [Datapath Architecture Intern](https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187) | San Jose | Not specified | 2026-12-10 | 2026-12-10 | Server / validation, RTL / verification, Physical design, AI / software |

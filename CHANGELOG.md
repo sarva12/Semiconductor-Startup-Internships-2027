@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-19T21:32:28+00:00 | new | Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
 | 2026-12-19T05:31:11+00:00 | closed | Lightmatter | [Photonics Engineer Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479605008?gh_jid=5479605008) |
 | 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) |
 | 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75) |

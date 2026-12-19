@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-19T12:35:00+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **132 open US technical internships found**.
+Latest scan: **2026-12-19T21:32:28+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **133 open US technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -29,6 +29,7 @@ Roles whose title or description mentions SI/PI, high-speed channels, SerDes or 
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA, United States | Fall 2027 | 2026-09-07 | 2026-12-19 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | Fall 2027 | 2026-12-18 | 2026-12-18 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Lightmatter | [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) | Mountain View, CA | Summer 2027 | 2026-12-09 | 2026-12-10 | Analog / SerDes, Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
 | Upscale AI | [Advanced SerDes & Analog/Mixed-Signal IC Design Intern – Summer 2027](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9) | US - Santa Clara, CA | Summer 2027 | 2026-10-23 | 2026-12-08 | Analog / SerDes, RTL / verification, Interconnect / networking, AI / software |
@@ -168,6 +169,7 @@ _No verified matching openings found in successfully checked sources. See covera
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA, United States | Fall 2027 | 2026-09-07 | 2026-12-19 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Upscale AI | [Advanced SerDes & Analog/Mixed-Signal IC Design Intern – Summer 2027](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9) | US - Santa Clara, CA | Summer 2027 | 2026-10-23 | 2026-12-08 | Analog / SerDes, RTL / verification, Interconnect / networking, AI / software |
 | Astera Labs | [AMS Design Verification Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743360005) | San Jose, CA | Not specified | 2026-10-13 | 2026-12-08 | Signal / power integrity, Analog / SerDes, Server / validation, RTL / verification, Embedded / boards, AI / software |
 | Astera Labs | [AMS Digital Design Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739915005) | San Jose, CA | Not specified | 2026-10-13 | 2026-12-08 | Analog / SerDes, Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
