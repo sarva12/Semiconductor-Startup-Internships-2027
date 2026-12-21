@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-21T05:57:51+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **133 open US technical internships found**.
+Latest scan: **2026-12-21T15:51:49+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **127 open US technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -56,7 +56,6 @@ Roles whose title or description mentions SI/PI, high-speed channels, SerDes or 
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) | Mountain View, CA | Summer 2027 | 2026-11-24 | 2026-11-25 | Analog / SerDes, Server / validation, RTL / verification, Interconnect / networking, AI / software |
 | Etched | [SI/PI Intern](https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d) | San Jose | Not specified | 2026-11-21 | 2026-11-21 | Signal / power integrity, Server / validation, RTL / verification, Embedded / boards, AI / software |
 | Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Summer](https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Analog / SerDes, Server / validation, AI / software |
-| Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Winter](https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | Analog / SerDes, Server / validation, AI / software |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, Interconnect / networking, AI / software |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) | Boston, MA; Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, RTL / verification, Physical design, Interconnect / networking, AI / software |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) | Mountain View, CA | Summer 2027 | 2026-11-11 | 2026-11-19 | Analog / SerDes, RTL / verification, Physical design, Interconnect / networking, AI / software |
@@ -149,21 +148,15 @@ _No verified matching openings found in successfully checked sources. See covera
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fab2 | [Automation Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | AI / software |
-| Fab2 | [Automation Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | AI / software |
 | Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) | San Francisco Office; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
 | Fab2 | [Electrical Engineering Intern, High Frequency Power Electronics - Summer](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) | San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Embedded / boards, AI / software |
 | Fab2 | [Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) | San Francisco Office; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Server / validation, Embedded / boards, AI / software |
 | Fab2 | [Fab Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | AI / software |
-| Fab2 | [Fab Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | AI / software |
 | Fab2 | [Infrastructure Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Server / validation, Interconnect / networking, AI / software |
 | Fab2 | [Mechanical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/ada329fa-d8f5-4210-9722-82b1a33487df) | Austin | Not specified | 2026-09-05 | 2026-11-20 | Interconnect / networking, Embedded / boards, AI / software |
-| Fab2 | [Mechanical Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/49926e1f-ef43-41fc-bce5-1d9a0a7b295b) | Austin | Not specified | 2026-08-27 | 2026-11-20 | Interconnect / networking, Embedded / boards, AI / software |
 | Fab2 | [Packaging Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/832baa82-d5e1-44b9-bd6f-ef9dbf200a54) | Austin | Not specified | 2026-09-05 | 2026-11-20 | Interconnect / networking, AI / software |
-| Fab2 | [Packaging Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/96e96a9c-8419-4a67-ba4a-4b28e87b3f16) | Austin | Not specified | 2026-08-27 | 2026-11-20 | Interconnect / networking, AI / software |
 | Fab2 | [Process Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/c8c9b760-8c9f-4481-8566-27282f8c0a07) | Austin | Not specified | 2026-09-05 | 2026-11-20 | AI / software |
-| Fab2 | [Process Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/476007f4-4f8c-4160-86c2-8be11c5efee4) | Austin | Not specified | 2026-08-28 | 2026-11-20 | AI / software |
 | Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Summer](https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361) | Austin; San Francisco Office | Not specified | 2026-09-05 | 2026-11-20 | Analog / SerDes, Server / validation, AI / software |
-| Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Winter](https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904) | Austin; San Francisco Office | Not specified | 2026-08-28 | 2026-11-20 | Analog / SerDes, Server / validation, AI / software |
 
 ### NETWORKING
 

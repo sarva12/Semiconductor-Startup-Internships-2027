@@ -73,7 +73,13 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Etched | [PD Intern](https://jobs.ashbyhq.com/Etched/bd8c5768-7efa-4a18-9e56-485ccaf4ec77) | closed | 2026-09-27T07:15:21+00:00 | 2026-11-02T06:28:23+00:00 | 2026-11-03T07:01:32+00:00 |
 | Etched | [RTL Intern](https://jobs.ashbyhq.com/Etched/157ed4f4-6e3b-4ec9-b93f-3e363e92041e) | closed | 2026-09-27T07:15:21+00:00 | 2026-10-11T13:08:46+00:00 | 2026-10-12T06:13:13+00:00 |
 | Etched | [Supercomputing Intern](https://jobs.ashbyhq.com/Etched/b45e357c-07ea-4499-9911-1d3cc9b9ac71) | closed | 2026-09-27T07:15:21+00:00 | 2026-10-27T22:27:14+00:00 | 2026-10-28T13:15:40+00:00 |
+| Fab2 | [Automation Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765) | unconfirmed | 2026-11-20T07:33:49+00:00 | 2026-12-21T05:57:51+00:00 | — |
 | Fab2 | [Embedded Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/3c7fd0f1-b25f-413c-8e62-6ef00a9d47da) | closed | 2026-11-20T07:33:49+00:00 | 2026-11-20T07:33:49+00:00 | 2026-11-21T07:28:28+00:00 |
+| Fab2 | [Fab Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95) | unconfirmed | 2026-11-20T07:33:49+00:00 | 2026-12-21T05:57:51+00:00 | — |
+| Fab2 | [Mechanical Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/49926e1f-ef43-41fc-bce5-1d9a0a7b295b) | unconfirmed | 2026-11-20T07:33:49+00:00 | 2026-12-21T05:57:51+00:00 | — |
+| Fab2 | [Packaging Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/96e96a9c-8419-4a67-ba4a-4b28e87b3f16) | unconfirmed | 2026-11-20T07:33:49+00:00 | 2026-12-21T05:57:51+00:00 | — |
+| Fab2 | [Process Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/476007f4-4f8c-4160-86c2-8be11c5efee4) | unconfirmed | 2026-11-20T07:33:49+00:00 | 2026-12-21T05:57:51+00:00 | — |
+| Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Winter](https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904) | unconfirmed | 2026-11-20T07:33:49+00:00 | 2026-12-21T05:57:51+00:00 | — |
 | FMC | [Working student IT](https://ferroelectric-memory-gmbh.jobs.personio.de/job/2813776?language=en&enable-new-page=true) | unconfirmed | 2026-09-27T07:15:21+00:00 | 2026-10-02T05:54:57+00:00 | — |
 | Lightmatter | [Firmware Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) | closed | 2026-11-25T21:53:03+00:00 | 2026-12-03T07:53:11+00:00 | 2026-12-04T21:02:51+00:00 |
 | Lightmatter | [Hardware Test Engineering, Intern (Summer 2027)](https://boards.greenhouse.io/lightmatter/jobs/5473869008?gh_jid=5473869008) | closed | 2026-11-14T06:46:02+00:00 | 2026-11-19T07:42:16+00:00 | 2026-11-20T07:33:49+00:00 |
