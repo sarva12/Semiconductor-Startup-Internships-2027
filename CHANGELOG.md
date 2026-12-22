@@ -4,6 +4,12 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Winter](https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904) |
+| 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Process Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/476007f4-4f8c-4160-86c2-8be11c5efee4) |
+| 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Packaging Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/96e96a9c-8419-4a67-ba4a-4b28e87b3f16) |
+| 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Mechanical Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/49926e1f-ef43-41fc-bce5-1d9a0a7b295b) |
+| 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Fab Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95) |
+| 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Automation Software Engineering Intern - Winter](https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765) |
 | 2026-12-19T21:32:28+00:00 | new | Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
 | 2026-12-19T05:31:11+00:00 | closed | Lightmatter | [Photonics Engineer Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479605008?gh_jid=5479605008) |
 | 2026-12-19T05:31:11+00:00 | closed | Cerebras Systems | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) |
