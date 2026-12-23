@@ -5,7 +5,7 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Company | Role | Status | First found | Last seen | Closed at |
 | --- | --- | --- | --- | --- | --- |
 | Astera Labs | [Applied AI Intern (Non-Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | 2026-12-16T21:17:45+00:00 |
-| Astera Labs | [Business Acceleration Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005) | unconfirmed | 2026-12-08T06:42:49+00:00 | 2026-12-22T23:22:40+00:00 | — |
+| Astera Labs | [Business Acceleration Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-22T23:22:40+00:00 | 2026-12-23T14:05:25+00:00 |
 | Astera Labs | [Platform Solutions Engineer Intern (CE)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731587005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-11T15:28:41+00:00 | 2026-12-13T04:44:09+00:00 |
 | Astera Labs | [SG&A AI Implementation Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | 2026-12-16T21:17:45+00:00 |
 | Astera Labs | [Signal Integrity Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005) | closed | 2026-12-08T06:42:49+00:00 | 2026-12-15T14:14:12+00:00 | 2026-12-16T21:17:45+00:00 |

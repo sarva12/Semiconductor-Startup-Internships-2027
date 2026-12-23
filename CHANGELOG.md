@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-23T14:05:25+00:00 | closed | Astera Labs | [Business Acceleration Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005) |
 | 2026-12-22T14:25:09+00:00 | closed | Lightmatter | [Photonics Circuit Simulation Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008) |
 | 2026-12-22T14:25:09+00:00 | closed | Lightmatter | [Packaging Mechanical Design Internship - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479684008?gh_jid=5479684008) |
 | 2026-12-22T00:52:45+00:00 | closed | Fab2 | [Rust Software Engineering Intern, Chip Design Tools - Winter](https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904) |
