@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-22T23:22:40+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **125 open US technical internships found**.
+Latest scan: **2026-12-23T06:19:35+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **124 open US technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -169,7 +169,6 @@ _No verified matching openings found in successfully checked sources. See covera
 | Astera Labs | [Advanced DV Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731412005) | San Jose, CA | Not specified | 2026-09-08 | 2026-12-08 | Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Astera Labs | [Analog Mixed Signal Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739767005) | San Jose, CA or Irvine, CA | Not specified | 2026-10-09 | 2026-12-08 | Analog / SerDes, Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
 | Astera Labs | [Applied AI Engineer Intern (Silicon Engineering)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) | San Jose, CA | Not specified | 2026-08-27 | 2026-12-08 | RTL / verification, AI / software |
-| Astera Labs | [Business Acceleration Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005) | San Jose, CA | Not specified | 2026-10-12 | 2026-12-08 | Server / validation, Interconnect / networking, AI / software |
 | Astera Labs | [Compensation and Benefits Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732417005) | San Jose, CA | Not specified | 2026-09-09 | 2026-12-08 | Explore |
 | Astera Labs | [CyberSecurity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743021005) | San Jose, CA | Not specified | 2026-10-12 | 2026-12-08 | AI / software |
 | Astera Labs | [DFT Engineering Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728387005) | San Jose, CA | Not specified | 2026-09-04 | 2026-12-08 | Analog / SerDes, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
