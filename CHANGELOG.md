@@ -4,6 +4,9 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-24T06:27:25+00:00 | closed | Lightmatter | [Photonics Layout Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479611008?gh_jid=5479611008) |
+| 2026-12-24T06:27:25+00:00 | closed | Lightmatter | [Data & AI Platform, Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) |
+| 2026-12-24T06:27:25+00:00 | closed | Atom Computing | [Research Intern](https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc) |
 | 2026-12-23T14:05:25+00:00 | closed | Astera Labs | [Business Acceleration Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005) |
 | 2026-12-22T14:25:09+00:00 | closed | Lightmatter | [Photonics Circuit Simulation Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008) |
 | 2026-12-22T14:25:09+00:00 | closed | Lightmatter | [Packaging Mechanical Design Internship - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479684008?gh_jid=5479684008) |
