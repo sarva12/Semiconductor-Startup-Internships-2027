@@ -4,6 +4,7 @@ Location keyword grouping only. Multi-country roles may appear in US results; re
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Astera Labs | [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | Not specified | 2026-12-25 | 2026-12-26 | Signal / power integrity, Analog / SerDes, Server / validation, Embedded / boards, AI / software |
 | Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA, United States | Fall 2027 | 2026-09-07 | 2026-12-19 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | Fall 2027 | 2026-12-18 | 2026-12-18 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) | San Jose, CA, United States | Not specified | 2026-12-16 | 2026-12-16 | Interconnect / networking, AI / software |
