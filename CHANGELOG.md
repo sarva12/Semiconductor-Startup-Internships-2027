@@ -4,6 +4,7 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-27T13:42:05+00:00 | closed | Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) |
 | 2026-12-26T06:17:52+00:00 | new | Astera Labs | [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
 | 2026-12-24T06:27:25+00:00 | closed | Lightmatter | [Photonics Layout Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479611008?gh_jid=5479611008) |
 | 2026-12-24T06:27:25+00:00 | closed | Lightmatter | [Data & AI Platform, Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) |
