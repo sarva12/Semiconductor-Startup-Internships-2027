@@ -4,7 +4,7 @@
 
 A GitHub internship log inspired by [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships), using the company universe from [Andreas Olofsson’s semiconductor startup database](https://github.com/aolofsson/awesome-semiconductor-startups).
 
-Latest scan: **2026-12-27T22:31:40+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **121 open US technical internships found**.
+Latest scan: **2026-12-28T07:01:01+00:00** · **426 companies registered** · **77 with successful complete board API checks** · **120 open US technical internships found**.
 
 **Coverage is not exhaustive.** Every company is registered and discovery is attempted. Unsupported, inaccessible, JavaScript-only and unstructured career pages remain in the [coverage report](COVERAGE.md). A successful API check covers that board, not every possible company source. Unverified internship links are in [leads](LEADS.md).
 
@@ -31,7 +31,6 @@ Roles whose title or description mentions SI/PI, high-speed channels, SerDes or 
 | --- | --- | --- | --- | --- | --- | --- |
 | Astera Labs | [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | Not specified | 2026-12-25 | 2026-12-26 | Signal / power integrity, Analog / SerDes, Server / validation, Embedded / boards, AI / software |
 | Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA, United States | Fall 2027 | 2026-09-07 | 2026-12-19 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
-| DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | Fall 2027 | 2026-12-18 | 2026-12-18 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Lightmatter | [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) | Mountain View, CA | Summer 2027 | 2026-12-09 | 2026-12-10 | Analog / SerDes, Server / validation, RTL / verification, Interconnect / networking, Embedded / boards, AI / software |
 | Upscale AI | [Advanced SerDes & Analog/Mixed-Signal IC Design Intern – Summer 2027](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9) | US - Santa Clara, CA | Summer 2027 | 2026-10-23 | 2026-12-08 | Analog / SerDes, RTL / verification, Interconnect / networking, AI / software |
 | Astera Labs | [AMS Design Verification Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743360005) | San Jose, CA | Not specified | 2026-10-13 | 2026-12-08 | Signal / power integrity, Analog / SerDes, Server / validation, RTL / verification, Embedded / boards, AI / software |
@@ -78,7 +77,6 @@ _No verified matching openings found in successfully checked sources. See covera
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
-| DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | Fall 2027 | 2026-12-18 | 2026-12-18 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Etched | [Datapath Architecture Intern](https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187) | San Jose | Not specified | 2026-12-10 | 2026-12-10 | Server / validation, RTL / verification, Physical design, AI / software |
 | SambaNova | [AI Performance Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | Austin, Texas, United States; San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, AI / software |
 | SambaNova | [Cloud Platform Engineer Intern (San Jose)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) | San Jose, California, United States | Not specified | 2026-11-25 | 2026-11-25 | Server / validation, Interconnect / networking, AI / software |

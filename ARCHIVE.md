@@ -37,6 +37,7 @@ Excluded means a listing was attributed to the wrong employer; it is not an open
 | Cerebras Systems | [Power Validation Engineer New Grad](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) | closed | 2026-12-10T03:23:50+00:00 | 2026-12-18T13:04:01+00:00 | 2026-12-19T05:31:11+00:00 |
 | Cerebras Systems | [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75) | closed | 2026-12-10T03:23:50+00:00 | 2026-12-18T13:04:01+00:00 | 2026-12-19T05:31:11+00:00 |
 | Cerebras Systems | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) | closed | 2026-12-10T03:23:50+00:00 | 2026-12-18T13:04:01+00:00 | 2026-12-19T05:31:11+00:00 |
+| DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | unconfirmed | 2026-12-18T22:14:50+00:00 | 2026-12-27T22:31:40+00:00 | — |
 | Diode Computers | [Software Engineering Intern](https://www.ycombinator.com/companies/aviator/jobs/aaMaqQu-software-engineering-intern) | excluded | 2026-09-27T07:15:21+00:00 | 2026-09-27T07:19:40+00:00 | — |
 | DreamBig | [Agile Project Management Intern](https://careers.arm.com/job/budapest/agile-project-management-intern/33099/101856114656) | unconfirmed | 2026-10-13T14:26:17+00:00 | 2026-10-14T17:23:32+00:00 | — |
 | DreamBig | [Architecture and Technology Intern](https://careers.arm.com/job/sophia-antipolis/architecture-and-technology-intern/33099/101751692640) | unconfirmed | 2026-10-21T21:52:19+00:00 | 2026-10-21T21:52:19+00:00 | — |
