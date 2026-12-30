@@ -4,6 +4,8 @@ Location keyword grouping only. Multi-country roles may appear in US results; re
 
 | Company | Role / apply | Location | Term | Posted | First found | Relevance |
 | --- | --- | --- | --- | --- | --- | --- |
+| Upscale AI | [Principal DFT Engineer](https://jobs.lever.co/upscale-ai/32f2d36f-6e57-4091-9814-a18b320a1675) | US - Santa Clara, CA | Not specified | 2026-12-17 | 2026-12-30 | Server / validation, RTL / verification, Interconnect / networking, AI / software |
+| Astera Labs | [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) | San Jose, CA | Not specified | 2026-12-30 | 2026-12-30 | Server / validation, Physical design |
 | Astera Labs | [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | Not specified | 2026-12-25 | 2026-12-26 | Signal / power integrity, Analog / SerDes, Server / validation, Embedded / boards, AI / software |
 | Astera Labs | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA, United States | Fall 2027 | 2026-09-07 | 2026-12-19 | Signal / power integrity, Server / validation, RTL / verification, Physical design, Interconnect / networking, Embedded / boards, AI / software |
 | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) | San Jose, CA, United States | Not specified | 2026-12-16 | 2026-12-16 | Interconnect / networking, AI / software |

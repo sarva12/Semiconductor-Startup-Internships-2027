@@ -4,6 +4,8 @@ Events use observation time in UTC, not employer publication time.
 
 | Observed UTC | Event | Company | Role |
 | --- | --- | --- | --- |
+| 2026-12-30T23:51:44+00:00 | new | Astera Labs | [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
+| 2026-12-30T23:51:44+00:00 | new | Upscale AI | [Principal DFT Engineer](https://jobs.lever.co/upscale-ai/32f2d36f-6e57-4091-9814-a18b320a1675) |
 | 2026-12-28T22:46:37+00:00 | closed | DensityAI | [Technical Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | 2026-12-27T13:42:05+00:00 | closed | Astera Labs | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) |
 | 2026-12-26T06:17:52+00:00 | new | Astera Labs | [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
